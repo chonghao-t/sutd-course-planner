@@ -1,0 +1,7967 @@
+{
+  "careers": {
+    "Architectural Designer": {
+      "pillar": "ASD",
+      "industry": "architecture and design",
+      "essential_skills": [
+        "design principles",
+        "3d modeling",
+        "drawing techniques",
+        "building codes",
+        "sustainability practices",
+        "space planning",
+        "material knowledge",
+        "project management",
+        "visual communication",
+        "user experience design",
+        "collaboration",
+        "problem solving"
+      ],
+      "optional_skills": [
+        "digital fabrication",
+        "environmental psychology",
+        "urban design",
+        "software integration",
+        "cost estimation",
+        "energy modeling",
+        "historical preservation",
+        "interdisciplinary collaboration"
+      ],
+      "essential_coverage": {
+        "design principles": [
+          "01.020",
+          "02.152TS",
+          "02.164HT",
+          "02.177",
+          "02.216TS",
+          "02.228TS",
+          "02.230TS",
+          "10.023",
+          "20.213",
+          "20.322",
+          "30.105",
+          "30.113",
+          "30.123",
+          "30.316",
+          "50.006",
+          "50.037"
+        ],
+        "3d modeling": [
+          "03.007B",
+          "10.024",
+          "20.213"
+        ],
+        "drawing techniques": [
+          "10.024",
+          "20.099"
+        ],
+        "building codes": [],
+        "sustainability practices": [
+          "02.152TS",
+          "02.166TS",
+          "02.167HT",
+          "02.177"
+        ],
+        "space planning": [],
+        "material knowledge": [],
+        "project management": [
+          "01.018",
+          "01.019",
+          "20.320",
+          "30.007",
+          "40.011",
+          "50.055"
+        ],
+        "visual communication": [
+          "20.111",
+          "20.112"
+        ],
+        "user experience design": [
+          "50.006",
+          "60.004"
+        ],
+        "collaboration": [
+          "01.018",
+          "01.019",
+          "01.020",
+          "02.137DH",
+          "02.167HT",
+          "20.322"
+        ],
+        "problem solving": [
+          "01.018",
+          "01.019",
+          "01.020",
+          "10.025",
+          "30.203",
+          "40.260",
+          "60.004"
+        ]
+      },
+      "optional_coverage": {
+        "digital fabrication": [
+          "01.119",
+          "10.024",
+          "20.212",
+          "20.301",
+          "20.316",
+          "20.317",
+          "30.316"
+        ],
+        "environmental psychology": [],
+        "urban design": [
+          "02.166TS",
+          "20.102",
+          "20.307",
+          "20.313"
+        ],
+        "software integration": [],
+        "cost estimation": [
+          "30.120",
+          "40.011",
+          "40.012",
+          "50.043"
+        ],
+        "energy modeling": [],
+        "historical preservation": [],
+        "interdisciplinary collaboration": [
+          "01.018",
+          "01.019",
+          "01.020",
+          "02.167HT",
+          "20.322"
+        ]
+      },
+      "coverage_rate": 0.75
+    },
+    "Urban Designer": {
+      "pillar": "ASD",
+      "industry": "urban planning and design",
+      "essential_skills": [
+        "design thinking",
+        "spatial analysis",
+        "project management",
+        "user-centered design",
+        "sustainability principles",
+        "collaborative design",
+        "visual communication",
+        "data analysis",
+        "problem solving",
+        "critical thinking",
+        "community engagement",
+        "environmental assessment"
+      ],
+      "optional_skills": [
+        "conceptual modeling",
+        "stakeholder management",
+        "regulatory knowledge",
+        "urban economics",
+        "transportation planning",
+        "historic preservation",
+        "geographic information systems",
+        "digital fabrication"
+      ],
+      "essential_coverage": {
+        "design thinking": [
+          "01.018",
+          "01.019",
+          "01.020",
+          "03.007A",
+          "20.101",
+          "20.221",
+          "20.224",
+          "20.319",
+          "20.322",
+          "60.004"
+        ],
+        "spatial analysis": [
+          "10.024",
+          "20.213"
+        ],
+        "project management": [
+          "01.018",
+          "01.019",
+          "20.320",
+          "30.007",
+          "40.011",
+          "50.055"
+        ],
+        "user-centered design": [
+          "01.018",
+          "01.019",
+          "01.020",
+          "02.005",
+          "30.123",
+          "50.006"
+        ],
+        "sustainability principles": [
+          "02.152TS",
+          "02.166TS",
+          "02.167HT",
+          "02.177",
+          "40.230"
+        ],
+        "collaborative design": [],
+        "visual communication": [
+          "20.111",
+          "20.112"
+        ],
+        "data analysis": [
+          "02.174TS",
+          "10.020",
+          "10.022",
+          "10.023",
+          "20.303",
+          "30.105",
+          "30.203",
+          "40.011",
+          "40.017",
+          "50.038"
+        ],
+        "problem solving": [
+          "01.018",
+          "01.019",
+          "01.020",
+          "10.025",
+          "30.203",
+          "40.260",
+          "60.004"
+        ],
+        "critical thinking": [
+          "01.019",
+          "02.001",
+          "02.132DH",
+          "02.135HT",
+          "02.140TS",
+          "02.172DH",
+          "02.179TS",
+          "02.211",
+          "02.217",
+          "10.016",
+          "20.304",
+          "60.006"
+        ],
+        "community engagement": [],
+        "environmental assessment": [
+          "20.320"
+        ]
+      },
+      "optional_coverage": {
+        "conceptual modeling": [
+          "02.121DH"
+        ],
+        "stakeholder management": [
+          "03.007A"
+        ],
+        "regulatory knowledge": [],
+        "urban economics": [
+          "02.146"
+        ],
+        "transportation planning": [
+          "40.260"
+        ],
+        "historic preservation": [],
+        "geographic information systems": [],
+        "digital fabrication": [
+          "01.119",
+          "10.024",
+          "20.212",
+          "20.301",
+          "20.316",
+          "20.317",
+          "30.316"
+        ]
+      },
+      "coverage_rate": 0.833
+    },
+    "Sustainability Consultant": {
+      "pillar": "ASD",
+      "industry": "environmental consulting",
+      "essential_skills": [
+        "environmental assessment",
+        "project management",
+        "data analysis",
+        "stakeholder engagement",
+        "regulatory compliance",
+        "sustainability reporting",
+        "risk assessment",
+        "renewable energy",
+        "life cycle analysis",
+        "carbon footprint analysis",
+        "system thinking",
+        "strategic planning"
+      ],
+      "optional_skills": [
+        "interpersonal communication",
+        "quantitative analysis",
+        "policy analysis",
+        "database management",
+        "data visualization",
+        "public speaking",
+        "change management",
+        "environmental economics"
+      ],
+      "essential_coverage": {
+        "environmental assessment": [
+          "20.320"
+        ],
+        "project management": [
+          "01.018",
+          "01.019",
+          "20.320",
+          "30.007",
+          "40.011",
+          "50.055"
+        ],
+        "data analysis": [
+          "02.174TS",
+          "10.020",
+          "10.022",
+          "10.023",
+          "20.303",
+          "30.105",
+          "30.203",
+          "40.011",
+          "40.017",
+          "50.038"
+        ],
+        "stakeholder engagement": [
+          "03.007A"
+        ],
+        "regulatory compliance": [],
+        "sustainability reporting": [
+          "02.152TS",
+          "02.167HT"
+        ],
+        "risk assessment": [
+          "20.320",
+          "30.007",
+          "30.117",
+          "30.123"
+        ],
+        "renewable energy": [
+          "01.102",
+          "10.016"
+        ],
+        "life cycle analysis": [
+          "10.016",
+          "30.108",
+          "40.230"
+        ],
+        "carbon footprint analysis": [],
+        "system thinking": [
+          "40.230"
+        ],
+        "strategic planning": [
+          "02.202",
+          "40.250"
+        ]
+      },
+      "optional_coverage": {
+        "interpersonal communication": [
+          "02.165TS"
+        ],
+        "quantitative analysis": [
+          "10.023",
+          "20.201",
+          "20.303",
+          "40.250"
+        ],
+        "policy analysis": [
+          "02.124HT"
+        ],
+        "database management": [
+          "50.043"
+        ],
+        "data visualization": [
+          "10.022",
+          "40.011",
+          "40.016",
+          "50.038"
+        ],
+        "public speaking": [],
+        "change management": [],
+        "environmental economics": []
+      },
+      "coverage_rate": 0.833
+    },
+    "Computational Designer": {
+      "pillar": "ASD",
+      "industry": "design and technology",
+      "essential_skills": [
+        "algorithmic thinking",
+        "parametric design",
+        "computational geometry",
+        "data visualization",
+        "programming",
+        "digital fabrication",
+        "3d modeling",
+        "user experience design",
+        "creative coding",
+        "problem solving",
+        "design methodologies",
+        "collaborative design"
+      ],
+      "optional_skills": [
+        "machine learning",
+        "cloud computing",
+        "data analysis",
+        "database management",
+        "project management",
+        "human-computer interaction",
+        "material science",
+        "sustainable design"
+      ],
+      "essential_coverage": {
+        "algorithmic thinking": [
+          "50.004"
+        ],
+        "parametric design": [
+          "10.024",
+          "10.026",
+          "20.212"
+        ],
+        "computational geometry": [
+          "20.301",
+          "50.050"
+        ],
+        "data visualization": [
+          "10.022",
+          "40.011",
+          "40.016",
+          "50.038"
+        ],
+        "programming": [
+          "10.020",
+          "10.025",
+          "50.051"
+        ],
+        "digital fabrication": [
+          "01.119",
+          "10.024",
+          "20.212",
+          "20.301",
+          "20.316",
+          "20.317",
+          "30.316"
+        ],
+        "3d modeling": [
+          "03.007B",
+          "10.024",
+          "20.213"
+        ],
+        "user experience design": [
+          "50.006",
+          "60.004"
+        ],
+        "creative coding": [],
+        "problem solving": [
+          "01.018",
+          "01.019",
+          "01.020",
+          "10.025",
+          "30.203",
+          "40.260",
+          "60.004"
+        ],
+        "design methodologies": [
+          "10.025",
+          "10.026",
+          "20.202",
+          "20.212",
+          "20.304",
+          "20.318",
+          "30.110"
+        ],
+        "collaborative design": []
+      },
+      "optional_coverage": {
+        "machine learning": [
+          "10.020",
+          "20.318",
+          "40.319",
+          "50.007",
+          "50.038",
+          "50.040",
+          "50.047",
+          "60.001"
+        ],
+        "cloud computing": [
+          "50.043",
+          "50.046"
+        ],
+        "data analysis": [
+          "02.174TS",
+          "10.020",
+          "10.022",
+          "10.023",
+          "20.303",
+          "30.105",
+          "30.203",
+          "40.011",
+          "40.017",
+          "50.038"
+        ],
+        "database management": [
+          "50.043"
+        ],
+        "project management": [
+          "01.018",
+          "01.019",
+          "20.320",
+          "30.007",
+          "40.011",
+          "50.055"
+        ],
+        "human-computer interaction": [
+          "02.164HT",
+          "60.005"
+        ],
+        "material science": [],
+        "sustainable design": [
+          "20.103",
+          "20.111",
+          "20.112",
+          "20.304",
+          "20.307",
+          "20.312",
+          "20.313",
+          "20.316",
+          "20.320",
+          "30.316"
+        ]
+      },
+      "coverage_rate": 0.833
+    },
+    "BIM Specialist": {
+      "pillar": "ASD",
+      "industry": "architecture and engineering",
+      "essential_skills": [
+        "building information modeling",
+        "project management",
+        "collaboration",
+        "visualization techniques",
+        "design analysis",
+        "data management",
+        "communication",
+        "regulatory compliance",
+        "problem solving",
+        "critical thinking",
+        "workflow optimization",
+        "quality assurance"
+      ],
+      "optional_skills": [
+        "sustainability practices",
+        "risk management",
+        "cost estimation",
+        "client relations",
+        "site analysis",
+        "automation techniques",
+        "digital fabrication",
+        "information technology"
+      ],
+      "essential_coverage": {
+        "building information modeling": [
+          "20.213"
+        ],
+        "project management": [
+          "01.018",
+          "01.019",
+          "20.320",
+          "30.007",
+          "40.011",
+          "50.055"
+        ],
+        "collaboration": [
+          "01.018",
+          "01.019",
+          "01.020",
+          "02.137DH",
+          "02.167HT",
+          "20.322"
+        ],
+        "visualization techniques": [
+          "10.022",
+          "20.317",
+          "40.011",
+          "40.016",
+          "50.038"
+        ],
+        "design analysis": [
+          "01.101",
+          "02.005",
+          "20.102",
+          "20.223",
+          "20.311",
+          "30.007",
+          "30.110",
+          "60.005"
+        ],
+        "data management": [],
+        "communication": [
+          "02.165TS",
+          "03.007B",
+          "20.213"
+        ],
+        "regulatory compliance": [],
+        "problem solving": [
+          "01.018",
+          "01.019",
+          "01.020",
+          "10.025",
+          "30.203",
+          "40.260",
+          "60.004"
+        ],
+        "critical thinking": [
+          "01.019",
+          "02.001",
+          "02.132DH",
+          "02.135HT",
+          "02.140TS",
+          "02.172DH",
+          "02.179TS",
+          "02.211",
+          "02.217",
+          "10.016",
+          "20.304",
+          "60.006"
+        ],
+        "workflow optimization": [],
+        "quality assurance": [
+          "30.120",
+          "40.250"
+        ]
+      },
+      "optional_coverage": {
+        "sustainability practices": [
+          "02.152TS",
+          "02.166TS",
+          "02.167HT",
+          "02.177"
+        ],
+        "risk management": [
+          "20.320",
+          "30.007",
+          "30.117",
+          "30.123"
+        ],
+        "cost estimation": [
+          "30.120",
+          "40.011",
+          "40.012",
+          "50.043"
+        ],
+        "client relations": [],
+        "site analysis": [
+          "20.111",
+          "20.112"
+        ],
+        "automation techniques": [
+          "30.201"
+        ],
+        "digital fabrication": [
+          "01.119",
+          "10.024",
+          "20.212",
+          "20.301",
+          "20.316",
+          "20.317",
+          "30.316"
+        ],
+        "information technology": [
+          "02.201TS"
+        ]
+      },
+      "coverage_rate": 0.75
+    },
+    "Product Engineer": {
+      "pillar": "EPD",
+      "industry": "technology",
+      "essential_skills": [
+        "product design",
+        "prototyping",
+        "user experience",
+        "problem solving",
+        "project management",
+        "data analysis",
+        "collaboration",
+        "communication",
+        "mechanical design",
+        "electrical design",
+        "design thinking",
+        "quality assurance"
+      ],
+      "optional_skills": [
+        "sustainability principles",
+        "market research",
+        "regulatory compliance",
+        "agile methodologies",
+        "statistical analysis",
+        "software testing",
+        "version control",
+        "cloud computing"
+      ],
+      "essential_coverage": {
+        "product design": [
+          "02.177",
+          "30.111",
+          "60.003"
+        ],
+        "prototyping": [
+          "01.019",
+          "01.020",
+          "02.179TS",
+          "03.007A",
+          "03.007B",
+          "20.212",
+          "20.316",
+          "30.007",
+          "30.316",
+          "50.033",
+          "60.003",
+          "60.004",
+          "60.005"
+        ],
+        "user experience": [
+          "50.006",
+          "60.004"
+        ],
+        "problem solving": [
+          "01.018",
+          "01.019",
+          "01.020",
+          "10.025",
+          "30.203",
+          "40.260",
+          "60.004"
+        ],
+        "project management": [
+          "01.018",
+          "01.019",
+          "20.320",
+          "30.007",
+          "40.011",
+          "50.055"
+        ],
+        "data analysis": [
+          "02.174TS",
+          "10.020",
+          "10.022",
+          "10.023",
+          "20.303",
+          "30.105",
+          "30.203",
+          "40.011",
+          "40.017",
+          "50.038"
+        ],
+        "collaboration": [
+          "01.018",
+          "01.019",
+          "01.020",
+          "02.137DH",
+          "02.167HT",
+          "20.322"
+        ],
+        "communication": [
+          "02.165TS",
+          "03.007B",
+          "20.213"
+        ],
+        "mechanical design": [
+          "30.007"
+        ],
+        "electrical design": [],
+        "design thinking": [
+          "01.018",
+          "01.019",
+          "01.020",
+          "03.007A",
+          "20.101",
+          "20.221",
+          "20.224",
+          "20.319",
+          "20.322",
+          "60.004"
+        ],
+        "quality assurance": [
+          "30.120",
+          "40.250"
+        ]
+      },
+      "optional_coverage": {
+        "sustainability principles": [
+          "02.152TS",
+          "02.166TS",
+          "02.167HT",
+          "02.177",
+          "40.230"
+        ],
+        "market research": [
+          "01.106"
+        ],
+        "regulatory compliance": [],
+        "agile methodologies": [],
+        "statistical analysis": [
+          "02.174TS",
+          "10.020",
+          "10.022",
+          "10.023",
+          "20.303",
+          "30.105",
+          "40.011",
+          "40.017",
+          "50.038"
+        ],
+        "software testing": [
+          "30.007",
+          "30.110",
+          "50.003",
+          "50.053"
+        ],
+        "version control": [],
+        "cloud computing": [
+          "50.043",
+          "50.046"
+        ]
+      },
+      "coverage_rate": 0.917
+    },
+    "Design Engineer": {
+      "pillar": "EPD",
+      "industry": "engineering design",
+      "essential_skills": [
+        "problem solving",
+        "design thinking",
+        "prototyping",
+        "simulation techniques",
+        "material science",
+        "mechanical design",
+        "system dynamics",
+        "technical drawing",
+        "product lifecycle management",
+        "ergonomics",
+        "statistical analysis",
+        "data analysis"
+      ],
+      "optional_skills": [
+        "project management",
+        "cloud computing",
+        "innovation management",
+        "user experience design",
+        "sustainability principles",
+        "multidisciplinary collaboration",
+        "virtual reality design",
+        "automated testing"
+      ],
+      "essential_coverage": {
+        "problem solving": [
+          "01.018",
+          "01.019",
+          "01.020",
+          "10.025",
+          "30.203",
+          "40.260",
+          "60.004"
+        ],
+        "design thinking": [
+          "01.018",
+          "01.019",
+          "01.020",
+          "03.007A",
+          "20.101",
+          "20.221",
+          "20.224",
+          "20.319",
+          "20.322",
+          "60.004"
+        ],
+        "prototyping": [
+          "01.019",
+          "01.020",
+          "02.179TS",
+          "03.007A",
+          "03.007B",
+          "20.212",
+          "20.316",
+          "30.007",
+          "30.316",
+          "50.033",
+          "60.003",
+          "60.004",
+          "60.005"
+        ],
+        "simulation techniques": [
+          "10.023",
+          "40.015",
+          "40.321",
+          "60.008"
+        ],
+        "material science": [],
+        "mechanical design": [
+          "30.007"
+        ],
+        "system dynamics": [
+          "10.015",
+          "20.201",
+          "30.104",
+          "30.119",
+          "40.015"
+        ],
+        "technical drawing": [
+          "20.099"
+        ],
+        "product lifecycle management": [],
+        "ergonomics": [],
+        "statistical analysis": [
+          "02.174TS",
+          "10.020",
+          "10.022",
+          "10.023",
+          "20.303",
+          "30.105",
+          "40.011",
+          "40.017",
+          "50.038"
+        ],
+        "data analysis": [
+          "02.174TS",
+          "10.020",
+          "10.022",
+          "10.023",
+          "20.303",
+          "30.105",
+          "30.203",
+          "40.011",
+          "40.017",
+          "50.038"
+        ]
+      },
+      "optional_coverage": {
+        "project management": [
+          "01.018",
+          "01.019",
+          "20.320",
+          "30.007",
+          "40.011",
+          "50.055"
+        ],
+        "cloud computing": [
+          "50.043",
+          "50.046"
+        ],
+        "innovation management": [
+          "30.007"
+        ],
+        "user experience design": [
+          "50.006",
+          "60.004"
+        ],
+        "sustainability principles": [
+          "02.152TS",
+          "02.166TS",
+          "02.167HT",
+          "02.177",
+          "40.230"
+        ],
+        "multidisciplinary collaboration": [
+          "01.018",
+          "01.019",
+          "01.020",
+          "02.167HT",
+          "20.322"
+        ],
+        "virtual reality design": [],
+        "automated testing": [
+          "50.003",
+          "50.053"
+        ]
+      },
+      "coverage_rate": 0.75
+    },
+    "Mechanical Engineer": {
+      "pillar": "EPD",
+      "industry": "engineering",
+      "essential_skills": [
+        "mechanical design",
+        "materials science",
+        "thermodynamics",
+        "fluid mechanics",
+        "mechanical systems",
+        "finite element analysis",
+        "data analysis",
+        "project management",
+        "problem solving",
+        "engineering principles",
+        "statistical analysis",
+        "design thinking"
+      ],
+      "optional_skills": [
+        "computational mechanics",
+        "robotics",
+        "sustainable engineering",
+        "manufacturing processes",
+        "product lifecycle management",
+        "control systems",
+        "technical writing",
+        "collaborative teamwork"
+      ],
+      "essential_coverage": {
+        "mechanical design": [
+          "30.007"
+        ],
+        "materials science": [
+          "30.105"
+        ],
+        "thermodynamics": [
+          "10.015",
+          "30.109"
+        ],
+        "fluid mechanics": [
+          "30.103"
+        ],
+        "mechanical systems": [
+          "30.113"
+        ],
+        "finite element analysis": [],
+        "data analysis": [
+          "02.174TS",
+          "10.020",
+          "10.022",
+          "10.023",
+          "20.303",
+          "30.105",
+          "30.203",
+          "40.011",
+          "40.017",
+          "50.038"
+        ],
+        "project management": [
+          "01.018",
+          "01.019",
+          "20.320",
+          "30.007",
+          "40.011",
+          "50.055"
+        ],
+        "problem solving": [
+          "01.018",
+          "01.019",
+          "01.020",
+          "10.025",
+          "30.203",
+          "40.260",
+          "60.004"
+        ],
+        "engineering principles": [
+          "30.123"
+        ],
+        "statistical analysis": [
+          "02.174TS",
+          "10.020",
+          "10.022",
+          "10.023",
+          "20.303",
+          "30.105",
+          "40.011",
+          "40.017",
+          "50.038"
+        ],
+        "design thinking": [
+          "01.018",
+          "01.019",
+          "01.020",
+          "03.007A",
+          "20.101",
+          "20.221",
+          "20.224",
+          "20.319",
+          "20.322",
+          "60.004"
+        ]
+      },
+      "optional_coverage": {
+        "computational mechanics": [],
+        "robotics": [
+          "20.316",
+          "30.119"
+        ],
+        "sustainable engineering": [
+          "20.111",
+          "20.112",
+          "20.304",
+          "20.316",
+          "20.320",
+          "30.316"
+        ],
+        "manufacturing processes": [
+          "30.120",
+          "30.123",
+          "40.012"
+        ],
+        "product lifecycle management": [],
+        "control systems": [
+          "30.119"
+        ],
+        "technical writing": [],
+        "collaborative teamwork": []
+      },
+      "coverage_rate": 0.917
+    },
+    "Robotics Engineer": {
+      "pillar": "EPD",
+      "industry": "technology and engineering",
+      "essential_skills": [
+        "robotics principles",
+        "programming",
+        "control systems",
+        "mechanical design",
+        "electrical engineering",
+        "sensors and actuators",
+        "data structures",
+        "computer networks",
+        "algorithm design",
+        "image processing",
+        "system integration",
+        "embedded systems"
+      ],
+      "optional_skills": [
+        "machine learning",
+        "cloud computing",
+        "statistical analysis",
+        "project management",
+        "computer vision",
+        "human-robot interaction",
+        "software development methodologies",
+        "prototyping techniques"
+      ],
+      "essential_coverage": {
+        "robotics principles": [],
+        "programming": [
+          "10.020",
+          "10.025",
+          "50.051"
+        ],
+        "control systems": [
+          "30.119"
+        ],
+        "mechanical design": [
+          "30.007"
+        ],
+        "electrical engineering": [],
+        "sensors and actuators": [],
+        "data structures": [
+          "10.020",
+          "50.001",
+          "50.004"
+        ],
+        "computer networks": [
+          "50.012"
+        ],
+        "algorithm design": [
+          "10.020",
+          "10.026",
+          "30.100",
+          "30.119",
+          "50.004",
+          "50.007",
+          "50.040",
+          "50.047"
+        ],
+        "image processing": [],
+        "system integration": [],
+        "embedded systems": [
+          "50.046"
+        ]
+      },
+      "optional_coverage": {
+        "machine learning": [
+          "10.020",
+          "20.318",
+          "40.319",
+          "50.007",
+          "50.038",
+          "50.040",
+          "50.047",
+          "60.001"
+        ],
+        "cloud computing": [
+          "50.043",
+          "50.046"
+        ],
+        "statistical analysis": [
+          "02.174TS",
+          "10.020",
+          "10.022",
+          "10.023",
+          "20.303",
+          "30.105",
+          "40.011",
+          "40.017",
+          "50.038"
+        ],
+        "project management": [
+          "01.018",
+          "01.019",
+          "20.320",
+          "30.007",
+          "40.011",
+          "50.055"
+        ],
+        "computer vision": [
+          "20.224",
+          "30.119",
+          "50.035",
+          "50.047"
+        ],
+        "human-robot interaction": [
+          "02.164HT"
+        ],
+        "software development methodologies": [],
+        "prototyping techniques": [
+          "01.019",
+          "01.020",
+          "03.007A",
+          "03.007B",
+          "20.212",
+          "30.007",
+          "30.316",
+          "50.033",
+          "60.003",
+          "60.004",
+          "60.005"
+        ]
+      },
+      "coverage_rate": 0.583
+    },
+    "R&D Engineer": {
+      "pillar": "EPD",
+      "industry": "technology and engineering",
+      "essential_skills": [
+        "problem solving",
+        "analytical thinking",
+        "data analysis",
+        "research methodology",
+        "experimental design",
+        "prototyping",
+        "technical writing",
+        "collaboration",
+        "product development",
+        "project management",
+        "critical thinking",
+        "communication"
+      ],
+      "optional_skills": [
+        "machine learning",
+        "cloud computing",
+        "statistical analysis",
+        "resource optimization",
+        "design thinking",
+        "intellectual property",
+        "systems engineering",
+        "market analysis"
+      ],
+      "essential_coverage": {
+        "problem solving": [
+          "01.018",
+          "01.019",
+          "01.020",
+          "10.025",
+          "30.203",
+          "40.260",
+          "60.004"
+        ],
+        "analytical thinking": [
+          "30.111"
+        ],
+        "data analysis": [
+          "02.174TS",
+          "10.020",
+          "10.022",
+          "10.023",
+          "20.303",
+          "30.105",
+          "30.203",
+          "40.011",
+          "40.017",
+          "50.038"
+        ],
+        "research methodology": [
+          "02.210TS",
+          "02.216TS",
+          "02.218TS",
+          "20.316",
+          "30.316"
+        ],
+        "experimental design": [
+          "20.316",
+          "30.111"
+        ],
+        "prototyping": [
+          "01.019",
+          "01.020",
+          "02.179TS",
+          "03.007A",
+          "03.007B",
+          "20.212",
+          "20.316",
+          "30.007",
+          "30.316",
+          "50.033",
+          "60.003",
+          "60.004",
+          "60.005"
+        ],
+        "technical writing": [],
+        "collaboration": [
+          "01.018",
+          "01.019",
+          "01.020",
+          "02.137DH",
+          "02.167HT",
+          "20.322"
+        ],
+        "product development": [
+          "02.177",
+          "30.111",
+          "30.123",
+          "60.003"
+        ],
+        "project management": [
+          "01.018",
+          "01.019",
+          "20.320",
+          "30.007",
+          "40.011",
+          "50.055"
+        ],
+        "critical thinking": [
+          "01.019",
+          "02.001",
+          "02.132DH",
+          "02.135HT",
+          "02.140TS",
+          "02.172DH",
+          "02.179TS",
+          "02.211",
+          "02.217",
+          "10.016",
+          "20.304",
+          "60.006"
+        ],
+        "communication": [
+          "02.165TS",
+          "03.007B",
+          "20.213"
+        ]
+      },
+      "optional_coverage": {
+        "machine learning": [
+          "10.020",
+          "20.318",
+          "40.319",
+          "50.007",
+          "50.038",
+          "50.040",
+          "50.047",
+          "60.001"
+        ],
+        "cloud computing": [
+          "50.043",
+          "50.046"
+        ],
+        "statistical analysis": [
+          "02.174TS",
+          "10.020",
+          "10.022",
+          "10.023",
+          "20.303",
+          "30.105",
+          "40.011",
+          "40.017",
+          "50.038"
+        ],
+        "resource optimization": [
+          "20.320",
+          "60.008"
+        ],
+        "design thinking": [
+          "01.018",
+          "01.019",
+          "01.020",
+          "03.007A",
+          "20.101",
+          "20.221",
+          "20.224",
+          "20.319",
+          "20.322",
+          "60.004"
+        ],
+        "intellectual property": [
+          "01.106"
+        ],
+        "systems engineering": [
+          "30.113"
+        ],
+        "market analysis": [
+          "01.106",
+          "02.231TS"
+        ]
+      },
+      "coverage_rate": 0.917
+    },
+    "Business Analyst": {
+      "pillar": "ESD",
+      "industry": "technology and engineering",
+      "essential_skills": [
+        "data analysis",
+        "statistical analysis",
+        "business process modeling",
+        "requirements gathering",
+        "stakeholder engagement",
+        "critical thinking",
+        "problem solving",
+        "communication",
+        "data visualization",
+        "project management",
+        "strategic planning",
+        "process optimization"
+      ],
+      "optional_skills": [
+        "business intelligence",
+        "agile methodology",
+        "change management",
+        "financial analysis",
+        "market research",
+        "user experience design",
+        "performance metrics",
+        "risk assessment"
+      ],
+      "essential_coverage": {
+        "data analysis": [
+          "02.174TS",
+          "10.020",
+          "10.022",
+          "10.023",
+          "20.303",
+          "30.105",
+          "30.203",
+          "40.011",
+          "40.017",
+          "50.038"
+        ],
+        "statistical analysis": [
+          "02.174TS",
+          "10.020",
+          "10.022",
+          "10.023",
+          "20.303",
+          "30.105",
+          "40.011",
+          "40.017",
+          "50.038"
+        ],
+        "business process modeling": [],
+        "requirements gathering": [],
+        "stakeholder engagement": [
+          "03.007A"
+        ],
+        "critical thinking": [
+          "01.019",
+          "02.001",
+          "02.132DH",
+          "02.135HT",
+          "02.140TS",
+          "02.172DH",
+          "02.179TS",
+          "02.211",
+          "02.217",
+          "10.016",
+          "20.304",
+          "60.006"
+        ],
+        "problem solving": [
+          "01.018",
+          "01.019",
+          "01.020",
+          "10.025",
+          "30.203",
+          "40.260",
+          "60.004"
+        ],
+        "communication": [
+          "02.165TS",
+          "03.007B",
+          "20.213"
+        ],
+        "data visualization": [
+          "10.022",
+          "40.011",
+          "40.016",
+          "50.038"
+        ],
+        "project management": [
+          "01.018",
+          "01.019",
+          "20.320",
+          "30.007",
+          "40.011",
+          "50.055"
+        ],
+        "strategic planning": [
+          "02.202",
+          "40.250"
+        ],
+        "process optimization": [
+          "30.120",
+          "60.008"
+        ]
+      },
+      "optional_coverage": {
+        "business intelligence": [],
+        "agile methodology": [],
+        "change management": [],
+        "financial analysis": [
+          "01.106",
+          "40.011",
+          "40.323",
+          "40.324"
+        ],
+        "market research": [
+          "01.106"
+        ],
+        "user experience design": [
+          "50.006",
+          "60.004"
+        ],
+        "performance metrics": [
+          "02.164HT",
+          "20.201",
+          "20.202",
+          "20.213",
+          "20.320",
+          "40.318",
+          "40.320",
+          "40.321",
+          "40.323",
+          "50.002",
+          "50.005"
+        ],
+        "risk assessment": [
+          "20.320",
+          "30.007",
+          "30.117",
+          "30.123"
+        ]
+      },
+      "coverage_rate": 0.833
+    },
+    "Operations Analyst": {
+      "pillar": "ESD",
+      "industry": "technology and engineering",
+      "essential_skills": [
+        "data analysis",
+        "statistical analysis",
+        "problem solving",
+        "critical thinking",
+        "data visualization",
+        "process improvement",
+        "project management",
+        "database management",
+        "quantitative reasoning",
+        "business analysis",
+        "communication skills",
+        "data interpretation"
+      ],
+      "optional_skills": [
+        "cloud computing",
+        "version control",
+        "team collaboration",
+        "customer relationship management",
+        "risk management",
+        "machine learning",
+        "data mining",
+        "forecasting"
+      ],
+      "essential_coverage": {
+        "data analysis": [
+          "02.174TS",
+          "10.020",
+          "10.022",
+          "10.023",
+          "20.303",
+          "30.105",
+          "30.203",
+          "40.011",
+          "40.017",
+          "50.038"
+        ],
+        "statistical analysis": [
+          "02.174TS",
+          "10.020",
+          "10.022",
+          "10.023",
+          "20.303",
+          "30.105",
+          "40.011",
+          "40.017",
+          "50.038"
+        ],
+        "problem solving": [
+          "01.018",
+          "01.019",
+          "01.020",
+          "10.025",
+          "30.203",
+          "40.260",
+          "60.004"
+        ],
+        "critical thinking": [
+          "01.019",
+          "02.001",
+          "02.132DH",
+          "02.135HT",
+          "02.140TS",
+          "02.172DH",
+          "02.179TS",
+          "02.211",
+          "02.217",
+          "10.016",
+          "20.304",
+          "60.006"
+        ],
+        "data visualization": [
+          "10.022",
+          "40.011",
+          "40.016",
+          "50.038"
+        ],
+        "process improvement": [],
+        "project management": [
+          "01.018",
+          "01.019",
+          "20.320",
+          "30.007",
+          "40.011",
+          "50.055"
+        ],
+        "database management": [
+          "50.043"
+        ],
+        "quantitative reasoning": [
+          "40.319"
+        ],
+        "business analysis": [
+          "01.106"
+        ],
+        "communication skills": [
+          "02.001"
+        ],
+        "data interpretation": [
+          "02.210TS"
+        ]
+      },
+      "optional_coverage": {
+        "cloud computing": [
+          "50.043",
+          "50.046"
+        ],
+        "version control": [],
+        "team collaboration": [
+          "02.137DH"
+        ],
+        "customer relationship management": [],
+        "risk management": [
+          "20.320",
+          "30.007",
+          "30.117",
+          "30.123"
+        ],
+        "machine learning": [
+          "10.020",
+          "20.318",
+          "40.319",
+          "50.007",
+          "50.038",
+          "50.040",
+          "50.047",
+          "60.001"
+        ],
+        "data mining": [],
+        "forecasting": [
+          "01.107",
+          "40.011"
+        ]
+      },
+      "coverage_rate": 0.917
+    },
+    "Data Analyst": {
+      "pillar": "ESD",
+      "industry": "technology",
+      "essential_skills": [
+        "data analysis",
+        "statistical analysis",
+        "data visualization",
+        "database management",
+        "programming",
+        "data cleaning",
+        "data interpretation",
+        "critical thinking",
+        "problem solving",
+        "communication",
+        "quantitative reasoning",
+        "data mining"
+      ],
+      "optional_skills": [
+        "cloud computing",
+        "machine learning",
+        "project management",
+        "business analysis",
+        "data governance",
+        "data ethics",
+        "storytelling",
+        "presentation skills"
+      ],
+      "essential_coverage": {
+        "data analysis": [
+          "02.174TS",
+          "10.020",
+          "10.022",
+          "10.023",
+          "20.303",
+          "30.105",
+          "30.203",
+          "40.011",
+          "40.017",
+          "50.038"
+        ],
+        "statistical analysis": [
+          "02.174TS",
+          "10.020",
+          "10.022",
+          "10.023",
+          "20.303",
+          "30.105",
+          "40.011",
+          "40.017",
+          "50.038"
+        ],
+        "data visualization": [
+          "10.022",
+          "40.011",
+          "40.016",
+          "50.038"
+        ],
+        "database management": [
+          "50.043"
+        ],
+        "programming": [
+          "10.020",
+          "10.025",
+          "50.051"
+        ],
+        "data cleaning": [
+          "20.318"
+        ],
+        "data interpretation": [
+          "02.210TS"
+        ],
+        "critical thinking": [
+          "01.019",
+          "02.001",
+          "02.132DH",
+          "02.135HT",
+          "02.140TS",
+          "02.172DH",
+          "02.179TS",
+          "02.211",
+          "02.217",
+          "10.016",
+          "20.304",
+          "60.006"
+        ],
+        "problem solving": [
+          "01.018",
+          "01.019",
+          "01.020",
+          "10.025",
+          "30.203",
+          "40.260",
+          "60.004"
+        ],
+        "communication": [
+          "02.165TS",
+          "03.007B",
+          "20.213"
+        ],
+        "quantitative reasoning": [
+          "40.319"
+        ],
+        "data mining": []
+      },
+      "optional_coverage": {
+        "cloud computing": [
+          "50.043",
+          "50.046"
+        ],
+        "machine learning": [
+          "10.020",
+          "20.318",
+          "40.319",
+          "50.007",
+          "50.038",
+          "50.040",
+          "50.047",
+          "60.001"
+        ],
+        "project management": [
+          "01.018",
+          "01.019",
+          "20.320",
+          "30.007",
+          "40.011",
+          "50.055"
+        ],
+        "business analysis": [
+          "01.106"
+        ],
+        "data governance": [],
+        "data ethics": [],
+        "storytelling": [
+          "02.156DH"
+        ],
+        "presentation skills": []
+      },
+      "coverage_rate": 0.917
+    },
+    "Project Manager": {
+      "pillar": "ESD",
+      "industry": "technology and engineering",
+      "essential_skills": [
+        "project planning",
+        "risk management",
+        "stakeholder management",
+        "resource allocation",
+        "communication",
+        "team leadership",
+        "time management",
+        "budget management",
+        "problem solving",
+        "critical thinking",
+        "strategic planning",
+        "quality assurance"
+      ],
+      "optional_skills": [
+        "agile methodologies",
+        "change management",
+        "data analysis",
+        "conflict resolution",
+        "negotiation",
+        "process improvement",
+        "scheduling techniques",
+        "vendor management"
+      ],
+      "essential_coverage": {
+        "project planning": [
+          "01.018",
+          "01.019",
+          "30.007",
+          "40.011",
+          "50.055"
+        ],
+        "risk management": [
+          "20.320",
+          "30.007",
+          "30.117",
+          "30.123"
+        ],
+        "stakeholder management": [
+          "03.007A"
+        ],
+        "resource allocation": [
+          "02.146",
+          "20.320",
+          "60.008"
+        ],
+        "communication": [
+          "02.165TS",
+          "03.007B",
+          "20.213"
+        ],
+        "team leadership": [],
+        "time management": [],
+        "budget management": [
+          "20.320"
+        ],
+        "problem solving": [
+          "01.018",
+          "01.019",
+          "01.020",
+          "10.025",
+          "30.203",
+          "40.260",
+          "60.004"
+        ],
+        "critical thinking": [
+          "01.019",
+          "02.001",
+          "02.132DH",
+          "02.135HT",
+          "02.140TS",
+          "02.172DH",
+          "02.179TS",
+          "02.211",
+          "02.217",
+          "10.016",
+          "20.304",
+          "60.006"
+        ],
+        "strategic planning": [
+          "02.202",
+          "40.250"
+        ],
+        "quality assurance": [
+          "30.120",
+          "40.250"
+        ]
+      },
+      "optional_coverage": {
+        "agile methodologies": [],
+        "change management": [],
+        "data analysis": [
+          "02.174TS",
+          "10.020",
+          "10.022",
+          "10.023",
+          "20.303",
+          "30.105",
+          "30.203",
+          "40.011",
+          "40.017",
+          "50.038"
+        ],
+        "conflict resolution": [],
+        "negotiation": [],
+        "process improvement": [],
+        "scheduling techniques": [
+          "20.320"
+        ],
+        "vendor management": []
+      },
+      "coverage_rate": 0.833
+    },
+    "Operations Manager": {
+      "pillar": "ESD",
+      "industry": "technology and engineering",
+      "essential_skills": [
+        "project management",
+        "process improvement",
+        "data analysis",
+        "supply chain management",
+        "team leadership",
+        "strategic planning",
+        "communication skills",
+        "problem solving",
+        "risk management",
+        "budget management",
+        "stakeholder management",
+        "quality assurance"
+      ],
+      "optional_skills": [
+        "performance metrics",
+        "cost analysis",
+        "logistics planning",
+        "inventory management",
+        "customer relationship management",
+        "change management",
+        "business process modeling",
+        "negotiation skills"
+      ],
+      "essential_coverage": {
+        "project management": [
+          "01.018",
+          "01.019",
+          "20.320",
+          "30.007",
+          "40.011",
+          "50.055"
+        ],
+        "process improvement": [],
+        "data analysis": [
+          "02.174TS",
+          "10.020",
+          "10.022",
+          "10.023",
+          "20.303",
+          "30.105",
+          "30.203",
+          "40.011",
+          "40.017",
+          "50.038"
+        ],
+        "supply chain management": [
+          "02.163",
+          "40.012",
+          "40.260",
+          "40.318"
+        ],
+        "team leadership": [],
+        "strategic planning": [
+          "02.202",
+          "40.250"
+        ],
+        "communication skills": [
+          "02.001"
+        ],
+        "problem solving": [
+          "01.018",
+          "01.019",
+          "01.020",
+          "10.025",
+          "30.203",
+          "40.260",
+          "60.004"
+        ],
+        "risk management": [
+          "20.320",
+          "30.007",
+          "30.117",
+          "30.123"
+        ],
+        "budget management": [
+          "20.320"
+        ],
+        "stakeholder management": [
+          "03.007A"
+        ],
+        "quality assurance": [
+          "30.120",
+          "40.250"
+        ]
+      },
+      "optional_coverage": {
+        "performance metrics": [
+          "02.164HT",
+          "20.201",
+          "20.202",
+          "20.213",
+          "20.320",
+          "40.318",
+          "40.320",
+          "40.321",
+          "40.323",
+          "50.002",
+          "50.005"
+        ],
+        "cost analysis": [
+          "30.120",
+          "40.011",
+          "40.012",
+          "50.043"
+        ],
+        "logistics planning": [
+          "40.318"
+        ],
+        "inventory management": [
+          "40.012",
+          "40.260",
+          "40.318"
+        ],
+        "customer relationship management": [],
+        "change management": [],
+        "business process modeling": [],
+        "negotiation skills": []
+      },
+      "coverage_rate": 0.833
+    },
+    "Software Engineer": {
+      "pillar": "ISTD",
+      "industry": "technology",
+      "essential_skills": [
+        "programming",
+        "data structures",
+        "algorithm design",
+        "software development",
+        "debugging",
+        "version control",
+        "system architecture",
+        "problem solving",
+        "technical writing",
+        "cloud computing",
+        "computer networks",
+        "database management",
+        "testing methodologies"
+      ],
+      "optional_skills": [
+        "machine learning",
+        "mobile development",
+        "user interface design",
+        "cybersecurity",
+        "DevOps practices",
+        "agile methodologies",
+        "API design",
+        "project management"
+      ],
+      "essential_coverage": {
+        "programming": [
+          "10.020",
+          "10.025",
+          "50.051"
+        ],
+        "data structures": [
+          "10.020",
+          "50.001",
+          "50.004"
+        ],
+        "algorithm design": [
+          "10.020",
+          "10.026",
+          "30.100",
+          "30.119",
+          "50.004",
+          "50.007",
+          "50.040",
+          "50.047"
+        ],
+        "software development": [],
+        "debugging": [
+          "30.110",
+          "50.001"
+        ],
+        "version control": [],
+        "system architecture": [
+          "20.201",
+          "30.201",
+          "40.320",
+          "50.002",
+          "50.005",
+          "50.046",
+          "60.008"
+        ],
+        "problem solving": [
+          "01.018",
+          "01.019",
+          "01.020",
+          "10.025",
+          "30.203",
+          "40.260",
+          "60.004"
+        ],
+        "technical writing": [],
+        "cloud computing": [
+          "50.043",
+          "50.046"
+        ],
+        "computer networks": [
+          "50.012"
+        ],
+        "database management": [
+          "50.043"
+        ],
+        "testing methodologies": []
+      },
+      "optional_coverage": {
+        "machine learning": [
+          "10.020",
+          "20.318",
+          "40.319",
+          "50.007",
+          "50.038",
+          "50.040",
+          "50.047",
+          "60.001"
+        ],
+        "mobile development": [],
+        "user interface design": [
+          "02.164HT",
+          "20.317",
+          "50.001",
+          "50.006",
+          "50.033",
+          "50.052"
+        ],
+        "cybersecurity": [],
+        "DevOps practices": [],
+        "agile methodologies": [],
+        "API design": [],
+        "project management": [
+          "01.018",
+          "01.019",
+          "20.320",
+          "30.007",
+          "40.011",
+          "50.055"
+        ]
+      },
+      "coverage_rate": 0.692
+    },
+    "Full Stack Engineer": {
+      "pillar": "ISTD",
+      "industry": "technology",
+      "essential_skills": [
+        "programming",
+        "database management",
+        "web development",
+        "version control",
+        "cloud computing",
+        "data structures",
+        "user experience design",
+        "api development",
+        "software testing",
+        "agile methodology",
+        "computer networks",
+        "security best practices",
+        "problem solving"
+      ],
+      "optional_skills": [
+        "machine learning",
+        "mobile development",
+        "containerization",
+        "microservices architecture",
+        "performance optimization",
+        "devops methodologies",
+        "data analysis",
+        "system design"
+      ],
+      "essential_coverage": {
+        "programming": [
+          "10.020",
+          "10.025",
+          "50.051"
+        ],
+        "database management": [
+          "50.043"
+        ],
+        "web development": [
+          "60.004"
+        ],
+        "version control": [],
+        "cloud computing": [
+          "50.043",
+          "50.046"
+        ],
+        "data structures": [
+          "10.020",
+          "50.001",
+          "50.004"
+        ],
+        "user experience design": [
+          "50.006",
+          "60.004"
+        ],
+        "api development": [],
+        "software testing": [
+          "30.007",
+          "30.110",
+          "50.003",
+          "50.053"
+        ],
+        "agile methodology": [],
+        "computer networks": [
+          "50.012"
+        ],
+        "security best practices": [],
+        "problem solving": [
+          "01.018",
+          "01.019",
+          "01.020",
+          "10.025",
+          "30.203",
+          "40.260",
+          "60.004"
+        ]
+      },
+      "optional_coverage": {
+        "machine learning": [
+          "10.020",
+          "20.318",
+          "40.319",
+          "50.007",
+          "50.038",
+          "50.040",
+          "50.047",
+          "60.001"
+        ],
+        "mobile development": [],
+        "containerization": [],
+        "microservices architecture": [],
+        "performance optimization": [
+          "10.018",
+          "40.016",
+          "40.240",
+          "40.302",
+          "50.054"
+        ],
+        "devops methodologies": [],
+        "data analysis": [
+          "02.174TS",
+          "10.020",
+          "10.022",
+          "10.023",
+          "20.303",
+          "30.105",
+          "30.203",
+          "40.011",
+          "40.017",
+          "50.038"
+        ],
+        "system design": [
+          "20.201",
+          "30.100",
+          "30.201",
+          "40.320",
+          "50.002",
+          "50.005",
+          "60.008"
+        ]
+      },
+      "coverage_rate": 0.692
+    },
+    "Cybersecurity Analyst": {
+      "pillar": "ISTD",
+      "industry": "technology",
+      "essential_skills": [
+        "security protocols",
+        "threat analysis",
+        "incident response",
+        "risk assessment",
+        "vulnerability assessment",
+        "network security",
+        "penetration testing",
+        "malware analysis",
+        "data privacy",
+        "cryptography",
+        "computer forensics",
+        "regulatory compliance"
+      ],
+      "optional_skills": [
+        "cloud security",
+        "security auditing",
+        "security awareness training",
+        "data encryption",
+        "mobile security",
+        "application security",
+        "devsecops",
+        "identity management"
+      ],
+      "essential_coverage": {
+        "security protocols": [
+          "50.042"
+        ],
+        "threat analysis": [
+          "50.020"
+        ],
+        "incident response": [],
+        "risk assessment": [
+          "20.320",
+          "30.007",
+          "30.117",
+          "30.123"
+        ],
+        "vulnerability assessment": [
+          "50.020"
+        ],
+        "network security": [
+          "50.020"
+        ],
+        "penetration testing": [],
+        "malware analysis": [],
+        "data privacy": [],
+        "cryptography": [
+          "50.042"
+        ],
+        "computer forensics": [
+          "50.044"
+        ],
+        "regulatory compliance": []
+      },
+      "optional_coverage": {
+        "cloud security": [],
+        "security auditing": [],
+        "security awareness training": [],
+        "data encryption": [
+          "50.042"
+        ],
+        "mobile security": [],
+        "application security": [],
+        "devsecops": [],
+        "identity management": []
+      },
+      "coverage_rate": 0.583
+    },
+    "Data Scientist": {
+      "pillar": "ISTD",
+      "industry": "technology and engineering",
+      "essential_skills": [
+        "data analysis",
+        "statistical analysis",
+        "machine learning",
+        "data visualization",
+        "data wrangling",
+        "database management",
+        "programming",
+        "data mining",
+        "experimental design",
+        "data ethics",
+        "data storytelling",
+        "big data technologies"
+      ],
+      "optional_skills": [
+        "cloud computing",
+        "natural language processing",
+        "deep learning",
+        "business acumen",
+        "data engineering",
+        "model deployment",
+        "optimisation techniques",
+        "project management"
+      ],
+      "essential_coverage": {
+        "data analysis": [
+          "02.174TS",
+          "10.020",
+          "10.022",
+          "10.023",
+          "20.303",
+          "30.105",
+          "30.203",
+          "40.011",
+          "40.017",
+          "50.038"
+        ],
+        "statistical analysis": [
+          "02.174TS",
+          "10.020",
+          "10.022",
+          "10.023",
+          "20.303",
+          "30.105",
+          "40.011",
+          "40.017",
+          "50.038"
+        ],
+        "machine learning": [
+          "10.020",
+          "20.318",
+          "40.319",
+          "50.007",
+          "50.038",
+          "50.040",
+          "50.047",
+          "60.001"
+        ],
+        "data visualization": [
+          "10.022",
+          "40.011",
+          "40.016",
+          "50.038"
+        ],
+        "data wrangling": [],
+        "database management": [
+          "50.043"
+        ],
+        "programming": [
+          "10.020",
+          "10.025",
+          "50.051"
+        ],
+        "data mining": [],
+        "experimental design": [
+          "20.316",
+          "30.111"
+        ],
+        "data ethics": [],
+        "data storytelling": [],
+        "big data technologies": [
+          "50.038",
+          "50.043"
+        ]
+      },
+      "optional_coverage": {
+        "cloud computing": [
+          "50.043",
+          "50.046"
+        ],
+        "natural language processing": [
+          "50.039",
+          "50.040"
+        ],
+        "deep learning": [
+          "20.318",
+          "40.319",
+          "50.007",
+          "50.035",
+          "50.038",
+          "50.039",
+          "50.045",
+          "60.001"
+        ],
+        "business acumen": [],
+        "data engineering": [],
+        "model deployment": [
+          "50.055"
+        ],
+        "optimisation techniques": [
+          "01.107",
+          "10.018",
+          "40.016",
+          "40.240",
+          "40.302",
+          "40.321"
+        ],
+        "project management": [
+          "01.018",
+          "01.019",
+          "20.320",
+          "30.007",
+          "40.011",
+          "50.055"
+        ]
+      },
+      "coverage_rate": 0.667
+    },
+    "Systems Analyst": {
+      "pillar": "ISTD",
+      "industry": "technology",
+      "essential_skills": [
+        "requirements analysis",
+        "system architecture",
+        "problem solving",
+        "data analysis",
+        "business analysis",
+        "user experience design",
+        "process modeling",
+        "project management",
+        "stakeholder engagement",
+        "documentation",
+        "communication",
+        "critical thinking"
+      ],
+      "optional_skills": [
+        "agile methodologies",
+        "database management",
+        "cloud computing",
+        "data visualization",
+        "enterprise architecture",
+        "information security",
+        "software testing",
+        "workflow automation"
+      ],
+      "essential_coverage": {
+        "requirements analysis": [
+          "40.318"
+        ],
+        "system architecture": [
+          "20.201",
+          "30.201",
+          "40.320",
+          "50.002",
+          "50.005",
+          "50.046",
+          "60.008"
+        ],
+        "problem solving": [
+          "01.018",
+          "01.019",
+          "01.020",
+          "10.025",
+          "30.203",
+          "40.260",
+          "60.004"
+        ],
+        "data analysis": [
+          "02.174TS",
+          "10.020",
+          "10.022",
+          "10.023",
+          "20.303",
+          "30.105",
+          "30.203",
+          "40.011",
+          "40.017",
+          "50.038"
+        ],
+        "business analysis": [
+          "01.106"
+        ],
+        "user experience design": [
+          "50.006",
+          "60.004"
+        ],
+        "process modeling": [
+          "40.260",
+          "40.320"
+        ],
+        "project management": [
+          "01.018",
+          "01.019",
+          "20.320",
+          "30.007",
+          "40.011",
+          "50.055"
+        ],
+        "stakeholder engagement": [
+          "03.007A"
+        ],
+        "documentation": [],
+        "communication": [
+          "02.165TS",
+          "03.007B",
+          "20.213"
+        ],
+        "critical thinking": [
+          "01.019",
+          "02.001",
+          "02.132DH",
+          "02.135HT",
+          "02.140TS",
+          "02.172DH",
+          "02.179TS",
+          "02.211",
+          "02.217",
+          "10.016",
+          "20.304",
+          "60.006"
+        ]
+      },
+      "optional_coverage": {
+        "agile methodologies": [],
+        "database management": [
+          "50.043"
+        ],
+        "cloud computing": [
+          "50.043",
+          "50.046"
+        ],
+        "data visualization": [
+          "10.022",
+          "40.011",
+          "40.016",
+          "50.038"
+        ],
+        "enterprise architecture": [],
+        "information security": [
+          "50.042"
+        ],
+        "software testing": [
+          "30.007",
+          "30.110",
+          "50.003",
+          "50.053"
+        ],
+        "workflow automation": []
+      },
+      "coverage_rate": 0.917
+    },
+    "AI Engineer": {
+      "pillar": "ISTD",
+      "industry": "technology",
+      "essential_skills": [
+        "machine learning",
+        "statistical analysis",
+        "programming",
+        "data structures",
+        "algorithm design",
+        "mathematics",
+        "data preprocessing",
+        "feature engineering",
+        "cloud computing",
+        "model evaluation",
+        "data visualization",
+        "computer networks"
+      ],
+      "optional_skills": [
+        "natural language processing",
+        "deep learning",
+        "reinforcement learning",
+        "ethics in AI",
+        "big data analytics",
+        "data governance",
+        "hardware acceleration",
+        "devops"
+      ],
+      "essential_coverage": {
+        "machine learning": [
+          "10.020",
+          "20.318",
+          "40.319",
+          "50.007",
+          "50.038",
+          "50.040",
+          "50.047",
+          "60.001"
+        ],
+        "statistical analysis": [
+          "02.174TS",
+          "10.020",
+          "10.022",
+          "10.023",
+          "20.303",
+          "30.105",
+          "40.011",
+          "40.017",
+          "50.038"
+        ],
+        "programming": [
+          "10.020",
+          "10.025",
+          "50.051"
+        ],
+        "data structures": [
+          "10.020",
+          "50.001",
+          "50.004"
+        ],
+        "algorithm design": [
+          "10.020",
+          "10.026",
+          "30.100",
+          "30.119",
+          "50.004",
+          "50.007",
+          "50.040",
+          "50.047"
+        ],
+        "mathematics": [],
+        "data preprocessing": [],
+        "feature engineering": [],
+        "cloud computing": [
+          "50.043",
+          "50.046"
+        ],
+        "model evaluation": [
+          "50.040"
+        ],
+        "data visualization": [
+          "10.022",
+          "40.011",
+          "40.016",
+          "50.038"
+        ],
+        "computer networks": [
+          "50.012"
+        ]
+      },
+      "optional_coverage": {
+        "natural language processing": [
+          "50.039",
+          "50.040"
+        ],
+        "deep learning": [
+          "20.318",
+          "40.319",
+          "50.007",
+          "50.035",
+          "50.038",
+          "50.039",
+          "50.045",
+          "60.001"
+        ],
+        "reinforcement learning": [
+          "50.007",
+          "50.039"
+        ],
+        "ethics in AI": [],
+        "big data analytics": [
+          "02.151HT",
+          "50.038",
+          "50.043"
+        ],
+        "data governance": [],
+        "hardware acceleration": [],
+        "devops": []
+      },
+      "coverage_rate": 0.75
+    },
+    "Machine Learning Engineer": {
+      "pillar": "ISTD",
+      "industry": "technology",
+      "essential_skills": [
+        "machine learning",
+        "statistical analysis",
+        "data structures",
+        "programming",
+        "data mining",
+        "data visualization",
+        "algorithm design",
+        "cloud computing",
+        "problem solving",
+        "model evaluation",
+        "feature engineering",
+        "mathematics for machine learning"
+      ],
+      "optional_skills": [
+        "deep learning",
+        "big data processing",
+        "natural language processing",
+        "version control",
+        "computer networks",
+        "database management",
+        "ethical AI",
+        "distributed computing"
+      ],
+      "essential_coverage": {
+        "machine learning": [
+          "10.020",
+          "20.318",
+          "40.319",
+          "50.007",
+          "50.038",
+          "50.040",
+          "50.047",
+          "60.001"
+        ],
+        "statistical analysis": [
+          "02.174TS",
+          "10.020",
+          "10.022",
+          "10.023",
+          "20.303",
+          "30.105",
+          "40.011",
+          "40.017",
+          "50.038"
+        ],
+        "data structures": [
+          "10.020",
+          "50.001",
+          "50.004"
+        ],
+        "programming": [
+          "10.020",
+          "10.025",
+          "50.051"
+        ],
+        "data mining": [],
+        "data visualization": [
+          "10.022",
+          "40.011",
+          "40.016",
+          "50.038"
+        ],
+        "algorithm design": [
+          "10.020",
+          "10.026",
+          "30.100",
+          "30.119",
+          "50.004",
+          "50.007",
+          "50.040",
+          "50.047"
+        ],
+        "cloud computing": [
+          "50.043",
+          "50.046"
+        ],
+        "problem solving": [
+          "01.018",
+          "01.019",
+          "01.020",
+          "10.025",
+          "30.203",
+          "40.260",
+          "60.004"
+        ],
+        "model evaluation": [
+          "50.040"
+        ],
+        "feature engineering": [],
+        "mathematics for machine learning": []
+      },
+      "optional_coverage": {
+        "deep learning": [
+          "20.318",
+          "40.319",
+          "50.007",
+          "50.035",
+          "50.038",
+          "50.039",
+          "50.045",
+          "60.001"
+        ],
+        "big data processing": [
+          "02.151HT",
+          "50.038",
+          "50.043"
+        ],
+        "natural language processing": [
+          "50.039",
+          "50.040"
+        ],
+        "version control": [],
+        "computer networks": [
+          "50.012"
+        ],
+        "database management": [
+          "50.043"
+        ],
+        "ethical AI": [],
+        "distributed computing": [
+          "50.038",
+          "50.041"
+        ]
+      },
+      "coverage_rate": 0.75
+    }
+  },
+  "skill_to_courses": {
+    "design thinking": [
+      "01.018",
+      "01.019",
+      "03.007A",
+      "20.101",
+      "20.221",
+      "20.322",
+      "60.004"
+    ],
+    "problem solving": [
+      "01.018",
+      "01.019",
+      "01.020",
+      "10.025",
+      "60.004"
+    ],
+    "interdisciplinary collaboration": [
+      "01.018",
+      "01.019",
+      "01.020",
+      "02.167HT"
+    ],
+    "project management": [
+      "01.018",
+      "01.019",
+      "30.007",
+      "50.055"
+    ],
+    "creative thinking": [
+      "01.018"
+    ],
+    "user-centered design": [
+      "01.018",
+      "01.019",
+      "01.020"
+    ],
+    "prototyping": [
+      "01.019",
+      "01.020",
+      "03.007A",
+      "30.007",
+      "30.316",
+      "60.003",
+      "60.004",
+      "60.005"
+    ],
+    "creative ideation": [
+      "01.019"
+    ],
+    "critical thinking": [
+      "01.019",
+      "02.001",
+      "02.132DH",
+      "02.135HT",
+      "02.140TS",
+      "02.172DH",
+      "02.179TS",
+      "02.211",
+      "02.217",
+      "10.016",
+      "20.304",
+      "60.006"
+    ],
+    "design thinking principles": [
+      "01.020"
+    ],
+    "creative brainstorming": [
+      "01.020"
+    ],
+    "iterative testing": [
+      "01.020"
+    ],
+    "design-centric methodology": [
+      "01.020"
+    ],
+    "global health": [
+      "01.101"
+    ],
+    "health disparities": [
+      "01.101"
+    ],
+    "disease burden": [
+      "01.101"
+    ],
+    "sustainable development goals": [
+      "01.101",
+      "02.166TS"
+    ],
+    "health technology design": [
+      "01.101"
+    ],
+    "public health measures": [
+      "01.101"
+    ],
+    "diagnostic technologies": [
+      "01.101"
+    ],
+    "therapeutic technologies": [
+      "01.101"
+    ],
+    "biodesign innovation process": [
+      "01.101"
+    ],
+    "design analysis": [
+      "01.101",
+      "30.007"
+    ],
+    "optimal power flow": [
+      "01.102"
+    ],
+    "economic dispatch": [
+      "01.102"
+    ],
+    "wholesale electricity markets": [
+      "01.102"
+    ],
+    "renewable energy integration": [
+      "01.102"
+    ],
+    "power system operations": [
+      "01.102"
+    ],
+    "engineering constraints": [
+      "01.102"
+    ],
+    "mathematical modeling": [
+      "01.102",
+      "40.260"
+    ],
+    "electric power networks": [
+      "01.102"
+    ],
+    "reliable power supply": [
+      "01.102"
+    ],
+    "electricity shortage mitigation": [
+      "01.102"
+    ],
+    "financial principles": [
+      "01.106"
+    ],
+    "financial analysis": [
+      "01.106"
+    ],
+    "ratio analysis": [
+      "01.106"
+    ],
+    "intellectual property management": [
+      "01.106"
+    ],
+    "business analysis": [
+      "01.106"
+    ],
+    "management practices": [
+      "01.106"
+    ],
+    "technology strategy": [
+      "01.106"
+    ],
+    "business planning": [
+      "01.106"
+    ],
+    "market research": [
+      "01.106"
+    ],
+    "transportation systems modelling": [
+      "01.107"
+    ],
+    "traffic simulation": [
+      "01.107"
+    ],
+    "travel demand modelling": [
+      "01.107"
+    ],
+    "data collection techniques": [
+      "01.107"
+    ],
+    "optimization techniques": [
+      "01.107"
+    ],
+    "forecasting methods": [
+      "01.107"
+    ],
+    "modal split analysis": [
+      "01.107"
+    ],
+    "route assignment principles": [
+      "01.107"
+    ],
+    "physical acoustics": [
+      "01.115"
+    ],
+    "sound properties": [
+      "01.115"
+    ],
+    "sound interaction": [
+      "01.115"
+    ],
+    "sound quality appraisal": [
+      "01.115"
+    ],
+    "instrumentation evaluation": [
+      "01.115"
+    ],
+    "psychoacoustics": [
+      "01.115"
+    ],
+    "mathematical principles": [
+      "01.115"
+    ],
+    "room acoustics": [
+      "01.115",
+      "20.321"
+    ],
+    "noise control": [
+      "01.115"
+    ],
+    "nano-cmos scaling": [
+      "01.119"
+    ],
+    "solid-state physics": [
+      "01.119"
+    ],
+    "quantum mechanics": [
+      "01.119",
+      "10.017"
+    ],
+    "fabrication techniques": [
+      "01.119",
+      "20.212"
+    ],
+    "device characterization": [
+      "01.119"
+    ],
+    "3d ics technology": [
+      "01.119"
+    ],
+    "reliability issues": [
+      "01.119"
+    ],
+    "semiconductor physics": [
+      "01.119",
+      "30.106"
+    ],
+    "carrier transport": [
+      "01.119"
+    ],
+    "nanoscale device applications": [
+      "01.119"
+    ],
+    "structure-physics property relationship": [
+      "01.119"
+    ],
+    "literary analysis": [
+      "02.001",
+      "02.110DH",
+      "02.128DH",
+      "02.172DH"
+    ],
+    "textual interpretation": [
+      "02.001",
+      "02.132DH"
+    ],
+    "comparative analysis": [
+      "02.001",
+      "02.231TS"
+    ],
+    "argumentation": [
+      "02.001",
+      "20.112"
+    ],
+    "communication skills": [
+      "02.001"
+    ],
+    "social science concepts": [
+      "02.003"
+    ],
+    "theoretical frameworks": [
+      "02.003",
+      "02.108DH",
+      "02.147TS",
+      "02.152TS",
+      "20.223"
+    ],
+    "philosophical stances": [
+      "02.003"
+    ],
+    "empirical research methods": [
+      "02.003"
+    ],
+    "critical analysis": [
+      "02.003",
+      "02.180DH",
+      "20.319"
+    ],
+    "argument evaluation": [
+      "02.003"
+    ],
+    "cultural analysis": [
+      "02.003",
+      "02.140TS",
+      "02.147TS",
+      "02.166TS",
+      "02.222TS",
+      "20.323"
+    ],
+    "evidence assessment": [
+      "02.003"
+    ],
+    "human-centred design": [
+      "02.005"
+    ],
+    "ethnographic research": [
+      "02.005"
+    ],
+    "participatory design": [
+      "02.005",
+      "20.312"
+    ],
+    "user data analysis": [
+      "02.005"
+    ],
+    "empathy mapping": [
+      "02.005"
+    ],
+    "journey mapping": [
+      "02.005"
+    ],
+    "prototype iteration": [
+      "02.005"
+    ],
+    "design evaluation": [
+      "02.005",
+      "20.223",
+      "30.110",
+      "60.005"
+    ],
+    "ethical implications": [
+      "02.005",
+      "02.172DH"
+    ],
+    "cultural awareness": [
+      "02.005",
+      "02.217"
+    ],
+    "historical analysis": [
+      "02.102HT",
+      "02.108DH",
+      "02.124HT",
+      "02.156DH",
+      "02.158DH",
+      "02.170HT",
+      "02.178HT",
+      "02.179TS",
+      "20.222",
+      "20.223"
+    ],
+    "synthesis of explanations": [
+      "02.102HT"
+    ],
+    "primary evidence identification": [
+      "02.102HT"
+    ],
+    "modern world history": [
+      "02.102HT"
+    ],
+    "methodology exposure": [
+      "02.102HT"
+    ],
+    "argument development": [
+      "02.102HT"
+    ],
+    "evidence appraisal": [
+      "02.102HT"
+    ],
+    "causation analysis": [
+      "02.102HT"
+    ],
+    "historiography evaluation": [
+      "02.102HT"
+    ],
+    "interpretation of ambiguity": [
+      "02.102HT"
+    ],
+    "history of international development": [
+      "02.104TS"
+    ],
+    "social effects of development": [
+      "02.104TS"
+    ],
+    "political effects of development": [
+      "02.104TS"
+    ],
+    "role of engineers": [
+      "02.104TS"
+    ],
+    "role of designers": [
+      "02.104TS"
+    ],
+    "economic transformations": [
+      "02.104TS"
+    ],
+    "development project analysis": [
+      "02.104TS"
+    ],
+    "modern chinese history": [
+      "02.108DH"
+    ],
+    "document analysis": [
+      "02.108DH"
+    ],
+    "cultural studies": [
+      "02.108DH",
+      "02.159HT"
+    ],
+    "scholarship evaluation": [
+      "02.108DH"
+    ],
+    "chinese lyrical aesthetics": [
+      "02.110DH"
+    ],
+    "artistic interpretation": [
+      "02.110DH",
+      "20.323"
+    ],
+    "cultural understanding": [
+      "02.110DH",
+      "20.111"
+    ],
+    "poetic genres": [
+      "02.110DH"
+    ],
+    "painting techniques": [
+      "02.110DH"
+    ],
+    "calligraphy styles": [
+      "02.110DH"
+    ],
+    "landscape design principles": [
+      "02.110DH"
+    ],
+    "historical context of literature": [
+      "02.110DH"
+    ],
+    "historical context": [
+      "02.120DH",
+      "02.144DH",
+      "02.153TS",
+      "02.166TS"
+    ],
+    "narrative structure": [
+      "02.120DH"
+    ],
+    "character analysis": [
+      "02.120DH",
+      "02.172DH"
+    ],
+    "genre identification": [
+      "02.120DH"
+    ],
+    "thematic exploration": [
+      "02.120DH",
+      "02.172DH"
+    ],
+    "cultural impact": [
+      "02.120DH"
+    ],
+    "literary innovation": [
+      "02.120DH"
+    ],
+    "aesthetic evaluation": [
+      "02.120DH"
+    ],
+    "adaptation techniques": [
+      "02.120DH"
+    ],
+    "philosophical inquiry": [
+      "02.121DH",
+      "02.178HT",
+      "20.222"
+    ],
+    "reading comprehension": [
+      "02.121DH",
+      "20.223"
+    ],
+    "writing skills": [
+      "02.121DH"
+    ],
+    "reasoning": [
+      "02.121DH"
+    ],
+    "evaluating arguments": [
+      "02.121DH"
+    ],
+    "reconstructing arguments": [
+      "02.121DH"
+    ],
+    "oral communication": [
+      "02.121DH"
+    ],
+    "conceptual analysis": [
+      "02.121DH"
+    ],
+    "international relations": [
+      "02.124HT"
+    ],
+    "policy analysis": [
+      "02.124HT"
+    ],
+    "asia pacific studies": [
+      "02.124HT"
+    ],
+    "political theory": [
+      "02.124HT"
+    ],
+    "aesthetics": [
+      "02.128DH"
+    ],
+    "cultural appreciation": [
+      "02.128DH"
+    ],
+    "art history": [
+      "02.128DH"
+    ],
+    "art critique": [
+      "02.128DH"
+    ],
+    "genre studies": [
+      "02.128DH",
+      "02.172DH",
+      "02.175DH"
+    ],
+    "creative composition": [
+      "02.128DH"
+    ],
+    "philosophical analysis": [
+      "02.132DH",
+      "02.135HT",
+      "02.144DH"
+    ],
+    "theoretical comprehension": [
+      "02.132DH"
+    ],
+    "historical context understanding": [
+      "02.132DH"
+    ],
+    "technology ethics": [
+      "02.135HT"
+    ],
+    "human-nature relationship": [
+      "02.135HT"
+    ],
+    "concept of making": [
+      "02.135HT"
+    ],
+    "digital humanities": [
+      "02.137DH"
+    ],
+    "computational methods": [
+      "02.137DH",
+      "30.100"
+    ],
+    "humanistic inquiry": [
+      "02.137DH"
+    ],
+    "textual analysis": [
+      "02.137DH"
+    ],
+    "methodological issues": [
+      "02.137DH"
+    ],
+    "epistemological issues": [
+      "02.137DH"
+    ],
+    "case study analysis": [
+      "02.137DH",
+      "20.223",
+      "20.314",
+      "20.322"
+    ],
+    "interpretation skills": [
+      "02.137DH"
+    ],
+    "project collaboration": [
+      "02.137DH"
+    ],
+    "innovation processes": [
+      "02.140TS",
+      "30.316"
+    ],
+    "sociological perspectives": [
+      "02.140TS",
+      "02.210TS"
+    ],
+    "organisational theory": [
+      "02.140TS"
+    ],
+    "economic factors": [
+      "02.140TS"
+    ],
+    "individual agency": [
+      "02.140TS"
+    ],
+    "technology diffusion": [
+      "02.140TS"
+    ],
+    "work cultures": [
+      "02.140TS"
+    ],
+    "entrepreneurship": [
+      "02.140TS"
+    ],
+    "theoretical application": [
+      "02.140TS"
+    ],
+    "artificial intelligence": [
+      "02.143DH",
+      "20.224",
+      "50.021",
+      "50.047"
+    ],
+    "ethics": [
+      "02.143DH"
+    ],
+    "philosophical reasoning": [
+      "02.143DH"
+    ],
+    "human rights": [
+      "02.143DH"
+    ],
+    "regulatory frameworks": [
+      "02.143DH"
+    ],
+    "societal impact": [
+      "02.143DH"
+    ],
+    "moral philosophy": [
+      "02.143DH"
+    ],
+    "decision making": [
+      "02.143DH"
+    ],
+    "cultural interpretation": [
+      "02.144DH"
+    ],
+    "human cognition": [
+      "02.144DH"
+    ],
+    "ethics and technology": [
+      "02.144DH"
+    ],
+    "urban finance": [
+      "02.146"
+    ],
+    "public resource allocation": [
+      "02.146"
+    ],
+    "social wealth distribution": [
+      "02.146"
+    ],
+    "market stabilization": [
+      "02.146"
+    ],
+    "fiscal decentralization": [
+      "02.146"
+    ],
+    "public-private procurement": [
+      "02.146"
+    ],
+    "real estate investment": [
+      "02.146"
+    ],
+    "land value capture": [
+      "02.146"
+    ],
+    "financial technology": [
+      "02.146"
+    ],
+    "international financial markets": [
+      "02.146"
+    ],
+    "social impact assessment": [
+      "02.147TS"
+    ],
+    "values in design": [
+      "02.147TS"
+    ],
+    "norms and technologies": [
+      "02.147TS"
+    ],
+    "experimental interventions": [
+      "02.147TS"
+    ],
+    "social dimensions of design": [
+      "02.147TS"
+    ],
+    "political economy of technology": [
+      "02.147TS"
+    ],
+    "network analysis": [
+      "02.147TS"
+    ],
+    "audience studies": [
+      "02.147TS"
+    ],
+    "financial geography": [
+      "02.148HT"
+    ],
+    "social scientific perspective": [
+      "02.148HT"
+    ],
+    "economic relations": [
+      "02.148HT"
+    ],
+    "political relations": [
+      "02.148HT"
+    ],
+    "social relations": [
+      "02.148HT"
+    ],
+    "financial systems design": [
+      "02.148HT"
+    ],
+    "multiscale analysis": [
+      "02.148HT"
+    ],
+    "money flows": [
+      "02.148HT"
+    ],
+    "geographical perspectives": [
+      "02.151HT"
+    ],
+    "digitalization": [
+      "02.151HT"
+    ],
+    "information flows": [
+      "02.151HT",
+      "40.318"
+    ],
+    "relational geography": [
+      "02.151HT"
+    ],
+    "big data analytics": [
+      "02.151HT"
+    ],
+    "surveillance issues": [
+      "02.151HT"
+    ],
+    "privacy considerations": [
+      "02.151HT"
+    ],
+    "data monetisation": [
+      "02.151HT"
+    ],
+    "urban theory": [
+      "02.152TS"
+    ],
+    "contemporary urbanization": [
+      "02.152TS"
+    ],
+    "sustainability": [
+      "02.152TS",
+      "02.167HT"
+    ],
+    "democracy": [
+      "02.152TS"
+    ],
+    "surveillance": [
+      "02.152TS"
+    ],
+    "public sphere": [
+      "02.152TS"
+    ],
+    "marginalization": [
+      "02.152TS"
+    ],
+    "design principles": [
+      "02.152TS",
+      "02.164HT",
+      "02.177",
+      "10.023",
+      "20.213",
+      "20.322",
+      "30.105",
+      "30.113",
+      "30.316",
+      "50.037"
+    ],
+    "oppressive structures": [
+      "02.152TS"
+    ],
+    "nuclear strategy": [
+      "02.153TS"
+    ],
+    "nuclear technology": [
+      "02.153TS"
+    ],
+    "arms race analysis": [
+      "02.153TS"
+    ],
+    "cultural impact of warfare": [
+      "02.153TS"
+    ],
+    "narrative construction": [
+      "02.156DH",
+      "02.180DH"
+    ],
+    "historical accuracy": [
+      "02.156DH"
+    ],
+    "cultural context": [
+      "02.156DH"
+    ],
+    "storytelling techniques": [
+      "02.156DH"
+    ],
+    "game design concepts": [
+      "02.156DH",
+      "50.033"
+    ],
+    "historical representation": [
+      "02.156DH"
+    ],
+    "period study": [
+      "02.156DH"
+    ],
+    "character development": [
+      "02.156DH"
+    ],
+    "virtual world building": [
+      "02.156DH"
+    ],
+    "comparative history": [
+      "02.158DH"
+    ],
+    "political history": [
+      "02.158DH"
+    ],
+    "economic history": [
+      "02.158DH"
+    ],
+    "intellectual history": [
+      "02.158DH"
+    ],
+    "geopolitical analysis": [
+      "02.159HT"
+    ],
+    "digital infrastructure theory": [
+      "02.159HT"
+    ],
+    "technology assessment": [
+      "02.159HT",
+      "40.230"
+    ],
+    "socio-technical systems": [
+      "02.159HT",
+      "02.181HT"
+    ],
+    "international trade theory": [
+      "02.163"
+    ],
+    "trade governance": [
+      "02.163"
+    ],
+    "economic relationships": [
+      "02.163"
+    ],
+    "trade liberalization": [
+      "02.163"
+    ],
+    "global supply chains": [
+      "02.163"
+    ],
+    "market specialization": [
+      "02.163"
+    ],
+    "trade flows analysis": [
+      "02.163"
+    ],
+    "semiotic analysis": [
+      "02.164HT"
+    ],
+    "phenomenological perspectives": [
+      "02.164HT"
+    ],
+    "meaning-making": [
+      "02.164HT"
+    ],
+    "dramaturgical analysis": [
+      "02.164HT"
+    ],
+    "user interface design": [
+      "02.164HT",
+      "20.317",
+      "50.001",
+      "50.052"
+    ],
+    "human-machine interaction": [
+      "02.164HT"
+    ],
+    "multimedia integration": [
+      "02.164HT"
+    ],
+    "performance analysis": [
+      "02.164HT",
+      "20.201",
+      "20.213",
+      "40.321",
+      "40.323"
+    ],
+    "interpersonal communication": [
+      "02.165TS"
+    ],
+    "perspective taking": [
+      "02.165TS"
+    ],
+    "user need analysis": [
+      "02.165TS"
+    ],
+    "emotional intelligence": [
+      "02.165TS"
+    ],
+    "sustainability principles": [
+      "02.166TS"
+    ],
+    "urban design": [
+      "02.166TS",
+      "20.102",
+      "20.307"
+    ],
+    "geopolitical context": [
+      "02.166TS"
+    ],
+    "heritage practices": [
+      "02.166TS"
+    ],
+    "socio-political dynamics": [
+      "02.166TS"
+    ],
+    "contemporary trends": [
+      "02.166TS"
+    ],
+    "technological innovations": [
+      "02.166TS"
+    ],
+    "fashion history": [
+      "02.167HT"
+    ],
+    "cultural exchange": [
+      "02.167HT"
+    ],
+    "sartorial cultures": [
+      "02.167HT"
+    ],
+    "socio-cultural analysis": [
+      "02.167HT"
+    ],
+    "cultural appropriation": [
+      "02.167HT"
+    ],
+    "fashion consumption": [
+      "02.167HT"
+    ],
+    "surveillance theory": [
+      "02.170HT"
+    ],
+    "government control": [
+      "02.170HT"
+    ],
+    "technological impact": [
+      "02.170HT"
+    ],
+    "colonial studies": [
+      "02.170HT"
+    ],
+    "nationalism": [
+      "02.170HT"
+    ],
+    "postcolonialism": [
+      "02.170HT"
+    ],
+    "social responses": [
+      "02.170HT"
+    ],
+    "historical frameworks": [
+      "02.170HT"
+    ],
+    "religious traditions": [
+      "02.171"
+    ],
+    "social science theories": [
+      "02.171"
+    ],
+    "ritual analysis": [
+      "02.171"
+    ],
+    "cultural influence": [
+      "02.171"
+    ],
+    "gender studies": [
+      "02.171"
+    ],
+    "networks analysis": [
+      "02.171"
+    ],
+    "material culture": [
+      "02.171",
+      "02.204"
+    ],
+    "cultural criticism": [
+      "02.172DH",
+      "20.222"
+    ],
+    "narrative theory": [
+      "02.172DH"
+    ],
+    "visual analysis": [
+      "02.172DH"
+    ],
+    "intertextuality": [
+      "02.172DH"
+    ],
+    "media theory": [
+      "02.173DH"
+    ],
+    "mass communication": [
+      "02.173DH"
+    ],
+    "media forms": [
+      "02.173DH"
+    ],
+    "human condition": [
+      "02.173DH"
+    ],
+    "media history": [
+      "02.173DH"
+    ],
+    "social constructs": [
+      "02.173DH"
+    ],
+    "technology and society": [
+      "02.173DH"
+    ],
+    "digital platforms": [
+      "02.174TS"
+    ],
+    "multi-sided platforms": [
+      "02.174TS"
+    ],
+    "network effects": [
+      "02.174TS"
+    ],
+    "data-driven models": [
+      "02.174TS"
+    ],
+    "game theory": [
+      "02.174TS",
+      "02.208",
+      "40.316"
+    ],
+    "industrial organization": [
+      "02.174TS",
+      "02.208"
+    ],
+    "data analysis": [
+      "02.174TS",
+      "10.023",
+      "20.303",
+      "30.105",
+      "40.011",
+      "40.017",
+      "50.038"
+    ],
+    "strategic formulation": [
+      "02.174TS"
+    ],
+    "platform design": [
+      "02.174TS"
+    ],
+    "film theory": [
+      "02.175DH"
+    ],
+    "film history": [
+      "02.175DH"
+    ],
+    "film analysis": [
+      "02.175DH"
+    ],
+    "narrative form": [
+      "02.175DH"
+    ],
+    "mise-en-scène": [
+      "02.175DH"
+    ],
+    "cinematography": [
+      "02.175DH"
+    ],
+    "editing": [
+      "02.175DH"
+    ],
+    "sound design": [
+      "02.175DH"
+    ],
+    "audiovisual narration": [
+      "02.175DH"
+    ],
+    "digital media impact": [
+      "02.175DH"
+    ],
+    "collective behavior": [
+      "02.176"
+    ],
+    "social networks": [
+      "02.176",
+      "02.201TS",
+      "02.210TS"
+    ],
+    "self-organizing systems": [
+      "02.176"
+    ],
+    "economic games": [
+      "02.176"
+    ],
+    "human evolution": [
+      "02.176"
+    ],
+    "gene-culture co-evolution": [
+      "02.176"
+    ],
+    "computational social cognition": [
+      "02.176"
+    ],
+    "psychological principles": [
+      "02.176"
+    ],
+    "biological principles": [
+      "02.176"
+    ],
+    "computational principles": [
+      "02.176"
+    ],
+    "chinese metaphysics": [
+      "02.177"
+    ],
+    "sustainability practices": [
+      "02.177"
+    ],
+    "urban planning": [
+      "02.177",
+      "20.103"
+    ],
+    "harmonious design": [
+      "02.177"
+    ],
+    "philosophical concepts": [
+      "02.177"
+    ],
+    "energy interplay": [
+      "02.177"
+    ],
+    "product design": [
+      "02.177",
+      "60.003"
+    ],
+    "technological application": [
+      "02.177"
+    ],
+    "evaluative analysis": [
+      "02.177"
+    ],
+    "technological impact evaluation": [
+      "02.178HT"
+    ],
+    "existential exploration": [
+      "02.178HT"
+    ],
+    "cross-cultural examination": [
+      "02.178HT"
+    ],
+    "critical assessment": [
+      "02.178HT"
+    ],
+    "theoretical interpretation": [
+      "02.178HT"
+    ],
+    "societal structure analysis": [
+      "02.178HT"
+    ],
+    "fashion technology integration": [
+      "02.179TS"
+    ],
+    "case study evaluation": [
+      "02.179TS"
+    ],
+    "innovation design": [
+      "02.179TS"
+    ],
+    "consumer behavior analysis": [
+      "02.179TS"
+    ],
+    "value chain understanding": [
+      "02.179TS"
+    ],
+    "prototype development": [
+      "02.179TS",
+      "20.316"
+    ],
+    "creative engagement": [
+      "02.179TS"
+    ],
+    "impact assessment": [
+      "02.179TS"
+    ],
+    "worldbuilding": [
+      "02.180DH"
+    ],
+    "creative practices": [
+      "02.180DH"
+    ],
+    "speculative fiction": [
+      "02.180DH"
+    ],
+    "media studies": [
+      "02.180DH"
+    ],
+    "cultural theory": [
+      "02.180DH"
+    ],
+    "digital storytelling": [
+      "02.180DH"
+    ],
+    "immersive experiences": [
+      "02.180DH"
+    ],
+    "social implications of ai": [
+      "02.181HT"
+    ],
+    "cultural assumptions": [
+      "02.181HT"
+    ],
+    "power relations": [
+      "02.181HT"
+    ],
+    "governance in ai": [
+      "02.181HT"
+    ],
+    "human labour in ai": [
+      "02.181HT"
+    ],
+    "ethical considerations": [
+      "02.181HT",
+      "50.055"
+    ],
+    "automated systems interactions": [
+      "02.181HT"
+    ],
+    "sociological theories": [
+      "02.201TS"
+    ],
+    "social interaction": [
+      "02.201TS"
+    ],
+    "digital technologies": [
+      "02.201TS"
+    ],
+    "digital communities": [
+      "02.201TS"
+    ],
+    "media analysis": [
+      "02.201TS"
+    ],
+    "cultural transformation": [
+      "02.201TS"
+    ],
+    "information circulation": [
+      "02.201TS"
+    ],
+    "content regulation": [
+      "02.201TS"
+    ],
+    "organizational behavior": [
+      "02.202"
+    ],
+    "strategic analysis": [
+      "02.202"
+    ],
+    "political power dynamics": [
+      "02.202"
+    ],
+    "cultural control mechanisms": [
+      "02.202"
+    ],
+    "ethical decision making": [
+      "02.202"
+    ],
+    "framework application": [
+      "02.202"
+    ],
+    "issue diagnosis": [
+      "02.202"
+    ],
+    "case analysis": [
+      "02.202"
+    ],
+    "psychological research methods": [
+      "02.203"
+    ],
+    "bilingualism research": [
+      "02.203"
+    ],
+    "language acquisition": [
+      "02.203"
+    ],
+    "cognitive development": [
+      "02.203",
+      "02.204"
+    ],
+    "research design": [
+      "02.203"
+    ],
+    "statistical concepts": [
+      "02.203"
+    ],
+    "language processing": [
+      "02.203"
+    ],
+    "observational studies": [
+      "02.203"
+    ],
+    "experimental studies": [
+      "02.203"
+    ],
+    "memoir writing": [
+      "02.204"
+    ],
+    "theory analysis": [
+      "02.204"
+    ],
+    "identity exploration": [
+      "02.204"
+    ],
+    "emotional development": [
+      "02.204"
+    ],
+    "creativity in science": [
+      "02.204"
+    ],
+    "technological change": [
+      "02.204"
+    ],
+    "subjective experience": [
+      "02.204"
+    ],
+    "sociocultural dimensions": [
+      "02.204"
+    ],
+    "economic reasoning": [
+      "02.208"
+    ],
+    "market equilibrium": [
+      "02.208"
+    ],
+    "bargaining theory": [
+      "02.208"
+    ],
+    "auction theory": [
+      "02.208"
+    ],
+    "demand analysis": [
+      "02.208"
+    ],
+    "supply analysis": [
+      "02.208"
+    ],
+    "competitive market": [
+      "02.208"
+    ],
+    "market structure": [
+      "02.208"
+    ],
+    "social capital": [
+      "02.210TS"
+    ],
+    "sociological concepts": [
+      "02.210TS"
+    ],
+    "research methods": [
+      "02.210TS",
+      "02.216TS",
+      "02.218TS"
+    ],
+    "data interpretation": [
+      "02.210TS"
+    ],
+    "status attainment": [
+      "02.210TS"
+    ],
+    "social influence": [
+      "02.210TS",
+      "02.218TS"
+    ],
+    "trust building": [
+      "02.210TS"
+    ],
+    "management theory evaluation": [
+      "02.211"
+    ],
+    "independent inquiry": [
+      "02.211"
+    ],
+    "theory critique": [
+      "02.211"
+    ],
+    "argument analysis": [
+      "02.211"
+    ],
+    "contemporary issues analysis": [
+      "02.211"
+    ],
+    "human behaviour analysis": [
+      "02.216TS"
+    ],
+    "bounded rationality": [
+      "02.216TS"
+    ],
+    "cognitive processing": [
+      "02.216TS"
+    ],
+    "emotional impact assessment": [
+      "02.216TS"
+    ],
+    "social characteristics interaction": [
+      "02.216TS"
+    ],
+    "technology design principles": [
+      "02.216TS"
+    ],
+    "evaluation tools": [
+      "02.216TS"
+    ],
+    "gender theory": [
+      "02.217"
+    ],
+    "sexuality studies": [
+      "02.217"
+    ],
+    "social institutions analysis": [
+      "02.217"
+    ],
+    "media literacy": [
+      "02.217"
+    ],
+    "argumentation skills": [
+      "02.217"
+    ],
+    "identity studies": [
+      "02.217"
+    ],
+    "biological basis of mind": [
+      "02.218TS"
+    ],
+    "learning": [
+      "02.218TS"
+    ],
+    "memory": [
+      "02.218TS"
+    ],
+    "thinking": [
+      "02.218TS"
+    ],
+    "language": [
+      "02.218TS"
+    ],
+    "intelligence": [
+      "02.218TS"
+    ],
+    "emotion": [
+      "02.218TS"
+    ],
+    "social cognition": [
+      "02.218TS"
+    ],
+    "altruism": [
+      "02.218TS"
+    ],
+    "human development": [
+      "02.218TS"
+    ],
+    "personality": [
+      "02.218TS"
+    ],
+    "psychopathology": [
+      "02.218TS"
+    ],
+    "human-environment interactions": [
+      "02.219TS"
+    ],
+    "agricultural modernization theory": [
+      "02.219TS"
+    ],
+    "technological development": [
+      "02.219TS"
+    ],
+    "cultural influence of agriculture": [
+      "02.219TS"
+    ],
+    "human-environment sustainability": [
+      "02.219TS"
+    ],
+    "research analysis": [
+      "02.219TS"
+    ],
+    "critical examination": [
+      "02.219TS"
+    ],
+    "design practice": [
+      "02.219TS"
+    ],
+    "social scientific study": [
+      "02.219TS"
+    ],
+    "social dimensions": [
+      "02.222TS"
+    ],
+    "cultural dimensions": [
+      "02.222TS"
+    ],
+    "social analysis": [
+      "02.222TS"
+    ],
+    "technological intervention": [
+      "02.222TS"
+    ],
+    "risk appraisal": [
+      "02.222TS"
+    ],
+    "system interaction": [
+      "02.222TS"
+    ],
+    "cultural differences": [
+      "02.222TS"
+    ],
+    "disaster experiences": [
+      "02.222TS"
+    ],
+    "design theory": [
+      "02.228TS"
+    ],
+    "design ethics": [
+      "02.228TS"
+    ],
+    "smart cities": [
+      "02.228TS"
+    ],
+    "human systems": [
+      "02.228TS"
+    ],
+    "more-than-human agencies": [
+      "02.228TS"
+    ],
+    "sociotechnical systems": [
+      "02.228TS"
+    ],
+    "climate change adaptations": [
+      "02.228TS"
+    ],
+    "open systems": [
+      "02.228TS"
+    ],
+    "living systems": [
+      "02.228TS"
+    ],
+    "health communication theory": [
+      "02.230TS"
+    ],
+    "behavior change strategies": [
+      "02.230TS"
+    ],
+    "media effects on health": [
+      "02.230TS"
+    ],
+    "social scientific theories": [
+      "02.230TS"
+    ],
+    "technology in health": [
+      "02.230TS"
+    ],
+    "real-world application": [
+      "02.230TS"
+    ],
+    "communication design principles": [
+      "02.230TS"
+    ],
+    "transportation technology": [
+      "02.231TS"
+    ],
+    "urban policy": [
+      "02.231TS"
+    ],
+    "network levels": [
+      "02.231TS"
+    ],
+    "market dynamics": [
+      "02.231TS"
+    ],
+    "sustainable development": [
+      "02.231TS",
+      "10.016"
+    ],
+    "globalization impacts": [
+      "02.231TS"
+    ],
+    "entrepreneurial state policy": [
+      "02.231TS"
+    ],
+    "transportation systems": [
+      "02.231TS"
+    ],
+    "urban influences": [
+      "02.231TS"
+    ],
+    "technological potentials": [
+      "02.231TS"
+    ],
+    "policy challenges": [
+      "02.231TS"
+    ],
+    "stakeholder analysis": [
+      "03.007A"
+    ],
+    "problem framing": [
+      "03.007A"
+    ],
+    "creative solution generation": [
+      "03.007A"
+    ],
+    "user research": [
+      "03.007A"
+    ],
+    "multi-media communication": [
+      "03.007A"
+    ],
+    "concept development": [
+      "03.007A"
+    ],
+    "design requirements": [
+      "03.007B"
+    ],
+    "subsystem performance testing": [
+      "03.007B"
+    ],
+    "functional prototyping": [
+      "03.007B"
+    ],
+    "3d modelling": [
+      "03.007B"
+    ],
+    "ai in design": [
+      "03.007B"
+    ],
+    "user insights translation": [
+      "03.007B"
+    ],
+    "subsystem integration": [
+      "03.007B"
+    ],
+    "objective alignment": [
+      "03.007B"
+    ],
+    "effective communication": [
+      "03.007B"
+    ],
+    "single variable calculus": [
+      "10.013"
+    ],
+    "differentiation": [
+      "10.013"
+    ],
+    "integration": [
+      "10.013",
+      "10.018"
+    ],
+    "numerical methods": [
+      "10.013",
+      "30.100",
+      "40.316"
+    ],
+    "graph sketching": [
+      "10.013"
+    ],
+    "maxima and minima": [
+      "10.013"
+    ],
+    "fundamental theorem of calculus": [
+      "10.013"
+    ],
+    "exact integrals": [
+      "10.013"
+    ],
+    "numerical integration": [
+      "10.013"
+    ],
+    "differential equations": [
+      "10.013",
+      "30.002",
+      "30.101"
+    ],
+    "riemann sums": [
+      "10.013"
+    ],
+    "problem analysis": [
+      "10.013"
+    ],
+    "kinematics": [
+      "10.015",
+      "30.104",
+      "30.119"
+    ],
+    "dynamics": [
+      "10.015",
+      "30.119"
+    ],
+    "newton's laws": [
+      "10.015"
+    ],
+    "torque": [
+      "10.015"
+    ],
+    "work and energy": [
+      "10.015"
+    ],
+    "linear momentum": [
+      "10.015"
+    ],
+    "angular momentum": [
+      "10.015"
+    ],
+    "conservation laws": [
+      "10.015"
+    ],
+    "thermodynamics": [
+      "10.015",
+      "30.109"
+    ],
+    "heat transfer": [
+      "10.015",
+      "30.109"
+    ],
+    "climate change awareness": [
+      "10.016"
+    ],
+    "life cycle assessment": [
+      "10.016",
+      "40.230"
+    ],
+    "wastewater treatment principles": [
+      "10.016"
+    ],
+    "renewable energy technologies": [
+      "10.016"
+    ],
+    "biodiversity evaluation": [
+      "10.016"
+    ],
+    "material properties analysis": [
+      "10.016"
+    ],
+    "electromagnetism": [
+      "10.017"
+    ],
+    "circuit analysis": [
+      "10.017",
+      "30.106"
+    ],
+    "electric field computation": [
+      "10.017"
+    ],
+    "magnetic field computation": [
+      "10.017"
+    ],
+    "faraday's law": [
+      "10.017"
+    ],
+    "ohm's law": [
+      "10.017"
+    ],
+    "kirchoff's law": [
+      "10.017"
+    ],
+    "wave-particle duality": [
+      "10.017"
+    ],
+    "quantum technologies": [
+      "10.017"
+    ],
+    "multivariable calculus": [
+      "10.018"
+    ],
+    "linear algebra": [
+      "10.018"
+    ],
+    "partial differentiation": [
+      "10.018"
+    ],
+    "optimization": [
+      "10.018",
+      "40.016",
+      "40.240"
+    ],
+    "linear systems": [
+      "10.018",
+      "30.115"
+    ],
+    "eigenvalues": [
+      "10.018"
+    ],
+    "eigenvectors": [
+      "10.018"
+    ],
+    "row reduction": [
+      "10.018"
+    ],
+    "matrix inverse": [
+      "10.018"
+    ],
+    "molecular biology": [
+      "10.019"
+    ],
+    "cell biology": [
+      "10.019"
+    ],
+    "human physiology": [
+      "10.019"
+    ],
+    "classical genetics": [
+      "10.019"
+    ],
+    "modern genetics": [
+      "10.019"
+    ],
+    "experimental data analysis": [
+      "10.019"
+    ],
+    "drug design": [
+      "10.019"
+    ],
+    "clinical manifestations": [
+      "10.019"
+    ],
+    "public health": [
+      "10.019"
+    ],
+    "data structures": [
+      "10.020",
+      "50.001",
+      "50.004"
+    ],
+    "algorithm": [
+      "10.020"
+    ],
+    "machine learning": [
+      "10.020",
+      "20.318",
+      "50.007",
+      "50.038",
+      "50.040",
+      "50.047",
+      "60.001"
+    ],
+    "programming": [
+      "10.020",
+      "10.025",
+      "50.051"
+    ],
+    "algorithm complexity": [
+      "10.020"
+    ],
+    "recursive structure": [
+      "10.020"
+    ],
+    "uml diagrams": [
+      "10.020"
+    ],
+    "object oriented design": [
+      "10.020"
+    ],
+    "linear regression": [
+      "10.020",
+      "40.016"
+    ],
+    "logistic regression": [
+      "10.020",
+      "40.016"
+    ],
+    "statistical analysis": [
+      "10.020",
+      "10.022"
+    ],
+    "probability": [
+      "10.022",
+      "40.240"
+    ],
+    "probabilistic modeling": [
+      "10.022"
+    ],
+    "central limit theorem": [
+      "10.022"
+    ],
+    "hypothesis testing": [
+      "10.022",
+      "40.017"
+    ],
+    "regression analysis": [
+      "10.022",
+      "40.011",
+      "40.017"
+    ],
+    "data visualization": [
+      "10.022",
+      "40.016",
+      "50.038"
+    ],
+    "point estimation": [
+      "10.022",
+      "40.017"
+    ],
+    "confidence intervals": [
+      "10.022",
+      "40.017"
+    ],
+    "common distributions": [
+      "10.022"
+    ],
+    "energy systems design": [
+      "10.023"
+    ],
+    "quantitative analysis": [
+      "10.023",
+      "20.201"
+    ],
+    "reverse engineering": [
+      "10.023"
+    ],
+    "modelling": [
+      "10.023"
+    ],
+    "simulations": [
+      "10.023"
+    ],
+    "heat management": [
+      "10.023"
+    ],
+    "energy transformation": [
+      "10.023"
+    ],
+    "3d scanning": [
+      "10.024"
+    ],
+    "parametric modelling": [
+      "10.024",
+      "20.212"
+    ],
+    "ai-driven design": [
+      "10.024"
+    ],
+    "digital fabrication": [
+      "10.024",
+      "20.301",
+      "20.316"
+    ],
+    "2d representation": [
+      "10.024"
+    ],
+    "3d representation": [
+      "10.024"
+    ],
+    "drawing skills": [
+      "10.024"
+    ],
+    "orthographic drawings": [
+      "10.024"
+    ],
+    "axonometric illustrations": [
+      "10.024"
+    ],
+    "spatial analysis": [
+      "10.024",
+      "20.213"
+    ],
+    "computational thinking": [
+      "10.025"
+    ],
+    "microcontroller programming": [
+      "10.025"
+    ],
+    "design methodologies": [
+      "10.025",
+      "10.026",
+      "20.318"
+    ],
+    "design computation": [
+      "10.026",
+      "20.212"
+    ],
+    "algorithm development": [
+      "10.026"
+    ],
+    "computational modeling": [
+      "10.026"
+    ],
+    "parametric design": [
+      "10.026"
+    ],
+    "observation skills": [
+      "20.099"
+    ],
+    "sketching techniques": [
+      "20.099"
+    ],
+    "drawing techniques": [
+      "20.099"
+    ],
+    "perspective theory": [
+      "20.099"
+    ],
+    "visual composition": [
+      "20.099"
+    ],
+    "art elements": [
+      "20.099"
+    ],
+    "self critique": [
+      "20.099"
+    ],
+    "reflection": [
+      "20.099"
+    ],
+    "architectural design": [
+      "20.101",
+      "20.103",
+      "20.224"
+    ],
+    "3-dimensional geometry": [
+      "20.101"
+    ],
+    "iterative research": [
+      "20.101"
+    ],
+    "space aggregation": [
+      "20.101"
+    ],
+    "component aggregation": [
+      "20.101"
+    ],
+    "ordering systems": [
+      "20.101"
+    ],
+    "structure analysis": [
+      "20.101"
+    ],
+    "circulation patterns": [
+      "20.101"
+    ],
+    "narrative development": [
+      "20.101"
+    ],
+    "tectonics study": [
+      "20.101"
+    ],
+    "design research": [
+      "20.102",
+      "20.311"
+    ],
+    "design production": [
+      "20.102"
+    ],
+    "spatial organization": [
+      "20.102",
+      "20.103"
+    ],
+    "programming analysis": [
+      "20.102"
+    ],
+    "architectural representation": [
+      "20.102",
+      "20.111"
+    ],
+    "building massing": [
+      "20.102"
+    ],
+    "tectonic components": [
+      "20.102"
+    ],
+    "iterative studies": [
+      "20.102"
+    ],
+    "form and circulation": [
+      "20.102"
+    ],
+    "sustainable architecture": [
+      "20.103",
+      "20.307"
+    ],
+    "building performance": [
+      "20.103"
+    ],
+    "building systems integration": [
+      "20.103"
+    ],
+    "resource efficiency": [
+      "20.103"
+    ],
+    "materiality in architecture": [
+      "20.103"
+    ],
+    "tectonics in design": [
+      "20.103"
+    ],
+    "conceptual argument formulation": [
+      "20.103"
+    ],
+    "sustainable design": [
+      "20.111",
+      "20.112",
+      "20.304",
+      "20.316",
+      "20.320",
+      "30.316"
+    ],
+    "site analysis": [
+      "20.111",
+      "20.112"
+    ],
+    "architectural critique": [
+      "20.111",
+      "20.223"
+    ],
+    "design concept development": [
+      "20.111"
+    ],
+    "visual communication": [
+      "20.111",
+      "20.112"
+    ],
+    "socioeconomic analysis": [
+      "20.111"
+    ],
+    "speculative thinking": [
+      "20.112"
+    ],
+    "design critique": [
+      "20.112"
+    ],
+    "architectural propositions": [
+      "20.112"
+    ],
+    "model making": [
+      "20.112"
+    ],
+    "representational techniques": [
+      "20.112"
+    ],
+    "building technology": [
+      "20.201",
+      "20.221"
+    ],
+    "physical forces": [
+      "20.201"
+    ],
+    "structural systems": [
+      "20.201",
+      "20.221"
+    ],
+    "environmental systems": [
+      "20.201"
+    ],
+    "energy systems": [
+      "20.201",
+      "20.203"
+    ],
+    "building enclosure": [
+      "20.201",
+      "20.307"
+    ],
+    "system design": [
+      "20.201",
+      "30.201",
+      "40.320"
+    ],
+    "system dynamics": [
+      "20.201"
+    ],
+    "structural analysis": [
+      "20.202"
+    ],
+    "design strategies": [
+      "20.202",
+      "20.304"
+    ],
+    "load characterization": [
+      "20.202"
+    ],
+    "force flow analysis": [
+      "20.202"
+    ],
+    "material selection": [
+      "20.202"
+    ],
+    "system performance evaluation": [
+      "20.202"
+    ],
+    "dynamic load assessment": [
+      "20.202"
+    ],
+    "structural system design": [
+      "20.202"
+    ],
+    "behavior analysis": [
+      "20.202"
+    ],
+    "efficiency metrics": [
+      "20.202"
+    ],
+    "thermal design": [
+      "20.203"
+    ],
+    "energy flows": [
+      "20.203"
+    ],
+    "building simulations": [
+      "20.203"
+    ],
+    "daylighting analysis": [
+      "20.203"
+    ],
+    "natural ventilation": [
+      "20.203"
+    ],
+    "energy use intensity": [
+      "20.203"
+    ],
+    "comfort optimization": [
+      "20.203"
+    ],
+    "digital design": [
+      "20.212",
+      "20.311"
+    ],
+    "cad workflows": [
+      "20.212"
+    ],
+    "rapid prototyping": [
+      "20.212",
+      "50.033"
+    ],
+    "numerically controlled manufacturing": [
+      "20.212"
+    ],
+    "computer aided manufacturing": [
+      "20.212"
+    ],
+    "design production methods": [
+      "20.212"
+    ],
+    "scripting in design": [
+      "20.212"
+    ],
+    "building information modeling": [
+      "20.213"
+    ],
+    "construction planning": [
+      "20.213"
+    ],
+    "visual programming": [
+      "20.213"
+    ],
+    "data creation": [
+      "20.213"
+    ],
+    "geometric modeling": [
+      "20.213"
+    ],
+    "building system behavior": [
+      "20.213"
+    ],
+    "communication methods": [
+      "20.213"
+    ],
+    "architectural terminology": [
+      "20.221"
+    ],
+    "spatial concepts": [
+      "20.221"
+    ],
+    "building types": [
+      "20.221"
+    ],
+    "historical contexts": [
+      "20.221"
+    ],
+    "cultural contexts": [
+      "20.221"
+    ],
+    "theoretical texts": [
+      "20.221"
+    ],
+    "urban traditions": [
+      "20.221"
+    ],
+    "architectural theory": [
+      "20.222",
+      "20.319"
+    ],
+    "economic trends": [
+      "20.222"
+    ],
+    "theoretical synthesis": [
+      "20.222"
+    ],
+    "urbanization studies": [
+      "20.222"
+    ],
+    "ecological discourse": [
+      "20.222"
+    ],
+    "technological impact assessment": [
+      "20.223"
+    ],
+    "cultural context analysis": [
+      "20.223"
+    ],
+    "arguing positions": [
+      "20.223"
+    ],
+    "design cognition": [
+      "20.224"
+    ],
+    "aesthetic optimization": [
+      "20.224"
+    ],
+    "design culture": [
+      "20.224"
+    ],
+    "ai aesthetics": [
+      "20.224"
+    ],
+    "adversarial design": [
+      "20.224"
+    ],
+    "collective design": [
+      "20.224"
+    ],
+    "computer vision": [
+      "20.224",
+      "30.119",
+      "50.035",
+      "50.047"
+    ],
+    "critical design thinking": [
+      "20.224"
+    ],
+    "computational geometry": [
+      "20.301",
+      "50.050"
+    ],
+    "computational structural analysis": [
+      "20.301"
+    ],
+    "experimental optimization": [
+      "20.301"
+    ],
+    "synthetic design processes": [
+      "20.301"
+    ],
+    "geometry and matter relationships": [
+      "20.301"
+    ],
+    "lighting design": [
+      "20.302"
+    ],
+    "visual perception": [
+      "20.302"
+    ],
+    "lighting metrics": [
+      "20.302"
+    ],
+    "daylight simulations": [
+      "20.302"
+    ],
+    "energy performance": [
+      "20.302"
+    ],
+    "scale model building": [
+      "20.302"
+    ],
+    "physical properties of light": [
+      "20.302"
+    ],
+    "lighting energy consumption": [
+      "20.302"
+    ],
+    "human behavior": [
+      "20.302"
+    ],
+    "lighting simulation": [
+      "20.302"
+    ],
+    "qualitative methods": [
+      "20.303"
+    ],
+    "quantitative methods": [
+      "20.303"
+    ],
+    "urban analytics": [
+      "20.303",
+      "60.006"
+    ],
+    "data collection": [
+      "20.303",
+      "20.318"
+    ],
+    "theory of urban problems": [
+      "20.303"
+    ],
+    "urban typology": [
+      "20.304"
+    ],
+    "housing design": [
+      "20.304"
+    ],
+    "systematic analysis": [
+      "20.304"
+    ],
+    "geographic influences": [
+      "20.304"
+    ],
+    "cultural influences": [
+      "20.304",
+      "20.319"
+    ],
+    "economic influences": [
+      "20.304"
+    ],
+    "architectural precedents": [
+      "20.304"
+    ],
+    "architectural conservation": [
+      "20.305"
+    ],
+    "conservation principles": [
+      "20.305"
+    ],
+    "theoretical aspects of conservation": [
+      "20.305"
+    ],
+    "decision-making methodology": [
+      "20.305"
+    ],
+    "case-study analysis": [
+      "20.305"
+    ],
+    "cultural preservation": [
+      "20.305"
+    ],
+    "impact analysis": [
+      "20.305"
+    ],
+    "conservation management": [
+      "20.305"
+    ],
+    "historical context evaluation": [
+      "20.305"
+    ],
+    "design challenge formulation": [
+      "20.305",
+      "20.314"
+    ],
+    "natural systems": [
+      "20.307"
+    ],
+    "passive systems": [
+      "20.307"
+    ],
+    "heating cooling ventilation": [
+      "20.307"
+    ],
+    "lighting strategies": [
+      "20.307"
+    ],
+    "water cycles": [
+      "20.307"
+    ],
+    "health and well-being": [
+      "20.307"
+    ],
+    "environmental simulation": [
+      "20.307"
+    ],
+    "additive manufacturing": [
+      "20.311"
+    ],
+    "architectural robotics": [
+      "20.311"
+    ],
+    "automation in construction": [
+      "20.311"
+    ],
+    "methods development": [
+      "20.311"
+    ],
+    "artifact creation": [
+      "20.311"
+    ],
+    "social architecture": [
+      "20.312"
+    ],
+    "design theories": [
+      "20.312"
+    ],
+    "community design": [
+      "20.312"
+    ],
+    "community development": [
+      "20.312"
+    ],
+    "asset mapping": [
+      "20.312"
+    ],
+    "predictive analysis": [
+      "20.312"
+    ],
+    "design processes": [
+      "20.312"
+    ],
+    "environmental design": [
+      "20.312"
+    ],
+    "case studies": [
+      "20.312"
+    ],
+    "sustainable urban design": [
+      "20.313"
+    ],
+    "energy utilization analysis": [
+      "20.313"
+    ],
+    "embodied energy assessment": [
+      "20.313"
+    ],
+    "photovoltaic energy analysis": [
+      "20.313"
+    ],
+    "cogeneration systems design": [
+      "20.313"
+    ],
+    "outdoor thermal comfort analysis": [
+      "20.313"
+    ],
+    "walkability assessment": [
+      "20.313"
+    ],
+    "urban daylight potential evaluation": [
+      "20.313"
+    ],
+    "adaptation principles": [
+      "20.314"
+    ],
+    "theoretical concepts": [
+      "20.314"
+    ],
+    "decision-making methodologies": [
+      "20.314"
+    ],
+    "contextual impact assessment": [
+      "20.314"
+    ],
+    "architectural context evaluation": [
+      "20.314"
+    ],
+    "urban adaptation strategies": [
+      "20.314"
+    ],
+    "biological materials": [
+      "20.316",
+      "30.316"
+    ],
+    "industrial robotics": [
+      "20.316"
+    ],
+    "research methodology": [
+      "20.316"
+    ],
+    "literature review": [
+      "20.316",
+      "30.316"
+    ],
+    "bioinspired design": [
+      "20.316",
+      "30.316"
+    ],
+    "ecological cycles": [
+      "20.316",
+      "30.316"
+    ],
+    "experimental design": [
+      "20.316",
+      "30.111"
+    ],
+    "augmented reality": [
+      "20.317"
+    ],
+    "app development": [
+      "20.317"
+    ],
+    "architectural modeling": [
+      "20.317"
+    ],
+    "design fabrication": [
+      "20.317"
+    ],
+    "spatial visualization": [
+      "20.317"
+    ],
+    "technical evaluation": [
+      "20.317"
+    ],
+    "workflow enhancement": [
+      "20.317"
+    ],
+    "generative design": [
+      "20.318"
+    ],
+    "data cleaning": [
+      "20.318"
+    ],
+    "deep neural networks": [
+      "20.318"
+    ],
+    "model training": [
+      "20.318"
+    ],
+    "data-driven design": [
+      "20.318"
+    ],
+    "architectural design solutions": [
+      "20.318"
+    ],
+    "machine learning architecture": [
+      "20.318"
+    ],
+    "design application": [
+      "20.319"
+    ],
+    "historical evaluation": [
+      "20.319"
+    ],
+    "societal influences": [
+      "20.319"
+    ],
+    "commercial influences": [
+      "20.319"
+    ],
+    "design philosophy": [
+      "20.319"
+    ],
+    "theoretical critique": [
+      "20.319"
+    ],
+    "architectural movements": [
+      "20.319"
+    ],
+    "project management concepts": [
+      "20.320"
+    ],
+    "scheduling": [
+      "20.320"
+    ],
+    "resource allocation": [
+      "20.320"
+    ],
+    "risk assessment": [
+      "20.320",
+      "30.007",
+      "30.117",
+      "30.123"
+    ],
+    "budgeting": [
+      "20.320"
+    ],
+    "cost planning": [
+      "20.320"
+    ],
+    "performance indicators": [
+      "20.320"
+    ],
+    "decision support matrices": [
+      "20.320"
+    ],
+    "environmental assessment": [
+      "20.320"
+    ],
+    "architectural acoustics": [
+      "20.321"
+    ],
+    "urban acoustics": [
+      "20.321"
+    ],
+    "sound planning": [
+      "20.321"
+    ],
+    "acoustic properties of materials": [
+      "20.321"
+    ],
+    "acoustic measurement": [
+      "20.321"
+    ],
+    "acoustic indicators": [
+      "20.321"
+    ],
+    "spatial acoustic evaluation": [
+      "20.321"
+    ],
+    "acoustic design strategies": [
+      "20.321"
+    ],
+    "acoustic simulation methodology": [
+      "20.321"
+    ],
+    "net zero design": [
+      "20.322"
+    ],
+    "whole life carbon assessment": [
+      "20.322"
+    ],
+    "carbon assessment methods": [
+      "20.322"
+    ],
+    "carbon offsetting": [
+      "20.322"
+    ],
+    "scenario building": [
+      "20.322"
+    ],
+    "ghg protocol": [
+      "20.322"
+    ],
+    "cross-disciplinary collaboration": [
+      "20.322"
+    ],
+    "media representation": [
+      "20.323"
+    ],
+    "visual culture": [
+      "20.323"
+    ],
+    "semiotics": [
+      "20.323"
+    ],
+    "narrative structures": [
+      "20.323"
+    ],
+    "symbolic communication": [
+      "20.323"
+    ],
+    "aesthetic theory": [
+      "20.323"
+    ],
+    "statics": [
+      "30.001"
+    ],
+    "mechanics of rigid bodies": [
+      "30.001"
+    ],
+    "material behavior": [
+      "30.001"
+    ],
+    "mechanical properties": [
+      "30.001"
+    ],
+    "stress analysis": [
+      "30.001"
+    ],
+    "deformation analysis": [
+      "30.001"
+    ],
+    "combined loading": [
+      "30.001"
+    ],
+    "stress transformation": [
+      "30.001"
+    ],
+    "structural design": [
+      "30.001"
+    ],
+    "materials selection": [
+      "30.001",
+      "30.108",
+      "30.123"
+    ],
+    "lumped circuit models": [
+      "30.002"
+    ],
+    "resistive networks": [
+      "30.002"
+    ],
+    "operational amplifiers": [
+      "30.002"
+    ],
+    "digital circuits": [
+      "30.002"
+    ],
+    "time behavior analysis": [
+      "30.002"
+    ],
+    "frequency behavior analysis": [
+      "30.002"
+    ],
+    "boolean algebra": [
+      "30.002",
+      "30.110"
+    ],
+    "circuit design": [
+      "30.002",
+      "30.202"
+    ],
+    "signal analysis": [
+      "30.002"
+    ],
+    "energy storage elements": [
+      "30.002"
+    ],
+    "small-signal analysis": [
+      "30.002"
+    ],
+    "engineering design": [
+      "30.007"
+    ],
+    "testing": [
+      "30.007",
+      "30.110"
+    ],
+    "creativity": [
+      "30.007"
+    ],
+    "innovation": [
+      "30.007"
+    ],
+    "reliability analysis": [
+      "30.007",
+      "30.117",
+      "30.123"
+    ],
+    "design validation": [
+      "30.007"
+    ],
+    "design process phases": [
+      "30.007"
+    ],
+    "statistical models": [
+      "30.100"
+    ],
+    "algorithm design": [
+      "30.100",
+      "50.040",
+      "50.047"
+    ],
+    "error analysis": [
+      "30.100",
+      "40.316"
+    ],
+    "engineering system design": [
+      "30.100"
+    ],
+    "ordinary differential equations": [
+      "30.100"
+    ],
+    "partial differential equations": [
+      "30.100"
+    ],
+    "analytical methods": [
+      "30.100"
+    ],
+    "mathematical modelling": [
+      "30.101",
+      "40.012"
+    ],
+    "transfer functions": [
+      "30.101"
+    ],
+    "state-space models": [
+      "30.101"
+    ],
+    "linear time-invariant systems": [
+      "30.101"
+    ],
+    "laplace transform": [
+      "30.101"
+    ],
+    "feedback control design": [
+      "30.101",
+      "40.018"
+    ],
+    "characteristic equation": [
+      "30.101"
+    ],
+    "stability analysis": [
+      "30.101",
+      "30.114",
+      "40.018"
+    ],
+    "transient response analysis": [
+      "30.101"
+    ],
+    "frequency response analysis": [
+      "30.101"
+    ],
+    "pid controller design": [
+      "30.101"
+    ],
+    "electromagnetics": [
+      "30.102"
+    ],
+    "transmission line theory": [
+      "30.102"
+    ],
+    "circuit concepts": [
+      "30.102"
+    ],
+    "resonators": [
+      "30.102"
+    ],
+    "waveguides": [
+      "30.102"
+    ],
+    "antennas": [
+      "30.102"
+    ],
+    "plane wave propagation": [
+      "30.102"
+    ],
+    "electromagnetic wave types": [
+      "30.102"
+    ],
+    "wave polarization": [
+      "30.102"
+    ],
+    "media propagation": [
+      "30.102"
+    ],
+    "boundary conditions": [
+      "30.102"
+    ],
+    "fluid dynamics": [
+      "30.103"
+    ],
+    "properties of fluids": [
+      "30.103"
+    ],
+    "hydrostatics": [
+      "30.103"
+    ],
+    "equations of motion": [
+      "30.103"
+    ],
+    "control volume analysis": [
+      "30.103"
+    ],
+    "inviscid flows": [
+      "30.103"
+    ],
+    "viscous flows": [
+      "30.103"
+    ],
+    "dimensional analysis": [
+      "30.103"
+    ],
+    "reynolds number": [
+      "30.103"
+    ],
+    "dynamics of rigid bodies": [
+      "30.104"
+    ],
+    "force-momentum formulation": [
+      "30.104"
+    ],
+    "work-energy concepts": [
+      "30.104"
+    ],
+    "lagrange's equations": [
+      "30.104"
+    ],
+    "linear stability analysis": [
+      "30.104"
+    ],
+    "vibration analysis": [
+      "30.104"
+    ],
+    "dynamical systems modeling": [
+      "30.104"
+    ],
+    "coordinate systems": [
+      "30.104"
+    ],
+    "simulation of mechanical systems": [
+      "30.104"
+    ],
+    "machine element design": [
+      "30.105"
+    ],
+    "mechanics": [
+      "30.105"
+    ],
+    "materials": [
+      "30.105"
+    ],
+    "system level analysis": [
+      "30.105"
+    ],
+    "experimentation": [
+      "30.105",
+      "40.316"
+    ],
+    "measurement": [
+      "30.105"
+    ],
+    "quantitative problem formulation": [
+      "30.105"
+    ],
+    "safety factor analysis": [
+      "30.105"
+    ],
+    "semiconductor devices": [
+      "30.106"
+    ],
+    "physics-based device models": [
+      "30.106"
+    ],
+    "microelectronic circuit design": [
+      "30.106"
+    ],
+    "small signal analysis": [
+      "30.106"
+    ],
+    "large signal analysis": [
+      "30.106"
+    ],
+    "cmos technology": [
+      "30.106"
+    ],
+    "amplifier design": [
+      "30.106"
+    ],
+    "digital circuit design": [
+      "30.106",
+      "30.110"
+    ],
+    "scaling rules": [
+      "30.106"
+    ],
+    "power semiconductor devices": [
+      "30.107"
+    ],
+    "power electronics technology": [
+      "30.107"
+    ],
+    "power electronic circuits": [
+      "30.107"
+    ],
+    "magnetic components": [
+      "30.107"
+    ],
+    "filters design": [
+      "30.107"
+    ],
+    "utility supply impact": [
+      "30.107"
+    ],
+    "green energy sources": [
+      "30.107"
+    ],
+    "materials structure": [
+      "30.108"
+    ],
+    "interatomic bonding": [
+      "30.108"
+    ],
+    "materials properties": [
+      "30.108"
+    ],
+    "structural descriptors": [
+      "30.108"
+    ],
+    "crystalline materials": [
+      "30.108"
+    ],
+    "defects in solids": [
+      "30.108"
+    ],
+    "phase diagrams": [
+      "30.108"
+    ],
+    "properties of materials": [
+      "30.108"
+    ],
+    "structure-processing-properties relationship": [
+      "30.108"
+    ],
+    "life-cycle assessment": [
+      "30.108"
+    ],
+    "sustainable materials": [
+      "30.108"
+    ],
+    "energy conversion": [
+      "30.109"
+    ],
+    "entropy": [
+      "30.109"
+    ],
+    "thermodynamic efficiency": [
+      "30.109"
+    ],
+    "phase-change processes": [
+      "30.109"
+    ],
+    "transient systems": [
+      "30.109"
+    ],
+    "steady state conduction": [
+      "30.109"
+    ],
+    "natural convection": [
+      "30.109"
+    ],
+    "forced convection": [
+      "30.109"
+    ],
+    "thermo-fluid design": [
+      "30.109"
+    ],
+    "digital logic": [
+      "30.110"
+    ],
+    "flip flops": [
+      "30.110"
+    ],
+    "finite state machines": [
+      "30.110"
+    ],
+    "digital abstractions": [
+      "30.110"
+    ],
+    "design methodology": [
+      "30.110"
+    ],
+    "programmed sequencer": [
+      "30.110"
+    ],
+    "component specification": [
+      "30.110"
+    ],
+    "debugging": [
+      "30.110",
+      "50.001"
+    ],
+    "entrepreneurship processes": [
+      "30.111"
+    ],
+    "venture creation strategies": [
+      "30.111"
+    ],
+    "analytical skills": [
+      "30.111"
+    ],
+    "social skills": [
+      "30.111"
+    ],
+    "value creation": [
+      "30.111"
+    ],
+    "value capture": [
+      "30.111"
+    ],
+    "market demand validation": [
+      "30.111"
+    ],
+    "founding team management": [
+      "30.111"
+    ],
+    "entrepreneurial finance": [
+      "30.111"
+    ],
+    "product development": [
+      "30.111"
+    ],
+    "microfabrication techniques": [
+      "30.113",
+      "30.200"
+    ],
+    "material properties": [
+      "30.113"
+    ],
+    "sensing principles": [
+      "30.113"
+    ],
+    "actuation methods": [
+      "30.113"
+    ],
+    "structural behaviour": [
+      "30.113"
+    ],
+    "packaging techniques": [
+      "30.113"
+    ],
+    "mechanical systems engineering": [
+      "30.113"
+    ],
+    "scaling laws": [
+      "30.113"
+    ],
+    "mems applications": [
+      "30.113"
+    ],
+    "feedback control theory": [
+      "30.114"
+    ],
+    "multi-input systems": [
+      "30.114"
+    ],
+    "multi-output systems": [
+      "30.114"
+    ],
+    "discrete-time systems": [
+      "30.114"
+    ],
+    "state-space representation": [
+      "30.114"
+    ],
+    "controllability": [
+      "30.114",
+      "40.018"
+    ],
+    "observability": [
+      "30.114",
+      "40.018"
+    ],
+    "pole-placement design": [
+      "30.114"
+    ],
+    "z-transform": [
+      "30.114"
+    ],
+    "root locus analysis": [
+      "30.114"
+    ],
+    "discrete-time signals": [
+      "30.115"
+    ],
+    "sampling theorem": [
+      "30.115"
+    ],
+    "time domain analysis": [
+      "30.115"
+    ],
+    "frequency domain analysis": [
+      "30.115"
+    ],
+    "digital filter design": [
+      "30.115"
+    ],
+    "non-linear systems": [
+      "30.115"
+    ],
+    "time-invariant systems": [
+      "30.115"
+    ],
+    "time-variant systems": [
+      "30.115"
+    ],
+    "dft": [
+      "30.115"
+    ],
+    "idft": [
+      "30.115"
+    ],
+    "fft algorithm": [
+      "30.115"
+    ],
+    "electric transmission networks": [
+      "30.117"
+    ],
+    "distribution networks": [
+      "30.117"
+    ],
+    "power system components": [
+      "30.117"
+    ],
+    "power system operation": [
+      "30.117"
+    ],
+    "safety considerations": [
+      "30.117"
+    ],
+    "maintainability analysis": [
+      "30.117"
+    ],
+    "power quality": [
+      "30.117"
+    ],
+    "smart grid roles": [
+      "30.117"
+    ],
+    "robot mechanisms": [
+      "30.119"
+    ],
+    "intelligent controls": [
+      "30.119"
+    ],
+    "motion planning": [
+      "30.119"
+    ],
+    "mechanism design": [
+      "30.119",
+      "40.316"
+    ],
+    "multi-body dynamics": [
+      "30.119"
+    ],
+    "control design": [
+      "30.119"
+    ],
+    "sensing and perception": [
+      "30.119"
+    ],
+    "algorithm formulation": [
+      "30.119"
+    ],
+    "robot performance": [
+      "30.119"
+    ],
+    "manufacturing processes": [
+      "30.120"
+    ],
+    "design for manufacturing": [
+      "30.120"
+    ],
+    "quality control": [
+      "30.120"
+    ],
+    "process physics": [
+      "30.120"
+    ],
+    "production planning": [
+      "30.120"
+    ],
+    "flexibility in manufacturing": [
+      "30.120"
+    ],
+    "cost analysis": [
+      "30.120",
+      "40.012"
+    ],
+    "stochastic systems": [
+      "30.120"
+    ],
+    "process optimization": [
+      "30.120",
+      "60.008"
+    ],
+    "variation analysis": [
+      "30.120"
+    ],
+    "engineering design principles": [
+      "30.123"
+    ],
+    "product development process": [
+      "30.123"
+    ],
+    "manufacturing methods": [
+      "30.123"
+    ],
+    "testing and validation techniques": [
+      "30.123"
+    ],
+    "design for safety": [
+      "30.123"
+    ],
+    "user-centred design": [
+      "30.123",
+      "50.006"
+    ],
+    "evaluation criteria development": [
+      "30.123"
+    ],
+    "iso testing standards": [
+      "30.123"
+    ],
+    "design control guidance": [
+      "30.123"
+    ],
+    "nano-engineering techniques": [
+      "30.200"
+    ],
+    "experimental observation": [
+      "30.200"
+    ],
+    "molecular scale imaging": [
+      "30.200"
+    ],
+    "surface properties analysis": [
+      "30.200"
+    ],
+    "device performance evaluation": [
+      "30.200"
+    ],
+    "small scale engineering problem solving": [
+      "30.200"
+    ],
+    "high resolution imaging": [
+      "30.200"
+    ],
+    "microfluidics": [
+      "30.200"
+    ],
+    "nano-patterning": [
+      "30.200"
+    ],
+    "interdisciplinary thinking": [
+      "30.200"
+    ],
+    "wireless communications": [
+      "30.201"
+    ],
+    "signal modulation": [
+      "30.201"
+    ],
+    "information encoding": [
+      "30.201"
+    ],
+    "spread spectrum techniques": [
+      "30.201"
+    ],
+    "orthogonal frequency division modulation": [
+      "30.201"
+    ],
+    "software defined radio": [
+      "30.201"
+    ],
+    "internet-of-things architecture": [
+      "30.201"
+    ],
+    "smart automation systems": [
+      "30.201"
+    ],
+    "cloud connectivity": [
+      "30.201"
+    ],
+    "device modeling": [
+      "30.202"
+    ],
+    "energy consumption estimation": [
+      "30.202"
+    ],
+    "timing analysis": [
+      "30.202"
+    ],
+    "memory architecture": [
+      "30.202"
+    ],
+    "power optimization": [
+      "30.202"
+    ],
+    "noise immunity analysis": [
+      "30.202"
+    ],
+    "clock distribution": [
+      "30.202"
+    ],
+    "artificial intelligence design": [
+      "30.202"
+    ],
+    "biomedical engineering principles": [
+      "30.203"
+    ],
+    "quantitative problem solving": [
+      "30.203"
+    ],
+    "biomedical implants": [
+      "30.203"
+    ],
+    "instrumentation design": [
+      "30.203"
+    ],
+    "diagnostics development": [
+      "30.203"
+    ],
+    "scientific experimentation": [
+      "30.203"
+    ],
+    "data collection and analysis": [
+      "30.203"
+    ],
+    "experimental data evaluation": [
+      "30.203"
+    ],
+    "design solutions": [
+      "30.203"
+    ],
+    "technical communication": [
+      "30.203"
+    ],
+    "industry 4.0": [
+      "30.303"
+    ],
+    "smart manufacturing systems": [
+      "30.303"
+    ],
+    "3d printing technologies": [
+      "30.303"
+    ],
+    "applications in engineering": [
+      "30.303"
+    ],
+    "file formats": [
+      "30.303"
+    ],
+    "benchmarking methodology": [
+      "30.303"
+    ],
+    "future trends": [
+      "30.303"
+    ],
+    "digital manufacturing": [
+      "30.316"
+    ],
+    "research methodologies": [
+      "30.316"
+    ],
+    "linear programming": [
+      "40.002"
+    ],
+    "simplex algorithm": [
+      "40.002"
+    ],
+    "duality": [
+      "40.002",
+      "40.302"
+    ],
+    "sensitivity analysis": [
+      "40.002",
+      "40.302"
+    ],
+    "zero-sum games": [
+      "40.002"
+    ],
+    "network optimisation": [
+      "40.002"
+    ],
+    "minimum cost flow": [
+      "40.002"
+    ],
+    "integer programming": [
+      "40.002",
+      "40.302"
+    ],
+    "branch and bound": [
+      "40.002"
+    ],
+    "cutting plane methods": [
+      "40.002"
+    ],
+    "dynamic programming": [
+      "40.002",
+      "50.004"
+    ],
+    "data manipulation": [
+      "40.011"
+    ],
+    "data visualisation": [
+      "40.011"
+    ],
+    "system modelling": [
+      "40.011"
+    ],
+    "revenue estimation": [
+      "40.011"
+    ],
+    "cost estimation": [
+      "40.011",
+      "50.043"
+    ],
+    "financial ratio analysis": [
+      "40.011"
+    ],
+    "business simulation": [
+      "40.011"
+    ],
+    "project planning": [
+      "40.011"
+    ],
+    "queueing theory": [
+      "40.011"
+    ],
+    "time series forecasting": [
+      "40.011"
+    ],
+    "operations management": [
+      "40.012",
+      "40.305"
+    ],
+    "inventory management": [
+      "40.012",
+      "40.260"
+    ],
+    "stochastic modelling": [
+      "40.012",
+      "40.305"
+    ],
+    "queueing analysis": [
+      "40.012"
+    ],
+    "markov chains": [
+      "40.012"
+    ],
+    "priority queues": [
+      "40.012"
+    ],
+    "risk pooling": [
+      "40.012"
+    ],
+    "service system performance": [
+      "40.012"
+    ],
+    "manufacturing systems": [
+      "40.012"
+    ],
+    "simulation methodologies": [
+      "40.015"
+    ],
+    "complex problem analysis": [
+      "40.015"
+    ],
+    "discrete event simulation": [
+      "40.015"
+    ],
+    "monte carlo simulation": [
+      "40.015"
+    ],
+    "agent-based simulation": [
+      "40.015"
+    ],
+    "systems dynamics": [
+      "40.015"
+    ],
+    "random number generation": [
+      "40.015"
+    ],
+    "statistical inference": [
+      "40.015",
+      "40.017"
+    ],
+    "variance reduction techniques": [
+      "40.015"
+    ],
+    "simulation experiments": [
+      "40.015"
+    ],
+    "data analytics": [
+      "40.016",
+      "50.046"
+    ],
+    "classification trees": [
+      "40.016"
+    ],
+    "regression trees": [
+      "40.016"
+    ],
+    "graphical models": [
+      "40.016"
+    ],
+    "text analytics": [
+      "40.016"
+    ],
+    "clustering": [
+      "40.016",
+      "50.007"
+    ],
+    "probability theory": [
+      "40.017",
+      "40.305"
+    ],
+    "bayesian statistics": [
+      "40.017"
+    ],
+    "analysis of variance": [
+      "40.017"
+    ],
+    "multivariate distributions": [
+      "40.017"
+    ],
+    "poisson process": [
+      "40.017"
+    ],
+    "limit theorems": [
+      "40.017"
+    ],
+    "metaheuristic optimisation": [
+      "40.018"
+    ],
+    "iterative methods": [
+      "40.018"
+    ],
+    "decision-making modelling": [
+      "40.018"
+    ],
+    "state space models": [
+      "40.018"
+    ],
+    "system properties": [
+      "40.018"
+    ],
+    "nonlinear dynamics": [
+      "40.018"
+    ],
+    "equilibrium points": [
+      "40.018"
+    ],
+    "sustainability theory": [
+      "40.230"
+    ],
+    "environmental impact evaluation": [
+      "40.230"
+    ],
+    "systems thinking": [
+      "40.230"
+    ],
+    "eco-design principles": [
+      "40.230"
+    ],
+    "analytical tools application": [
+      "40.230"
+    ],
+    "social implications of design": [
+      "40.230"
+    ],
+    "economic considerations in design": [
+      "40.230"
+    ],
+    "decision guidance methods": [
+      "40.230"
+    ],
+    "asset pricing": [
+      "40.240"
+    ],
+    "financial markets": [
+      "40.240"
+    ],
+    "present value": [
+      "40.240"
+    ],
+    "asset valuation": [
+      "40.240"
+    ],
+    "expected utility": [
+      "40.240"
+    ],
+    "portfolio selection": [
+      "40.240"
+    ],
+    "risk and return": [
+      "40.240"
+    ],
+    "mean-variance efficiency": [
+      "40.240"
+    ],
+    "derivative securities": [
+      "40.242"
+    ],
+    "interest rates": [
+      "40.242"
+    ],
+    "forward contracts": [
+      "40.242"
+    ],
+    "futures contracts": [
+      "40.242"
+    ],
+    "option contracts": [
+      "40.242"
+    ],
+    "arbitrage pricing": [
+      "40.242"
+    ],
+    "binomial model": [
+      "40.242"
+    ],
+    "no-arbitrage pricing": [
+      "40.242"
+    ],
+    "risk-neutral pricing": [
+      "40.242"
+    ],
+    "brownian motion": [
+      "40.242"
+    ],
+    "portfolio management": [
+      "40.242"
+    ],
+    "trading strategies": [
+      "40.242"
+    ],
+    "quality management": [
+      "40.250"
+    ],
+    "six sigma": [
+      "40.250"
+    ],
+    "lean principles": [
+      "40.250"
+    ],
+    "quantitative techniques": [
+      "40.250"
+    ],
+    "operational excellence": [
+      "40.250"
+    ],
+    "quality analysis": [
+      "40.250"
+    ],
+    "modern quality frameworks": [
+      "40.250"
+    ],
+    "customer perceptions": [
+      "40.250"
+    ],
+    "strategic approaches": [
+      "40.250"
+    ],
+    "supply chain design": [
+      "40.260"
+    ],
+    "demand estimation": [
+      "40.260"
+    ],
+    "capacity planning": [
+      "40.260",
+      "60.008"
+    ],
+    "process analysis": [
+      "40.260",
+      "40.320"
+    ],
+    "revenue management": [
+      "40.260"
+    ],
+    "procurement coordination": [
+      "40.260"
+    ],
+    "problem-solving": [
+      "40.260"
+    ],
+    "network design": [
+      "40.260"
+    ],
+    "transportation planning": [
+      "40.260"
+    ],
+    "production flow control": [
+      "40.260"
+    ],
+    "convex optimisation": [
+      "40.302"
+    ],
+    "modelling techniques": [
+      "40.302"
+    ],
+    "optimisation techniques": [
+      "40.302"
+    ],
+    "heuristics": [
+      "40.302"
+    ],
+    "deterministic dynamic optimisation": [
+      "40.302"
+    ],
+    "stochastic dynamic optimisation": [
+      "40.302"
+    ],
+    "martingale theory": [
+      "40.305"
+    ],
+    "renewal theory": [
+      "40.305"
+    ],
+    "stochastic processes": [
+      "40.305"
+    ],
+    "finance applications": [
+      "40.305"
+    ],
+    "best-response functions": [
+      "40.316"
+    ],
+    "nash equilibrium": [
+      "40.316"
+    ],
+    "dynamic games": [
+      "40.316"
+    ],
+    "numerical solutions": [
+      "40.316"
+    ],
+    "strategic modeling": [
+      "40.316"
+    ],
+    "supply chain management": [
+      "40.318"
+    ],
+    "logistics policies": [
+      "40.318"
+    ],
+    "organizational design": [
+      "40.318"
+    ],
+    "performance measurement": [
+      "40.318",
+      "50.002"
+    ],
+    "capacity-based inventory strategy": [
+      "40.318"
+    ],
+    "lead-time-based inventory strategy": [
+      "40.318"
+    ],
+    "multi-item production planning": [
+      "40.318"
+    ],
+    "customer requirements analysis": [
+      "40.318"
+    ],
+    "digital technologies alignment": [
+      "40.318"
+    ],
+    "value discovery": [
+      "40.318"
+    ],
+    "value realization": [
+      "40.318"
+    ],
+    "statistical learning": [
+      "40.319"
+    ],
+    "decision theory": [
+      "40.319"
+    ],
+    "information theory": [
+      "40.319"
+    ],
+    "generative models": [
+      "40.319",
+      "50.039"
+    ],
+    "deep learning": [
+      "40.319",
+      "50.035",
+      "50.038",
+      "50.039",
+      "50.045",
+      "60.001"
+    ],
+    "dimensionality reduction": [
+      "40.319"
+    ],
+    "expectation-maximization": [
+      "40.319"
+    ],
+    "time-series prediction": [
+      "40.319"
+    ],
+    "control theory": [
+      "40.319",
+      "50.047"
+    ],
+    "machine reasoning": [
+      "40.319"
+    ],
+    "supervised learning": [
+      "40.319",
+      "50.007",
+      "50.040"
+    ],
+    "unsupervised learning": [
+      "40.319",
+      "50.007",
+      "50.040"
+    ],
+    "performance metrics": [
+      "40.320"
+    ],
+    "demand forecasting": [
+      "40.320"
+    ],
+    "capacity computation": [
+      "40.320"
+    ],
+    "terminology comprehension": [
+      "40.320"
+    ],
+    "interaction analysis": [
+      "40.320"
+    ],
+    "flexibility in design": [
+      "40.320"
+    ],
+    "safety and security planning": [
+      "40.320"
+    ],
+    "uncertainty management": [
+      "40.320"
+    ],
+    "airport systems modelling": [
+      "40.321"
+    ],
+    "simulation techniques": [
+      "40.321"
+    ],
+    "optimization methods": [
+      "40.321"
+    ],
+    "capacity estimation": [
+      "40.321"
+    ],
+    "demand management": [
+      "40.321"
+    ],
+    "air traffic flow management": [
+      "40.321"
+    ],
+    "problem formulation": [
+      "40.321"
+    ],
+    "solution design": [
+      "40.321"
+    ],
+    "equity valuation": [
+      "40.323"
+    ],
+    "investment analysis": [
+      "40.323",
+      "40.324"
+    ],
+    "causal analysis": [
+      "40.323"
+    ],
+    "financial modeling": [
+      "40.323"
+    ],
+    "assumption validation": [
+      "40.323"
+    ],
+    "data validation": [
+      "40.323"
+    ],
+    "managerial accounting": [
+      "40.324"
+    ],
+    "financial market evaluation": [
+      "40.324"
+    ],
+    "portfolio theory": [
+      "40.324"
+    ],
+    "asset pricing theory": [
+      "40.324"
+    ],
+    "financial strategy development": [
+      "40.324"
+    ],
+    "valuation techniques": [
+      "40.324"
+    ],
+    "object oriented programming": [
+      "50.001",
+      "50.051"
+    ],
+    "object oriented design principles": [
+      "50.001"
+    ],
+    "software design patterns": [
+      "50.001"
+    ],
+    "systematic testing": [
+      "50.001",
+      "50.053"
+    ],
+    "modular design": [
+      "50.001"
+    ],
+    "digital systems architecture": [
+      "50.002"
+    ],
+    "hardware abstraction": [
+      "50.002"
+    ],
+    "digital system design": [
+      "50.002"
+    ],
+    "concurrency analysis": [
+      "50.002"
+    ],
+    "instruction set design": [
+      "50.002"
+    ],
+    "logic function characterization": [
+      "50.002"
+    ],
+    "circuit synthesis": [
+      "50.002"
+    ],
+    "memory hierarchy": [
+      "50.002"
+    ],
+    "process synchronization": [
+      "50.002"
+    ],
+    "hardware testing": [
+      "50.002"
+    ],
+    "software design": [
+      "50.003"
+    ],
+    "software testing": [
+      "50.003",
+      "50.053"
+    ],
+    "automated test generation": [
+      "50.003"
+    ],
+    "software abstractions": [
+      "50.003"
+    ],
+    "uml notations": [
+      "50.003"
+    ],
+    "concurrent programming": [
+      "50.003",
+      "50.005"
+    ],
+    "software coding standards": [
+      "50.003"
+    ],
+    "security vulnerabilities": [
+      "50.003"
+    ],
+    "reasoning about correctness": [
+      "50.003"
+    ],
+    "software security testing": [
+      "50.003",
+      "50.053"
+    ],
+    "algorithmic thinking": [
+      "50.004"
+    ],
+    "algorithm analysis": [
+      "50.004"
+    ],
+    "major algorithms": [
+      "50.004"
+    ],
+    "graph algorithms": [
+      "50.004",
+      "50.050"
+    ],
+    "shortest path algorithms": [
+      "50.004"
+    ],
+    "np-completeness": [
+      "50.004"
+    ],
+    "polynomial-time reductions": [
+      "50.004"
+    ],
+    "hash tables": [
+      "50.004"
+    ],
+    "systems design": [
+      "50.005",
+      "60.008"
+    ],
+    "complexity management": [
+      "50.005"
+    ],
+    "software performance measurement": [
+      "50.005"
+    ],
+    "network system design": [
+      "50.005"
+    ],
+    "modularity principles": [
+      "50.005"
+    ],
+    "security and privacy": [
+      "50.005"
+    ],
+    "client-server architecture": [
+      "50.005",
+      "50.012"
+    ],
+    "coordination of activities": [
+      "50.005"
+    ],
+    "usability principles": [
+      "50.006"
+    ],
+    "interaction design": [
+      "50.006"
+    ],
+    "usability engineering": [
+      "50.006"
+    ],
+    "user experience evaluation": [
+      "50.006"
+    ],
+    "design guidelines": [
+      "50.006"
+    ],
+    "heuristic evaluation": [
+      "50.006"
+    ],
+    "user-interaction strategy": [
+      "50.006"
+    ],
+    "usage scenario development": [
+      "50.006"
+    ],
+    "user-interface sketching": [
+      "50.006"
+    ],
+    "evaluation methodology": [
+      "50.006"
+    ],
+    "design principles application": [
+      "50.006"
+    ],
+    "semi-supervised learning": [
+      "50.007"
+    ],
+    "cross-validation": [
+      "50.007"
+    ],
+    "regularisation": [
+      "50.007"
+    ],
+    "reinforcement learning": [
+      "50.007",
+      "50.039"
+    ],
+    "neural networks": [
+      "50.007",
+      "50.039",
+      "50.045",
+      "60.001"
+    ],
+    "bayesian networks": [
+      "50.007"
+    ],
+    "hidden markov models": [
+      "50.007"
+    ],
+    "algorithm evaluation": [
+      "50.007"
+    ],
+    "network protocols": [
+      "50.012",
+      "50.046"
+    ],
+    "computer networks": [
+      "50.012"
+    ],
+    "packet switching": [
+      "50.012"
+    ],
+    "layered architectures": [
+      "50.012"
+    ],
+    "error control": [
+      "50.012"
+    ],
+    "window flow control": [
+      "50.012"
+    ],
+    "local area networks": [
+      "50.012"
+    ],
+    "network layer": [
+      "50.012"
+    ],
+    "congestion control": [
+      "50.012"
+    ],
+    "quality of service": [
+      "50.012"
+    ],
+    "network programming": [
+      "50.012"
+    ],
+    "computer graphics algorithms": [
+      "50.017"
+    ],
+    "ray tracing": [
+      "50.017"
+    ],
+    "graphics pipeline": [
+      "50.017"
+    ],
+    "coordinate transformations": [
+      "50.017"
+    ],
+    "bezier curves": [
+      "50.017"
+    ],
+    "splines": [
+      "50.017"
+    ],
+    "computer animation": [
+      "50.017"
+    ],
+    "particle systems": [
+      "50.017"
+    ],
+    "collision detection": [
+      "50.017"
+    ],
+    "rasterization": [
+      "50.017"
+    ],
+    "shading": [
+      "50.017"
+    ],
+    "texture mapping": [
+      "50.017"
+    ],
+    "global illumination": [
+      "50.017"
+    ],
+    "network security": [
+      "50.020"
+    ],
+    "intrusion detection": [
+      "50.020"
+    ],
+    "firewall technologies": [
+      "50.020"
+    ],
+    "threat modeling": [
+      "50.020"
+    ],
+    "security countermeasures": [
+      "50.020"
+    ],
+    "layered defense": [
+      "50.020"
+    ],
+    "secure network design": [
+      "50.020"
+    ],
+    "network protocol analysis": [
+      "50.020"
+    ],
+    "security assessment": [
+      "50.020"
+    ],
+    "attack mitigation": [
+      "50.020"
+    ],
+    "state-space search": [
+      "50.021"
+    ],
+    "constraint programming": [
+      "50.021"
+    ],
+    "knowledge representation": [
+      "50.021"
+    ],
+    "probabilistic reasoning": [
+      "50.021",
+      "50.047"
+    ],
+    "planning algorithms": [
+      "50.021"
+    ],
+    "gradient-based optimization": [
+      "50.021"
+    ],
+    "neural network structures": [
+      "50.021"
+    ],
+    "training neural networks": [
+      "50.021"
+    ],
+    "machine translation": [
+      "50.021"
+    ],
+    "sequence to sequence learning": [
+      "50.021"
+    ],
+    "playtesting": [
+      "50.033"
+    ],
+    "iterative design": [
+      "50.033"
+    ],
+    "game architecture": [
+      "50.033"
+    ],
+    "interface design": [
+      "50.033"
+    ],
+    "graphics for games": [
+      "50.033"
+    ],
+    "audio for games": [
+      "50.033"
+    ],
+    "critical analysis of games": [
+      "50.033"
+    ],
+    "image classification": [
+      "50.035"
+    ],
+    "image localization": [
+      "50.035"
+    ],
+    "image detection": [
+      "50.035"
+    ],
+    "convolutional neural networks": [
+      "50.035",
+      "50.039"
+    ],
+    "recurrent neural networks": [
+      "50.035",
+      "50.039"
+    ],
+    "long short-term memory": [
+      "50.035"
+    ],
+    "generative adversarial networks": [
+      "50.035"
+    ],
+    "image segmentation": [
+      "50.035"
+    ],
+    "object detection": [
+      "50.035"
+    ],
+    "video activity recognition": [
+      "50.035"
+    ],
+    "blockchain systems": [
+      "50.037"
+    ],
+    "smart contracts": [
+      "50.037"
+    ],
+    "decentralized applications": [
+      "50.037"
+    ],
+    "nakamoto consensus": [
+      "50.037"
+    ],
+    "proof-of-work": [
+      "50.037"
+    ],
+    "proof-of-stake": [
+      "50.037"
+    ],
+    "security evaluation": [
+      "50.037"
+    ],
+    "transaction interactions": [
+      "50.037"
+    ],
+    "data science": [
+      "50.038"
+    ],
+    "statistical machine learning": [
+      "50.038"
+    ],
+    "distributed database systems": [
+      "50.038"
+    ],
+    "feature representation": [
+      "50.038"
+    ],
+    "big data management": [
+      "50.038"
+    ],
+    "distributed computation": [
+      "50.038"
+    ],
+    "learning from data": [
+      "50.039"
+    ],
+    "generalization": [
+      "50.039"
+    ],
+    "overfitting": [
+      "50.039"
+    ],
+    "backpropagation": [
+      "50.039"
+    ],
+    "data augmentation": [
+      "50.039",
+      "60.001"
+    ],
+    "natural language processing": [
+      "50.039",
+      "50.040"
+    ],
+    "adversarial machine learning": [
+      "50.039"
+    ],
+    "graph convolutional networks": [
+      "50.039"
+    ],
+    "explainable ai": [
+      "50.039"
+    ],
+    "word representations": [
+      "50.040"
+    ],
+    "language modelling": [
+      "50.040"
+    ],
+    "sequence-to-sequence models": [
+      "50.040"
+    ],
+    "attention mechanisms": [
+      "50.040"
+    ],
+    "transformer architectures": [
+      "50.040"
+    ],
+    "time complexity analysis": [
+      "50.040"
+    ],
+    "model evaluation": [
+      "50.040"
+    ],
+    "distributed system design": [
+      "50.041"
+    ],
+    "correctness in distributed systems": [
+      "50.041"
+    ],
+    "massively parallel system design": [
+      "50.041"
+    ],
+    "distributed file systems": [
+      "50.041"
+    ],
+    "fault recovery techniques": [
+      "50.041"
+    ],
+    "distributed algorithms": [
+      "50.041"
+    ],
+    "prototyping distributed software": [
+      "50.041"
+    ],
+    "algorithm correctness analysis": [
+      "50.041"
+    ],
+    "information security": [
+      "50.042"
+    ],
+    "confidentiality": [
+      "50.042"
+    ],
+    "integrity": [
+      "50.042"
+    ],
+    "availability": [
+      "50.042"
+    ],
+    "cybercrimes": [
+      "50.042"
+    ],
+    "cryptographic primitives": [
+      "50.042"
+    ],
+    "key distribution": [
+      "50.042"
+    ],
+    "security protocols": [
+      "50.042"
+    ],
+    "public-key infrastructures": [
+      "50.042"
+    ],
+    "encryption": [
+      "50.042"
+    ],
+    "authentication": [
+      "50.042"
+    ],
+    "secure hashing": [
+      "50.042"
+    ],
+    "database design": [
+      "50.043"
+    ],
+    "relational database management systems": [
+      "50.043"
+    ],
+    "big data systems": [
+      "50.043"
+    ],
+    "sql queries": [
+      "50.043"
+    ],
+    "mapreduce": [
+      "50.043"
+    ],
+    "cloud computing": [
+      "50.043",
+      "50.046"
+    ],
+    "system comparison": [
+      "50.043"
+    ],
+    "security objectives": [
+      "50.044"
+    ],
+    "system compromise": [
+      "50.044"
+    ],
+    "attack defense": [
+      "50.044"
+    ],
+    "security design principles": [
+      "50.044"
+    ],
+    "user authentication": [
+      "50.044"
+    ],
+    "physical-layer attacks": [
+      "50.044"
+    ],
+    "tamper resistant hardware": [
+      "50.044"
+    ],
+    "biometrics": [
+      "50.044"
+    ],
+    "computer forensics": [
+      "50.044"
+    ],
+    "bitcoin": [
+      "50.044"
+    ],
+    "information retrieval": [
+      "50.045"
+    ],
+    "indexing techniques": [
+      "50.045"
+    ],
+    "query processing": [
+      "50.045"
+    ],
+    "vector space modelling": [
+      "50.045"
+    ],
+    "evaluation methods": [
+      "50.045"
+    ],
+    "clustering techniques": [
+      "50.045"
+    ],
+    "topic modelling": [
+      "50.045"
+    ],
+    "question answering": [
+      "50.045"
+    ],
+    "image retrieval": [
+      "50.045"
+    ],
+    "video retrieval": [
+      "50.045"
+    ],
+    "internet of things": [
+      "50.046"
+    ],
+    "iot protocols": [
+      "50.046"
+    ],
+    "sensing technologies": [
+      "50.046"
+    ],
+    "embedded system programming": [
+      "50.046"
+    ],
+    "cloud services": [
+      "50.046"
+    ],
+    "architecture design": [
+      "50.046"
+    ],
+    "virtualization technologies": [
+      "50.046"
+    ],
+    "decision making under uncertainty": [
+      "50.047"
+    ],
+    "state estimation": [
+      "50.047"
+    ],
+    "localization": [
+      "50.047"
+    ],
+    "mapping": [
+      "50.047"
+    ],
+    "geometry of computer vision": [
+      "50.047"
+    ],
+    "discrete mathematics": [
+      "50.050"
+    ],
+    "set theory": [
+      "50.050"
+    ],
+    "logic": [
+      "50.050"
+    ],
+    "counting methods": [
+      "50.050"
+    ],
+    "graph theory": [
+      "50.050"
+    ],
+    "number theory": [
+      "50.050"
+    ],
+    "coding theory": [
+      "50.050"
+    ],
+    "convex geometry": [
+      "50.050"
+    ],
+    "data encoding": [
+      "50.050"
+    ],
+    "error correction": [
+      "50.050"
+    ],
+    "data representation": [
+      "50.051"
+    ],
+    "compilation": [
+      "50.051"
+    ],
+    "lexical analysis": [
+      "50.051"
+    ],
+    "syntaxic analysis": [
+      "50.051"
+    ],
+    "parsing": [
+      "50.051"
+    ],
+    "memory management": [
+      "50.051"
+    ],
+    "imperative programming": [
+      "50.051"
+    ],
+    "programming language design": [
+      "50.051"
+    ],
+    "extended reality": [
+      "50.052"
+    ],
+    "human perception": [
+      "50.052"
+    ],
+    "immersion and presence": [
+      "50.052"
+    ],
+    "virtual world modelling": [
+      "50.052"
+    ],
+    "real-time simulation": [
+      "50.052"
+    ],
+    "3d user interaction": [
+      "50.052"
+    ],
+    "design principles for xr": [
+      "50.052"
+    ],
+    "input and output devices": [
+      "50.052"
+    ],
+    "technical feasibility analysis": [
+      "50.052"
+    ],
+    "test generation": [
+      "50.053"
+    ],
+    "model checking": [
+      "50.053"
+    ],
+    "directed testing": [
+      "50.053"
+    ],
+    "formal verification": [
+      "50.053"
+    ],
+    "stateful software testing": [
+      "50.053"
+    ],
+    "blackbox testing": [
+      "50.053"
+    ],
+    "regression testing": [
+      "50.053"
+    ],
+    "functional programming": [
+      "50.054",
+      "50.056"
+    ],
+    "compiler design": [
+      "50.054"
+    ],
+    "syntax analysis": [
+      "50.054"
+    ],
+    "semantic analysis": [
+      "50.054"
+    ],
+    "code generation": [
+      "50.054"
+    ],
+    "program analysis": [
+      "50.054"
+    ],
+    "software verification": [
+      "50.054"
+    ],
+    "program optimization": [
+      "50.054"
+    ],
+    "software security analysis": [
+      "50.054"
+    ],
+    "type checking": [
+      "50.054"
+    ],
+    "static analysis": [
+      "50.054"
+    ],
+    "register allocation": [
+      "50.054"
+    ],
+    "machine learning operations": [
+      "50.055"
+    ],
+    "use case identification": [
+      "50.055"
+    ],
+    "experiment management": [
+      "50.055"
+    ],
+    "model deployment": [
+      "50.055"
+    ],
+    "model monitoring": [
+      "50.055"
+    ],
+    "legal considerations": [
+      "50.055"
+    ],
+    "data protection": [
+      "50.055"
+    ],
+    "higher order functions": [
+      "50.056"
+    ],
+    "software abstraction": [
+      "50.056"
+    ],
+    "state-based computation": [
+      "50.056"
+    ],
+    "stream processing": [
+      "50.056"
+    ],
+    "metalinguistic abstraction": [
+      "50.056"
+    ],
+    "lazy evaluation": [
+      "50.056"
+    ],
+    "data abstraction": [
+      "50.056"
+    ],
+    "transfer learning": [
+      "60.001"
+    ],
+    "data gathering": [
+      "60.001"
+    ],
+    "model implementation": [
+      "60.001"
+    ],
+    "project execution": [
+      "60.001"
+    ],
+    "design ontology": [
+      "60.002"
+    ],
+    "data science fundamentals": [
+      "60.002"
+    ],
+    "actionable knowledge extraction": [
+      "60.002"
+    ],
+    "representation formulation": [
+      "60.002"
+    ],
+    "ai applications in design": [
+      "60.002"
+    ],
+    "design process": [
+      "60.003"
+    ],
+    "user needs analysis": [
+      "60.003"
+    ],
+    "ideation": [
+      "60.003"
+    ],
+    "experiential learning": [
+      "60.003"
+    ],
+    "service design": [
+      "60.004"
+    ],
+    "user experience design": [
+      "60.004"
+    ],
+    "application design": [
+      "60.004"
+    ],
+    "cross-platform deployment": [
+      "60.004"
+    ],
+    "website development": [
+      "60.004"
+    ],
+    "human computer interaction": [
+      "60.005"
+    ],
+    "user requirements": [
+      "60.005"
+    ],
+    "interaction models": [
+      "60.005"
+    ],
+    "human memory": [
+      "60.005"
+    ],
+    "attention evaluation": [
+      "60.005"
+    ],
+    "ai application design": [
+      "60.005"
+    ],
+    "spatial computing": [
+      "60.006"
+    ],
+    "generative architecture": [
+      "60.006"
+    ],
+    "immersive environments": [
+      "60.006"
+    ],
+    "2d/3d geometric problem solving": [
+      "60.006"
+    ],
+    "design sensibilities": [
+      "60.006"
+    ],
+    "ai design solutions": [
+      "60.006"
+    ],
+    "simulation modeling": [
+      "60.008"
+    ],
+    "design space exploration": [
+      "60.008"
+    ],
+    "genetic algorithms": [
+      "60.008"
+    ],
+    "resource management": [
+      "60.008"
+    ],
+    "flows analysis": [
+      "60.008"
+    ]
+  },
+  "pillar_careers": {
+    "ASD": [
+      "Architectural Designer",
+      "Urban Designer",
+      "Sustainability Consultant",
+      "Computational Designer",
+      "BIM Specialist"
+    ],
+    "EPD": [
+      "Product Engineer",
+      "Design Engineer",
+      "Mechanical Engineer",
+      "Robotics Engineer",
+      "R&D Engineer"
+    ],
+    "ESD": [
+      "Business Analyst",
+      "Operations Analyst",
+      "Data Analyst",
+      "Project Manager",
+      "Operations Manager"
+    ],
+    "ISTD": [
+      "Software Engineer",
+      "Full Stack Engineer",
+      "Cybersecurity Analyst",
+      "Data Scientist",
+      "Systems Analyst",
+      "AI Engineer",
+      "Machine Learning Engineer"
+    ],
+    "DAI": [
+      "Software Engineer",
+      "Full Stack Engineer",
+      "Cybersecurity Analyst",
+      "Data Scientist",
+      "Systems Analyst",
+      "AI Engineer",
+      "Machine Learning Engineer"
+    ]
+  }
+}

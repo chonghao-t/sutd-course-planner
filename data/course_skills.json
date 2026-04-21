@@ -1,0 +1,3085 @@
+[
+  {
+    "code": "01.018",
+    "name": "Design Thinking Project I",
+    "skills": [
+      "design thinking",
+      "problem solving",
+      "interdisciplinary collaboration",
+      "project management",
+      "creative thinking",
+      "user-centered design"
+    ]
+  },
+  {
+    "code": "01.019",
+    "name": "Design Thinking Project II",
+    "skills": [
+      "design thinking",
+      "problem solving",
+      "user-centered design",
+      "prototyping",
+      "interdisciplinary collaboration",
+      "creative ideation",
+      "project management",
+      "critical thinking"
+    ]
+  },
+  {
+    "code": "01.020",
+    "name": "Design Thinking Project III",
+    "skills": [
+      "design thinking principles",
+      "interdisciplinary collaboration",
+      "problem solving",
+      "user-centered design",
+      "creative brainstorming",
+      "prototyping",
+      "iterative testing",
+      "design-centric methodology"
+    ]
+  },
+  {
+    "code": "01.101",
+    "name": "Technologies for Sustainable Global Health",
+    "skills": [
+      "global health",
+      "health disparities",
+      "disease burden",
+      "sustainable development goals",
+      "health technology design",
+      "public health measures",
+      "diagnostic technologies",
+      "therapeutic technologies",
+      "biodesign innovation process",
+      "design analysis"
+    ]
+  },
+  {
+    "code": "01.102",
+    "name": "Energy Systems and Management",
+    "skills": [
+      "optimal power flow",
+      "economic dispatch",
+      "wholesale electricity markets",
+      "renewable energy integration",
+      "power system operations",
+      "engineering constraints",
+      "mathematical modeling",
+      "electric power networks",
+      "reliable power supply",
+      "electricity shortage mitigation"
+    ]
+  },
+  {
+    "code": "01.106",
+    "name": "Engineering Management",
+    "skills": [
+      "financial principles",
+      "financial analysis",
+      "ratio analysis",
+      "intellectual property management",
+      "business analysis",
+      "management practices",
+      "technology strategy",
+      "business planning",
+      "market research"
+    ]
+  },
+  {
+    "code": "01.107",
+    "name": "Urban Transportation",
+    "skills": [
+      "transportation systems modelling",
+      "traffic simulation",
+      "travel demand modelling",
+      "data collection techniques",
+      "optimization techniques",
+      "forecasting methods",
+      "modal split analysis",
+      "route assignment principles"
+    ]
+  },
+  {
+    "code": "01.115",
+    "name": "Science of Sound: Acoustics, Audio & Music",
+    "skills": [
+      "physical acoustics",
+      "sound properties",
+      "sound interaction",
+      "sound quality appraisal",
+      "instrumentation evaluation",
+      "psychoacoustics",
+      "mathematical principles",
+      "room acoustics",
+      "noise control"
+    ]
+  },
+  {
+    "code": "01.119",
+    "name": "Nanoelectronics and Technology",
+    "skills": [
+      "nano-cmos scaling",
+      "solid-state physics",
+      "quantum mechanics",
+      "fabrication techniques",
+      "device characterization",
+      "3d ics technology",
+      "reliability issues",
+      "semiconductor physics",
+      "carrier transport",
+      "nanoscale device applications",
+      "structure-physics property relationship"
+    ]
+  },
+  {
+    "code": "02.001",
+    "name": "Global Humanities: Literature, Philosophy, and Ethics",
+    "skills": [
+      "critical thinking",
+      "literary analysis",
+      "textual interpretation",
+      "comparative analysis",
+      "argumentation",
+      "communication skills"
+    ]
+  },
+  {
+    "code": "02.003",
+    "name": "Social Science: Understanding Behaviour, Culture & Society",
+    "skills": [
+      "social science concepts",
+      "theoretical frameworks",
+      "philosophical stances",
+      "empirical research methods",
+      "critical analysis",
+      "argument evaluation",
+      "cultural analysis",
+      "evidence assessment"
+    ]
+  },
+  {
+    "code": "02.005",
+    "name": "Introduction to Human-Centred Design",
+    "skills": [
+      "human-centred design",
+      "ethnographic research",
+      "participatory design",
+      "user data analysis",
+      "empathy mapping",
+      "journey mapping",
+      "prototype iteration",
+      "design evaluation",
+      "ethical implications",
+      "cultural awareness"
+    ]
+  },
+  {
+    "code": "02.102HT",
+    "name": "The World Since 1400",
+    "skills": [
+      "historical analysis",
+      "synthesis of explanations",
+      "primary evidence identification",
+      "modern world history",
+      "methodology exposure",
+      "argument development",
+      "evidence appraisal",
+      "causation analysis",
+      "historiography evaluation",
+      "interpretation of ambiguity"
+    ]
+  },
+  {
+    "code": "02.104TS",
+    "name": "The History of International Development in Asia: The Role of Engineers and Designers",
+    "skills": [
+      "history of international development",
+      "social effects of development",
+      "political effects of development",
+      "role of engineers",
+      "role of designers",
+      "economic transformations",
+      "development project analysis"
+    ]
+  },
+  {
+    "code": "02.108DH",
+    "name": "Modern China: Pluralism, and Beyond Territoriality",
+    "skills": [
+      "modern chinese history",
+      "historical analysis",
+      "theoretical frameworks",
+      "document analysis",
+      "cultural studies",
+      "scholarship evaluation"
+    ]
+  },
+  {
+    "code": "02.110DH",
+    "name": "The Chinese Lyrical Tradition: Arts, Literature and Landscape Design",
+    "skills": [
+      "chinese lyrical aesthetics",
+      "literary analysis",
+      "artistic interpretation",
+      "cultural understanding",
+      "poetic genres",
+      "painting techniques",
+      "calligraphy styles",
+      "landscape design principles",
+      "historical context of literature"
+    ]
+  },
+  {
+    "code": "02.120DH",
+    "name": "History of Traditional Chinese Short Fiction",
+    "skills": [
+      "historical context",
+      "narrative structure",
+      "character analysis",
+      "genre identification",
+      "thematic exploration",
+      "cultural impact",
+      "literary innovation",
+      "aesthetic evaluation",
+      "adaptation techniques"
+    ]
+  },
+  {
+    "code": "02.121DH",
+    "name": "The Question of Being",
+    "skills": [
+      "philosophical inquiry",
+      "reading comprehension",
+      "writing skills",
+      "reasoning",
+      "evaluating arguments",
+      "reconstructing arguments",
+      "oral communication",
+      "conceptual analysis"
+    ]
+  },
+  {
+    "code": "02.124HT",
+    "name": "The Modern East Asian Nexus – A History",
+    "skills": [
+      "international relations",
+      "historical analysis",
+      "policy analysis",
+      "asia pacific studies",
+      "political theory"
+    ]
+  },
+  {
+    "code": "02.128DH",
+    "name": "Classical South and Southeast Asian Literature and Art",
+    "skills": [
+      "aesthetics",
+      "literary analysis",
+      "cultural appreciation",
+      "art history",
+      "art critique",
+      "genre studies",
+      "creative composition"
+    ]
+  },
+  {
+    "code": "02.132DH",
+    "name": "Being and Time",
+    "skills": [
+      "philosophical analysis",
+      "textual interpretation",
+      "critical thinking",
+      "theoretical comprehension",
+      "historical context understanding"
+    ]
+  },
+  {
+    "code": "02.135HT",
+    "name": "The Question of Technology",
+    "skills": [
+      "philosophical analysis",
+      "technology ethics",
+      "human-nature relationship",
+      "concept of making",
+      "critical thinking"
+    ]
+  },
+  {
+    "code": "02.137DH",
+    "name": "Introduction to Digital Humanities",
+    "skills": [
+      "digital humanities",
+      "computational methods",
+      "humanistic inquiry",
+      "textual analysis",
+      "methodological issues",
+      "epistemological issues",
+      "case study analysis",
+      "interpretation skills",
+      "project collaboration"
+    ]
+  },
+  {
+    "code": "02.140TS",
+    "name": "Shaping Futures: Innovation, Work and Society",
+    "skills": [
+      "innovation processes",
+      "sociological perspectives",
+      "organisational theory",
+      "cultural analysis",
+      "economic factors",
+      "individual agency",
+      "technology diffusion",
+      "work cultures",
+      "entrepreneurship",
+      "critical thinking",
+      "theoretical application"
+    ]
+  },
+  {
+    "code": "02.143DH",
+    "name": "Artificial Intelligence and Ethics",
+    "skills": [
+      "artificial intelligence",
+      "ethics",
+      "philosophical reasoning",
+      "human rights",
+      "regulatory frameworks",
+      "societal impact",
+      "moral philosophy",
+      "decision making"
+    ]
+  },
+  {
+    "code": "02.144DH",
+    "name": "Being in the World: from Homer and Heidegger to A.I.",
+    "skills": [
+      "philosophical analysis",
+      "historical context",
+      "cultural interpretation",
+      "human cognition",
+      "ethics and technology"
+    ]
+  },
+  {
+    "code": "02.146",
+    "name": "Financing Cities of the Future: Theory and Practice",
+    "skills": [
+      "urban finance",
+      "public resource allocation",
+      "social wealth distribution",
+      "market stabilization",
+      "fiscal decentralization",
+      "public-private procurement",
+      "real estate investment",
+      "land value capture",
+      "financial technology",
+      "international financial markets"
+    ]
+  },
+  {
+    "code": "02.147TS",
+    "name": "Interventions in Design, Technology, and Society",
+    "skills": [
+      "theoretical frameworks",
+      "social impact assessment",
+      "values in design",
+      "norms and technologies",
+      "experimental interventions",
+      "social dimensions of design",
+      "cultural analysis",
+      "political economy of technology",
+      "network analysis",
+      "audience studies"
+    ]
+  },
+  {
+    "code": "02.148HT",
+    "name": "Geographies of Money and Finance",
+    "skills": [
+      "financial geography",
+      "social scientific perspective",
+      "economic relations",
+      "political relations",
+      "social relations",
+      "financial systems design",
+      "multiscale analysis",
+      "money flows"
+    ]
+  },
+  {
+    "code": "02.151HT",
+    "name": "Digital Worlds, Space and Spatialities: Geographical Perspectives on Digitalisation",
+    "skills": [
+      "geographical perspectives",
+      "digitalization",
+      "information flows",
+      "relational geography",
+      "big data analytics",
+      "surveillance issues",
+      "privacy considerations",
+      "data monetisation"
+    ]
+  },
+  {
+    "code": "02.152TS",
+    "name": "Urban Theory",
+    "skills": [
+      "urban theory",
+      "contemporary urbanization",
+      "theoretical frameworks",
+      "sustainability",
+      "democracy",
+      "surveillance",
+      "public sphere",
+      "marginalization",
+      "design principles",
+      "oppressive structures"
+    ]
+  },
+  {
+    "code": "02.153TS",
+    "name": "A History of Nuclear Strategy, Design, Technology and Society",
+    "skills": [
+      "nuclear strategy",
+      "nuclear technology",
+      "arms race analysis",
+      "historical context",
+      "cultural impact of warfare"
+    ]
+  },
+  {
+    "code": "02.156DH",
+    "name": "Games of Histories",
+    "skills": [
+      "historical analysis",
+      "narrative construction",
+      "historical accuracy",
+      "cultural context",
+      "storytelling techniques",
+      "game design concepts",
+      "historical representation",
+      "period study",
+      "character development",
+      "virtual world building"
+    ]
+  },
+  {
+    "code": "02.158DH",
+    "name": "Kings, monks, and merchants: A history of Asia before 1750",
+    "skills": [
+      "historical analysis",
+      "comparative history",
+      "political history",
+      "economic history",
+      "intellectual history"
+    ]
+  },
+  {
+    "code": "02.159HT",
+    "name": "Equitable Tech: Reimagining Our Digital Infrastructures",
+    "skills": [
+      "geopolitical analysis",
+      "digital infrastructure theory",
+      "technology assessment",
+      "cultural studies",
+      "socio-technical systems"
+    ]
+  },
+  {
+    "code": "02.163",
+    "name": "International Trade: Free Trade, Governance and Technology",
+    "skills": [
+      "international trade theory",
+      "trade governance",
+      "economic relationships",
+      "trade liberalization",
+      "global supply chains",
+      "market specialization",
+      "trade flows analysis"
+    ]
+  },
+  {
+    "code": "02.164HT",
+    "name": "Performance: Design, Dramaturgy, and Interpretation",
+    "skills": [
+      "semiotic analysis",
+      "phenomenological perspectives",
+      "meaning-making",
+      "design principles",
+      "dramaturgical analysis",
+      "user interface design",
+      "human-machine interaction",
+      "multimedia integration",
+      "performance analysis"
+    ]
+  },
+  {
+    "code": "02.165TS",
+    "name": "Empathy: An interdisciplinary concept (Special Topics)",
+    "skills": [
+      "interpersonal communication",
+      "perspective taking",
+      "user need analysis",
+      "emotional intelligence"
+    ]
+  },
+  {
+    "code": "02.166TS",
+    "name": "Urban Southeast Asia: Diversity, Sustainability and Change",
+    "skills": [
+      "cultural analysis",
+      "sustainability principles",
+      "urban design",
+      "geopolitical context",
+      "heritage practices",
+      "socio-political dynamics",
+      "contemporary trends",
+      "sustainable development goals",
+      "historical context",
+      "technological innovations"
+    ]
+  },
+  {
+    "code": "02.167HT",
+    "name": "Fashion: East and West (Special Topics)",
+    "skills": [
+      "fashion history",
+      "cultural exchange",
+      "sartorial cultures",
+      "socio-cultural analysis",
+      "cultural appropriation",
+      "sustainability",
+      "fashion consumption",
+      "interdisciplinary collaboration"
+    ]
+  },
+  {
+    "code": "02.170HT",
+    "name": "History of Surveillance in Modern Asia",
+    "skills": [
+      "surveillance theory",
+      "historical analysis",
+      "government control",
+      "technological impact",
+      "colonial studies",
+      "nationalism",
+      "postcolonialism",
+      "social responses",
+      "historical frameworks"
+    ]
+  },
+  {
+    "code": "02.171",
+    "name": "Religion and Society in Southeast Asia (Special Topics)",
+    "skills": [
+      "religious traditions",
+      "social science theories",
+      "ritual analysis",
+      "cultural influence",
+      "gender studies",
+      "networks analysis",
+      "material culture"
+    ]
+  },
+  {
+    "code": "02.172DH",
+    "name": "Imagine Dragons: Monsters in Literature and Visual Media",
+    "skills": [
+      "literary analysis",
+      "thematic exploration",
+      "cultural criticism",
+      "narrative theory",
+      "character analysis",
+      "genre studies",
+      "visual analysis",
+      "critical thinking",
+      "ethical implications",
+      "intertextuality"
+    ]
+  },
+  {
+    "code": "02.173DH",
+    "name": "The Medium and the Message: An Introduction to Media Theory",
+    "skills": [
+      "media theory",
+      "mass communication",
+      "media forms",
+      "human condition",
+      "media history",
+      "social constructs",
+      "technology and society"
+    ]
+  },
+  {
+    "code": "02.174TS",
+    "name": "The Design of Digital Platforms",
+    "skills": [
+      "digital platforms",
+      "multi-sided platforms",
+      "network effects",
+      "data-driven models",
+      "game theory",
+      "industrial organization",
+      "data analysis",
+      "strategic formulation",
+      "platform design"
+    ]
+  },
+  {
+    "code": "02.175DH",
+    "name": "Global Film: Art and Technology",
+    "skills": [
+      "film theory",
+      "film history",
+      "film analysis",
+      "narrative form",
+      "mise-en-scène",
+      "cinematography",
+      "editing",
+      "sound design",
+      "genre studies",
+      "audiovisual narration",
+      "digital media impact"
+    ]
+  },
+  {
+    "code": "02.176",
+    "name": "Collective Behavior",
+    "skills": [
+      "collective behavior",
+      "social networks",
+      "self-organizing systems",
+      "economic games",
+      "human evolution",
+      "gene-culture co-evolution",
+      "computational social cognition",
+      "psychological principles",
+      "biological principles",
+      "computational principles"
+    ]
+  },
+  {
+    "code": "02.177",
+    "name": "On Wind and Water: Metaphysics, Design, and Technology (Special Topics)",
+    "skills": [
+      "chinese metaphysics",
+      "design principles",
+      "sustainability practices",
+      "urban planning",
+      "harmonious design",
+      "philosophical concepts",
+      "energy interplay",
+      "product design",
+      "technological application",
+      "evaluative analysis"
+    ]
+  },
+  {
+    "code": "02.178HT",
+    "name": "Human Existence and Technology: A Historical and Philosophical Inquiry (Special Topics)",
+    "skills": [
+      "philosophical inquiry",
+      "historical analysis",
+      "technological impact evaluation",
+      "existential exploration",
+      "cross-cultural examination",
+      "critical assessment",
+      "theoretical interpretation",
+      "societal structure analysis"
+    ]
+  },
+  {
+    "code": "02.179TS",
+    "name": "Fashion, Technology, and Innovation",
+    "skills": [
+      "fashion technology integration",
+      "historical analysis",
+      "case study evaluation",
+      "innovation design",
+      "consumer behavior analysis",
+      "value chain understanding",
+      "critical thinking",
+      "prototype development",
+      "creative engagement",
+      "impact assessment"
+    ]
+  },
+  {
+    "code": "02.180DH",
+    "name": "Worldbuilding: Critical and Creative Practices",
+    "skills": [
+      "worldbuilding",
+      "critical analysis",
+      "creative practices",
+      "speculative fiction",
+      "media studies",
+      "cultural theory",
+      "narrative construction",
+      "digital storytelling",
+      "immersive experiences"
+    ]
+  },
+  {
+    "code": "02.181HT",
+    "name": "AI & Society",
+    "skills": [
+      "socio-technical systems",
+      "social implications of ai",
+      "cultural assumptions",
+      "power relations",
+      "governance in ai",
+      "human labour in ai",
+      "ethical considerations",
+      "automated systems interactions"
+    ]
+  },
+  {
+    "code": "02.201TS",
+    "name": "Digital Sociology",
+    "skills": [
+      "sociological theories",
+      "social interaction",
+      "digital technologies",
+      "digital communities",
+      "media analysis",
+      "social networks",
+      "cultural transformation",
+      "information circulation",
+      "content regulation"
+    ]
+  },
+  {
+    "code": "02.202",
+    "name": "Organizational Processes",
+    "skills": [
+      "organizational behavior",
+      "strategic analysis",
+      "political power dynamics",
+      "cultural control mechanisms",
+      "ethical decision making",
+      "framework application",
+      "issue diagnosis",
+      "case analysis"
+    ]
+  },
+  {
+    "code": "02.203",
+    "name": "Psychological Approaches to Bilingualism",
+    "skills": [
+      "psychological research methods",
+      "bilingualism research",
+      "language acquisition",
+      "cognitive development",
+      "research design",
+      "statistical concepts",
+      "language processing",
+      "observational studies",
+      "experimental studies"
+    ]
+  },
+  {
+    "code": "02.204",
+    "name": "Technology and the Self",
+    "skills": [
+      "memoir writing",
+      "theory analysis",
+      "material culture",
+      "identity exploration",
+      "cognitive development",
+      "emotional development",
+      "creativity in science",
+      "technological change",
+      "subjective experience",
+      "sociocultural dimensions"
+    ]
+  },
+  {
+    "code": "02.208",
+    "name": "Microeconomics",
+    "skills": [
+      "economic reasoning",
+      "market equilibrium",
+      "industrial organization",
+      "game theory",
+      "bargaining theory",
+      "auction theory",
+      "demand analysis",
+      "supply analysis",
+      "competitive market",
+      "market structure"
+    ]
+  },
+  {
+    "code": "02.210TS",
+    "name": "Who Gets Ahead? Sociology of Social Networks and Social Capital",
+    "skills": [
+      "social networks",
+      "social capital",
+      "sociological concepts",
+      "sociological perspectives",
+      "research methods",
+      "data interpretation",
+      "status attainment",
+      "social influence",
+      "trust building"
+    ]
+  },
+  {
+    "code": "02.211",
+    "name": "Critical Management Skills",
+    "skills": [
+      "critical thinking",
+      "management theory evaluation",
+      "independent inquiry",
+      "theory critique",
+      "argument analysis",
+      "contemporary issues analysis"
+    ]
+  },
+  {
+    "code": "02.216TS",
+    "name": "Human Behaviour, Technology and Design",
+    "skills": [
+      "human behaviour analysis",
+      "bounded rationality",
+      "cognitive processing",
+      "emotional impact assessment",
+      "social characteristics interaction",
+      "technology design principles",
+      "research methods",
+      "evaluation tools"
+    ]
+  },
+  {
+    "code": "02.217",
+    "name": "Gender, Sexuality and Society",
+    "skills": [
+      "gender theory",
+      "sexuality studies",
+      "social institutions analysis",
+      "media literacy",
+      "critical thinking",
+      "argumentation skills",
+      "cultural awareness",
+      "identity studies"
+    ]
+  },
+  {
+    "code": "02.218TS",
+    "name": "Introduction to Psychology",
+    "skills": [
+      "research methods",
+      "biological basis of mind",
+      "learning",
+      "memory",
+      "thinking",
+      "language",
+      "intelligence",
+      "emotion",
+      "social influence",
+      "social cognition",
+      "altruism",
+      "human development",
+      "personality",
+      "psychopathology"
+    ]
+  },
+  {
+    "code": "02.219TS",
+    "name": "Rice Cultures: Technology, Society and Environment in Asia",
+    "skills": [
+      "human-environment interactions",
+      "agricultural modernization theory",
+      "technological development",
+      "cultural influence of agriculture",
+      "human-environment sustainability",
+      "research analysis",
+      "critical examination",
+      "design practice",
+      "social scientific study"
+    ]
+  },
+  {
+    "code": "02.222TS",
+    "name": "Unnatural Disasters",
+    "skills": [
+      "social dimensions",
+      "cultural dimensions",
+      "social analysis",
+      "cultural analysis",
+      "technological intervention",
+      "risk appraisal",
+      "system interaction",
+      "cultural differences",
+      "disaster experiences"
+    ]
+  },
+  {
+    "code": "02.226",
+    "name": "Leaders & Followers",
+    "skills": []
+  },
+  {
+    "code": "02.228TS",
+    "name": "Design in the Anthropocene",
+    "skills": [
+      "design theory",
+      "design ethics",
+      "smart cities",
+      "human systems",
+      "more-than-human agencies",
+      "sociotechnical systems",
+      "climate change adaptations",
+      "open systems",
+      "living systems"
+    ]
+  },
+  {
+    "code": "02.230TS",
+    "name": "Health Communication and Behavior Change",
+    "skills": [
+      "health communication theory",
+      "behavior change strategies",
+      "media effects on health",
+      "social scientific theories",
+      "technology in health",
+      "real-world application",
+      "communication design principles"
+    ]
+  },
+  {
+    "code": "02.231TS",
+    "name": "Transportation Technology and Policy in Urban Progress",
+    "skills": [
+      "transportation technology",
+      "urban policy",
+      "comparative analysis",
+      "network levels",
+      "market dynamics",
+      "sustainable development",
+      "globalization impacts",
+      "entrepreneurial state policy",
+      "transportation systems",
+      "urban influences",
+      "technological potentials",
+      "policy challenges"
+    ]
+  },
+  {
+    "code": "03.007A",
+    "name": "Innovating with Design and AI-1",
+    "skills": [
+      "design thinking",
+      "stakeholder analysis",
+      "problem framing",
+      "creative solution generation",
+      "user research",
+      "prototyping",
+      "multi-media communication",
+      "concept development"
+    ]
+  },
+  {
+    "code": "03.007B",
+    "name": "Innovating with Design and AI-2",
+    "skills": [
+      "design requirements",
+      "subsystem performance testing",
+      "functional prototyping",
+      "3d modelling",
+      "ai in design",
+      "user insights translation",
+      "subsystem integration",
+      "objective alignment",
+      "effective communication"
+    ]
+  },
+  {
+    "code": "10.013",
+    "name": "Modelling and Analysis",
+    "skills": [
+      "single variable calculus",
+      "differentiation",
+      "integration",
+      "numerical methods",
+      "graph sketching",
+      "maxima and minima",
+      "fundamental theorem of calculus",
+      "exact integrals",
+      "numerical integration",
+      "differential equations",
+      "riemann sums",
+      "problem analysis"
+    ]
+  },
+  {
+    "code": "10.015",
+    "name": "Physical World",
+    "skills": [
+      "kinematics",
+      "dynamics",
+      "newton's laws",
+      "torque",
+      "work and energy",
+      "linear momentum",
+      "angular momentum",
+      "conservation laws",
+      "thermodynamics",
+      "heat transfer"
+    ]
+  },
+  {
+    "code": "10.016",
+    "name": "Science for a Sustainable World",
+    "skills": [
+      "sustainable development",
+      "climate change awareness",
+      "life cycle assessment",
+      "wastewater treatment principles",
+      "renewable energy technologies",
+      "biodiversity evaluation",
+      "material properties analysis",
+      "critical thinking"
+    ]
+  },
+  {
+    "code": "10.017",
+    "name": "Technological World",
+    "skills": [
+      "electromagnetism",
+      "circuit analysis",
+      "quantum mechanics",
+      "electric field computation",
+      "magnetic field computation",
+      "faraday's law",
+      "ohm's law",
+      "kirchoff's law",
+      "wave-particle duality",
+      "quantum technologies"
+    ]
+  },
+  {
+    "code": "10.018",
+    "name": "Modelling Space and Systems",
+    "skills": [
+      "multivariable calculus",
+      "linear algebra",
+      "partial differentiation",
+      "integration",
+      "optimization",
+      "linear systems",
+      "eigenvalues",
+      "eigenvectors",
+      "row reduction",
+      "matrix inverse"
+    ]
+  },
+  {
+    "code": "10.019",
+    "name": "Science and Technology for Healthcare",
+    "skills": [
+      "molecular biology",
+      "cell biology",
+      "human physiology",
+      "classical genetics",
+      "modern genetics",
+      "experimental data analysis",
+      "drug design",
+      "clinical manifestations",
+      "public health"
+    ]
+  },
+  {
+    "code": "10.020",
+    "name": "Data Driven World",
+    "skills": [
+      "data structures",
+      "algorithm",
+      "machine learning",
+      "programming",
+      "algorithm complexity",
+      "recursive structure",
+      "uml diagrams",
+      "object oriented design",
+      "linear regression",
+      "logistic regression",
+      "statistical analysis"
+    ]
+  },
+  {
+    "code": "10.022",
+    "name": "Modelling Uncertainty",
+    "skills": [
+      "probability",
+      "statistical analysis",
+      "probabilistic modeling",
+      "central limit theorem",
+      "hypothesis testing",
+      "regression analysis",
+      "data visualization",
+      "point estimation",
+      "confidence intervals",
+      "common distributions"
+    ]
+  },
+  {
+    "code": "10.023",
+    "name": "Designing Energy Systems",
+    "skills": [
+      "energy systems design",
+      "quantitative analysis",
+      "reverse engineering",
+      "data analysis",
+      "modelling",
+      "simulations",
+      "heat management",
+      "energy transformation",
+      "design principles"
+    ]
+  },
+  {
+    "code": "10.024",
+    "name": "Spatial Design World",
+    "skills": [
+      "3d scanning",
+      "parametric modelling",
+      "ai-driven design",
+      "digital fabrication",
+      "2d representation",
+      "3d representation",
+      "drawing skills",
+      "orthographic drawings",
+      "axonometric illustrations",
+      "spatial analysis"
+    ]
+  },
+  {
+    "code": "10.025",
+    "name": "Computational Thinking for Design",
+    "skills": [
+      "programming",
+      "computational thinking",
+      "problem solving",
+      "microcontroller programming",
+      "design methodologies"
+    ]
+  },
+  {
+    "code": "10.026",
+    "name": "Design Computation",
+    "skills": [
+      "design computation",
+      "algorithm development",
+      "computational modeling",
+      "parametric design",
+      "design methodologies"
+    ]
+  },
+  {
+    "code": "20.099",
+    "name": "Urban Sketching",
+    "skills": [
+      "observation skills",
+      "sketching techniques",
+      "drawing techniques",
+      "perspective theory",
+      "visual composition",
+      "art elements",
+      "self critique",
+      "reflection"
+    ]
+  },
+  {
+    "code": "20.101",
+    "name": "Architecture Core Studio 1",
+    "skills": [
+      "architectural design",
+      "3-dimensional geometry",
+      "design thinking",
+      "iterative research",
+      "space aggregation",
+      "component aggregation",
+      "ordering systems",
+      "structure analysis",
+      "circulation patterns",
+      "narrative development",
+      "tectonics study"
+    ]
+  },
+  {
+    "code": "20.102",
+    "name": "Architecture Core Studio 2",
+    "skills": [
+      "design research",
+      "design production",
+      "spatial organization",
+      "programming analysis",
+      "architectural representation",
+      "building massing",
+      "tectonic components",
+      "iterative studies",
+      "urban design",
+      "form and circulation"
+    ]
+  },
+  {
+    "code": "20.103",
+    "name": "Architecture Core Studio 3",
+    "skills": [
+      "architectural design",
+      "sustainable architecture",
+      "urban planning",
+      "building performance",
+      "building systems integration",
+      "resource efficiency",
+      "materiality in architecture",
+      "tectonics in design",
+      "spatial organization",
+      "conceptual argument formulation"
+    ]
+  },
+  {
+    "code": "20.111",
+    "name": "Sustainable Design Option Studio 1",
+    "skills": [
+      "sustainable design",
+      "site analysis",
+      "architectural critique",
+      "design concept development",
+      "architectural representation",
+      "visual communication",
+      "socioeconomic analysis",
+      "cultural understanding"
+    ]
+  },
+  {
+    "code": "20.112",
+    "name": "Sustainable Design Option Studio 2",
+    "skills": [
+      "sustainable design",
+      "speculative thinking",
+      "site analysis",
+      "design critique",
+      "architectural propositions",
+      "argumentation",
+      "visual communication",
+      "model making",
+      "representational techniques"
+    ]
+  },
+  {
+    "code": "20.201",
+    "name": "Architecture Science & Technology",
+    "skills": [
+      "building technology",
+      "performance analysis",
+      "physical forces",
+      "structural systems",
+      "environmental systems",
+      "energy systems",
+      "building enclosure",
+      "system design",
+      "quantitative analysis",
+      "system dynamics"
+    ]
+  },
+  {
+    "code": "20.202",
+    "name": "Architectural Structure & Enclosure Design",
+    "skills": [
+      "structural analysis",
+      "design strategies",
+      "load characterization",
+      "force flow analysis",
+      "material selection",
+      "system performance evaluation",
+      "dynamic load assessment",
+      "structural system design",
+      "behavior analysis",
+      "efficiency metrics"
+    ]
+  },
+  {
+    "code": "20.203",
+    "name": "Architectural Energy Systems",
+    "skills": [
+      "energy systems",
+      "thermal design",
+      "energy flows",
+      "building simulations",
+      "daylighting analysis",
+      "natural ventilation",
+      "energy use intensity",
+      "comfort optimization"
+    ]
+  },
+  {
+    "code": "20.212",
+    "name": "Digital Design and Fabrication",
+    "skills": [
+      "digital design",
+      "fabrication techniques",
+      "design computation",
+      "parametric modelling",
+      "cad workflows",
+      "rapid prototyping",
+      "numerically controlled manufacturing",
+      "computer aided manufacturing",
+      "design production methods",
+      "scripting in design"
+    ]
+  },
+  {
+    "code": "20.213",
+    "name": "Building and Urban Analytics",
+    "skills": [
+      "building information modeling",
+      "design principles",
+      "construction planning",
+      "performance analysis",
+      "visual programming",
+      "data creation",
+      "geometric modeling",
+      "building system behavior",
+      "spatial analysis",
+      "communication methods"
+    ]
+  },
+  {
+    "code": "20.221",
+    "name": "Traditions: World History Connections to Vernacular Architecture (HTC)",
+    "skills": [
+      "architectural terminology",
+      "spatial concepts",
+      "building types",
+      "historical contexts",
+      "building technology",
+      "design thinking",
+      "cultural contexts",
+      "theoretical texts",
+      "urban traditions",
+      "structural systems"
+    ]
+  },
+  {
+    "code": "20.222",
+    "name": "Modernism: Technology and Society in Architecture (HTC)",
+    "skills": [
+      "architectural theory",
+      "historical analysis",
+      "cultural criticism",
+      "economic trends",
+      "theoretical synthesis",
+      "urbanization studies",
+      "ecological discourse",
+      "philosophical inquiry"
+    ]
+  },
+  {
+    "code": "20.223",
+    "name": "Contemporary Architecture: Between Technology, Science and Culture (HTC Elective)",
+    "skills": [
+      "historical analysis",
+      "theoretical frameworks",
+      "architectural critique",
+      "technological impact assessment",
+      "cultural context analysis",
+      "design evaluation",
+      "reading comprehension",
+      "arguing positions",
+      "case study analysis"
+    ]
+  },
+  {
+    "code": "20.224",
+    "name": "Artificial & Architectural Intelligences in Design (HTC)",
+    "skills": [
+      "artificial intelligence",
+      "architectural design",
+      "design cognition",
+      "aesthetic optimization",
+      "design culture",
+      "ai aesthetics",
+      "adversarial design",
+      "collective design",
+      "computer vision",
+      "critical design thinking"
+    ]
+  },
+  {
+    "code": "20.301",
+    "name": "Material Computation: Advanced Topics in Geometry and Matter",
+    "skills": [
+      "computational geometry",
+      "computational structural analysis",
+      "experimental optimization",
+      "digital fabrication",
+      "synthetic design processes",
+      "geometry and matter relationships"
+    ]
+  },
+  {
+    "code": "20.302",
+    "name": "Advanced Topics in Performative Design: Daylight and Electric Lighting",
+    "skills": [
+      "lighting design",
+      "visual perception",
+      "lighting metrics",
+      "daylight simulations",
+      "energy performance",
+      "scale model building",
+      "physical properties of light",
+      "lighting energy consumption",
+      "human behavior",
+      "lighting simulation"
+    ]
+  },
+  {
+    "code": "20.303",
+    "name": "Urban Analysis",
+    "skills": [
+      "qualitative methods",
+      "quantitative methods",
+      "urban analytics",
+      "data collection",
+      "data analysis",
+      "theory of urban problems"
+    ]
+  },
+  {
+    "code": "20.304",
+    "name": "Urban Housing Typologies",
+    "skills": [
+      "urban typology",
+      "housing design",
+      "critical thinking",
+      "systematic analysis",
+      "sustainable design",
+      "geographic influences",
+      "cultural influences",
+      "economic influences",
+      "architectural precedents",
+      "design strategies"
+    ]
+  },
+  {
+    "code": "20.305",
+    "name": "Conservation Theories and Approaches of Built Heritage",
+    "skills": [
+      "architectural conservation",
+      "conservation principles",
+      "theoretical aspects of conservation",
+      "decision-making methodology",
+      "case-study analysis",
+      "cultural preservation",
+      "impact analysis",
+      "conservation management",
+      "historical context evaluation",
+      "design challenge formulation"
+    ]
+  },
+  {
+    "code": "20.307",
+    "name": "Toward Carbon-Neutral Architecture and Urban Design",
+    "skills": [
+      "sustainable architecture",
+      "urban design",
+      "natural systems",
+      "building enclosure",
+      "passive systems",
+      "heating cooling ventilation",
+      "lighting strategies",
+      "water cycles",
+      "health and well-being",
+      "environmental simulation"
+    ]
+  },
+  {
+    "code": "20.311",
+    "name": "Architectural Robotics",
+    "skills": [
+      "digital design",
+      "additive manufacturing",
+      "architectural robotics",
+      "automation in construction",
+      "design research",
+      "methods development",
+      "artifact creation"
+    ]
+  },
+  {
+    "code": "20.312",
+    "name": "Social Architecture: Theory and Practice",
+    "skills": [
+      "social architecture",
+      "design theories",
+      "community design",
+      "community development",
+      "asset mapping",
+      "predictive analysis",
+      "participatory design",
+      "design processes",
+      "environmental design",
+      "case studies"
+    ]
+  },
+  {
+    "code": "20.313",
+    "name": "Advanced Topics in Performative Design: Urban Sustainability",
+    "skills": [
+      "sustainable urban design",
+      "energy utilization analysis",
+      "embodied energy assessment",
+      "photovoltaic energy analysis",
+      "cogeneration systems design",
+      "outdoor thermal comfort analysis",
+      "walkability assessment",
+      "urban daylight potential evaluation"
+    ]
+  },
+  {
+    "code": "20.314",
+    "name": "Paradigms of Adaptation",
+    "skills": [
+      "adaptation principles",
+      "theoretical concepts",
+      "decision-making methodologies",
+      "case study analysis",
+      "contextual impact assessment",
+      "design challenge formulation",
+      "architectural context evaluation",
+      "urban adaptation strategies"
+    ]
+  },
+  {
+    "code": "20.316",
+    "name": "Digital Biomimetics: Sustainable Materials and Manufacturing",
+    "skills": [
+      "biological materials",
+      "sustainable design",
+      "digital fabrication",
+      "industrial robotics",
+      "research methodology",
+      "literature review",
+      "bioinspired design",
+      "ecological cycles",
+      "prototype development",
+      "experimental design"
+    ]
+  },
+  {
+    "code": "20.317",
+    "name": "Augmented Design",
+    "skills": [
+      "augmented reality",
+      "app development",
+      "architectural modeling",
+      "design fabrication",
+      "spatial visualization",
+      "technical evaluation",
+      "workflow enhancement",
+      "user interface design"
+    ]
+  },
+  {
+    "code": "20.318",
+    "name": "Creative Machine Learning",
+    "skills": [
+      "machine learning",
+      "generative design",
+      "data collection",
+      "data cleaning",
+      "deep neural networks",
+      "model training",
+      "design methodologies",
+      "data-driven design",
+      "architectural design solutions",
+      "machine learning architecture"
+    ]
+  },
+  {
+    "code": "20.319",
+    "name": "Architectural Theory and Design Application in the 20th-21st Century",
+    "skills": [
+      "architectural theory",
+      "design application",
+      "critical analysis",
+      "historical evaluation",
+      "cultural influences",
+      "societal influences",
+      "commercial influences",
+      "design philosophy",
+      "theoretical critique",
+      "architectural movements"
+    ]
+  },
+  {
+    "code": "20.320",
+    "name": "Project Management in the Built Environment",
+    "skills": [
+      "project management concepts",
+      "scheduling",
+      "resource allocation",
+      "risk assessment",
+      "budgeting",
+      "cost planning",
+      "sustainable design",
+      "performance indicators",
+      "decision support matrices",
+      "environmental assessment"
+    ]
+  },
+  {
+    "code": "20.321",
+    "name": "Architecture Acoustics",
+    "skills": [
+      "architectural acoustics",
+      "urban acoustics",
+      "sound planning",
+      "acoustic properties of materials",
+      "room acoustics",
+      "acoustic measurement",
+      "acoustic indicators",
+      "spatial acoustic evaluation",
+      "acoustic design strategies",
+      "acoustic simulation methodology"
+    ]
+  },
+  {
+    "code": "20.322",
+    "name": "Net Zero Design: Case Studies for Whole Life Decarbonisation",
+    "skills": [
+      "net zero design",
+      "whole life carbon assessment",
+      "carbon assessment methods",
+      "carbon offsetting",
+      "design principles",
+      "design thinking",
+      "scenario building",
+      "case study analysis",
+      "ghg protocol",
+      "cross-disciplinary collaboration"
+    ]
+  },
+  {
+    "code": "20.323",
+    "name": "Forms and Types of Media Representation",
+    "skills": [
+      "media representation",
+      "visual culture",
+      "artistic interpretation",
+      "semiotics",
+      "narrative structures",
+      "cultural analysis",
+      "symbolic communication",
+      "aesthetic theory"
+    ]
+  },
+  {
+    "code": "30.001",
+    "name": "Structures & Materials",
+    "skills": [
+      "statics",
+      "mechanics of rigid bodies",
+      "material behavior",
+      "mechanical properties",
+      "stress analysis",
+      "deformation analysis",
+      "combined loading",
+      "stress transformation",
+      "structural design",
+      "materials selection"
+    ]
+  },
+  {
+    "code": "30.002",
+    "name": "Circuits & Electronics",
+    "skills": [
+      "lumped circuit models",
+      "resistive networks",
+      "operational amplifiers",
+      "digital circuits",
+      "differential equations",
+      "time behavior analysis",
+      "frequency behavior analysis",
+      "boolean algebra",
+      "circuit design",
+      "signal analysis",
+      "energy storage elements",
+      "small-signal analysis"
+    ]
+  },
+  {
+    "code": "30.007",
+    "name": "Engineering Design Innovation",
+    "skills": [
+      "engineering design",
+      "project management",
+      "prototyping",
+      "testing",
+      "design analysis",
+      "creativity",
+      "innovation",
+      "reliability analysis",
+      "risk assessment",
+      "design validation",
+      "design process phases"
+    ]
+  },
+  {
+    "code": "30.100",
+    "name": "Computational and Data-Driven Engineering",
+    "skills": [
+      "computational methods",
+      "statistical models",
+      "numerical methods",
+      "algorithm design",
+      "error analysis",
+      "engineering system design",
+      "ordinary differential equations",
+      "partial differential equations",
+      "analytical methods"
+    ]
+  },
+  {
+    "code": "30.101",
+    "name": "Systems & Control",
+    "skills": [
+      "mathematical modelling",
+      "transfer functions",
+      "state-space models",
+      "linear time-invariant systems",
+      "laplace transform",
+      "differential equations",
+      "feedback control design",
+      "characteristic equation",
+      "stability analysis",
+      "transient response analysis",
+      "frequency response analysis",
+      "pid controller design"
+    ]
+  },
+  {
+    "code": "30.102",
+    "name": "Electromagnetics & Applications",
+    "skills": [
+      "electromagnetics",
+      "transmission line theory",
+      "circuit concepts",
+      "resonators",
+      "waveguides",
+      "antennas",
+      "plane wave propagation",
+      "electromagnetic wave types",
+      "wave polarization",
+      "media propagation",
+      "boundary conditions"
+    ]
+  },
+  {
+    "code": "30.103",
+    "name": "Fluid Mechanics",
+    "skills": [
+      "fluid dynamics",
+      "properties of fluids",
+      "hydrostatics",
+      "equations of motion",
+      "control volume analysis",
+      "inviscid flows",
+      "viscous flows",
+      "dimensional analysis",
+      "reynolds number"
+    ]
+  },
+  {
+    "code": "30.104",
+    "name": "Dynamics",
+    "skills": [
+      "kinematics",
+      "dynamics of rigid bodies",
+      "force-momentum formulation",
+      "work-energy concepts",
+      "lagrange's equations",
+      "linear stability analysis",
+      "vibration analysis",
+      "dynamical systems modeling",
+      "coordinate systems",
+      "simulation of mechanical systems"
+    ]
+  },
+  {
+    "code": "30.105",
+    "name": "Machine Element Design",
+    "skills": [
+      "machine element design",
+      "mechanics",
+      "materials",
+      "design principles",
+      "system level analysis",
+      "experimentation",
+      "measurement",
+      "data analysis",
+      "quantitative problem formulation",
+      "safety factor analysis"
+    ]
+  },
+  {
+    "code": "30.106",
+    "name": "Microelectronics Circuits and Devices",
+    "skills": [
+      "semiconductor physics",
+      "semiconductor devices",
+      "physics-based device models",
+      "circuit analysis",
+      "microelectronic circuit design",
+      "small signal analysis",
+      "large signal analysis",
+      "cmos technology",
+      "amplifier design",
+      "digital circuit design",
+      "scaling rules"
+    ]
+  },
+  {
+    "code": "30.107",
+    "name": "Power Electronics",
+    "skills": [
+      "power semiconductor devices",
+      "power electronics technology",
+      "power electronic circuits",
+      "magnetic components",
+      "filters design",
+      "utility supply impact",
+      "green energy sources"
+    ]
+  },
+  {
+    "code": "30.108",
+    "name": "Material Science",
+    "skills": [
+      "materials structure",
+      "interatomic bonding",
+      "materials properties",
+      "structural descriptors",
+      "crystalline materials",
+      "defects in solids",
+      "phase diagrams",
+      "properties of materials",
+      "structure-processing-properties relationship",
+      "life-cycle assessment",
+      "sustainable materials",
+      "materials selection"
+    ]
+  },
+  {
+    "code": "30.109",
+    "name": "Thermal Systems For Power & Environment",
+    "skills": [
+      "thermodynamics",
+      "heat transfer",
+      "energy conversion",
+      "entropy",
+      "thermodynamic efficiency",
+      "phase-change processes",
+      "transient systems",
+      "steady state conduction",
+      "natural convection",
+      "forced convection",
+      "thermo-fluid design"
+    ]
+  },
+  {
+    "code": "30.110",
+    "name": "Digital Systems Laboratory",
+    "skills": [
+      "digital logic",
+      "flip flops",
+      "finite state machines",
+      "boolean algebra",
+      "digital abstractions",
+      "design methodology",
+      "digital circuit design",
+      "programmed sequencer",
+      "component specification",
+      "design evaluation",
+      "debugging",
+      "testing"
+    ]
+  },
+  {
+    "code": "30.111",
+    "name": "Entrepreneurship",
+    "skills": [
+      "entrepreneurship processes",
+      "venture creation strategies",
+      "analytical skills",
+      "social skills",
+      "value creation",
+      "value capture",
+      "experimental design",
+      "market demand validation",
+      "founding team management",
+      "entrepreneurial finance",
+      "product development"
+    ]
+  },
+  {
+    "code": "30.113",
+    "name": "Design and Fabrication of Microelectromechanical Systems (MEMS)",
+    "skills": [
+      "design principles",
+      "microfabrication techniques",
+      "material properties",
+      "sensing principles",
+      "actuation methods",
+      "structural behaviour",
+      "packaging techniques",
+      "mechanical systems engineering",
+      "scaling laws",
+      "mems applications"
+    ]
+  },
+  {
+    "code": "30.114",
+    "name": "Advanced Feedback and Control",
+    "skills": [
+      "feedback control theory",
+      "multi-input systems",
+      "multi-output systems",
+      "discrete-time systems",
+      "state-space representation",
+      "controllability",
+      "observability",
+      "pole-placement design",
+      "z-transform",
+      "root locus analysis",
+      "stability analysis"
+    ]
+  },
+  {
+    "code": "30.115",
+    "name": "Digital Signal Processing",
+    "skills": [
+      "discrete-time signals",
+      "sampling theorem",
+      "time domain analysis",
+      "frequency domain analysis",
+      "digital filter design",
+      "linear systems",
+      "non-linear systems",
+      "time-invariant systems",
+      "time-variant systems",
+      "dft",
+      "idft",
+      "fft algorithm"
+    ]
+  },
+  {
+    "code": "30.117",
+    "name": "Electric Power Systems Analysis and Design",
+    "skills": [
+      "electric transmission networks",
+      "distribution networks",
+      "power system components",
+      "power system operation",
+      "reliability analysis",
+      "risk assessment",
+      "safety considerations",
+      "maintainability analysis",
+      "power quality",
+      "smart grid roles"
+    ]
+  },
+  {
+    "code": "30.119",
+    "name": "Intelligent Robotics",
+    "skills": [
+      "robot mechanisms",
+      "dynamics",
+      "intelligent controls",
+      "kinematics",
+      "motion planning",
+      "mechanism design",
+      "multi-body dynamics",
+      "control design",
+      "sensing and perception",
+      "computer vision",
+      "algorithm formulation",
+      "robot performance"
+    ]
+  },
+  {
+    "code": "30.120",
+    "name": "Design & Manufacturing (01.105)",
+    "skills": [
+      "manufacturing processes",
+      "design for manufacturing",
+      "quality control",
+      "process physics",
+      "production planning",
+      "flexibility in manufacturing",
+      "cost analysis",
+      "stochastic systems",
+      "process optimization",
+      "variation analysis"
+    ]
+  },
+  {
+    "code": "30.123",
+    "name": "Healthcare Product Design",
+    "skills": [
+      "engineering design principles",
+      "product development process",
+      "materials selection",
+      "manufacturing methods",
+      "testing and validation techniques",
+      "reliability analysis",
+      "risk assessment",
+      "design for safety",
+      "user-centred design",
+      "evaluation criteria development",
+      "iso testing standards",
+      "design control guidance"
+    ]
+  },
+  {
+    "code": "30.200",
+    "name": "Micro-Nano Projects Laboratory",
+    "skills": [
+      "microfabrication techniques",
+      "nano-engineering techniques",
+      "experimental observation",
+      "molecular scale imaging",
+      "surface properties analysis",
+      "device performance evaluation",
+      "small scale engineering problem solving",
+      "high resolution imaging",
+      "microfluidics",
+      "nano-patterning",
+      "interdisciplinary thinking"
+    ]
+  },
+  {
+    "code": "30.201",
+    "name": "Wireless Communications and Internet of Things",
+    "skills": [
+      "wireless communications",
+      "signal modulation",
+      "information encoding",
+      "system design",
+      "spread spectrum techniques",
+      "orthogonal frequency division modulation",
+      "software defined radio",
+      "internet-of-things architecture",
+      "smart automation systems",
+      "cloud connectivity"
+    ]
+  },
+  {
+    "code": "30.202",
+    "name": "Design of Intelligent Digital Integrated Circuits and Systems",
+    "skills": [
+      "device modeling",
+      "circuit design",
+      "energy consumption estimation",
+      "timing analysis",
+      "memory architecture",
+      "power optimization",
+      "noise immunity analysis",
+      "clock distribution",
+      "artificial intelligence design"
+    ]
+  },
+  {
+    "code": "30.203",
+    "name": "Topics in Biomedical and Healthcare Engineering",
+    "skills": [
+      "biomedical engineering principles",
+      "quantitative problem solving",
+      "biomedical implants",
+      "instrumentation design",
+      "diagnostics development",
+      "scientific experimentation",
+      "data collection and analysis",
+      "experimental data evaluation",
+      "design solutions",
+      "technical communication"
+    ]
+  },
+  {
+    "code": "30.303",
+    "name": "Industry 4.0 & 3D Printing",
+    "skills": [
+      "industry 4.0",
+      "smart manufacturing systems",
+      "3d printing technologies",
+      "applications in engineering",
+      "file formats",
+      "benchmarking methodology",
+      "future trends"
+    ]
+  },
+  {
+    "code": "30.316",
+    "name": "Digital Biomimetics: Sustainable Materials and Manufacturing",
+    "skills": [
+      "biological materials",
+      "ecological cycles",
+      "design principles",
+      "digital manufacturing",
+      "bioinspired design",
+      "sustainable design",
+      "research methodologies",
+      "literature review",
+      "prototyping",
+      "innovation processes"
+    ]
+  },
+  {
+    "code": "40.002",
+    "name": "Optimisation",
+    "skills": [
+      "linear programming",
+      "simplex algorithm",
+      "duality",
+      "sensitivity analysis",
+      "zero-sum games",
+      "network optimisation",
+      "minimum cost flow",
+      "integer programming",
+      "branch and bound",
+      "cutting plane methods",
+      "dynamic programming"
+    ]
+  },
+  {
+    "code": "40.011",
+    "name": "Data and Business Analytics (for ESD students only)",
+    "skills": [
+      "data manipulation",
+      "data visualisation",
+      "data analysis",
+      "system modelling",
+      "revenue estimation",
+      "cost estimation",
+      "financial ratio analysis",
+      "business simulation",
+      "project planning",
+      "queueing theory",
+      "regression analysis",
+      "time series forecasting"
+    ]
+  },
+  {
+    "code": "40.012",
+    "name": "Manufacturing and Service Operations",
+    "skills": [
+      "operations management",
+      "inventory management",
+      "stochastic modelling",
+      "queueing analysis",
+      "cost analysis",
+      "mathematical modelling",
+      "markov chains",
+      "priority queues",
+      "risk pooling",
+      "service system performance",
+      "manufacturing systems"
+    ]
+  },
+  {
+    "code": "40.015",
+    "name": "Simulation Modelling and Analysis",
+    "skills": [
+      "simulation methodologies",
+      "complex problem analysis",
+      "discrete event simulation",
+      "monte carlo simulation",
+      "agent-based simulation",
+      "systems dynamics",
+      "random number generation",
+      "statistical inference",
+      "variance reduction techniques",
+      "simulation experiments"
+    ]
+  },
+  {
+    "code": "40.016",
+    "name": "The Analytics Edge",
+    "skills": [
+      "data analytics",
+      "linear regression",
+      "logistic regression",
+      "classification trees",
+      "regression trees",
+      "graphical models",
+      "data visualization",
+      "text analytics",
+      "clustering",
+      "optimization"
+    ]
+  },
+  {
+    "code": "40.017",
+    "name": "Probability and Statistics",
+    "skills": [
+      "probability theory",
+      "statistical inference",
+      "regression analysis",
+      "bayesian statistics",
+      "data analysis",
+      "hypothesis testing",
+      "point estimation",
+      "confidence intervals",
+      "analysis of variance",
+      "multivariate distributions",
+      "poisson process",
+      "limit theorems"
+    ]
+  },
+  {
+    "code": "40.018",
+    "name": "Heuristics and Systems Theory",
+    "skills": [
+      "metaheuristic optimisation",
+      "iterative methods",
+      "decision-making modelling",
+      "state space models",
+      "system properties",
+      "nonlinear dynamics",
+      "equilibrium points",
+      "stability analysis",
+      "controllability",
+      "observability",
+      "feedback control design"
+    ]
+  },
+  {
+    "code": "40.230",
+    "name": "Design for Sustainability",
+    "skills": [
+      "sustainability theory",
+      "life cycle assessment",
+      "environmental impact evaluation",
+      "systems thinking",
+      "eco-design principles",
+      "analytical tools application",
+      "social implications of design",
+      "economic considerations in design",
+      "technology assessment",
+      "decision guidance methods"
+    ]
+  },
+  {
+    "code": "40.240",
+    "name": "Investment Science (for ESD students only)",
+    "skills": [
+      "asset pricing",
+      "financial markets",
+      "present value",
+      "asset valuation",
+      "expected utility",
+      "portfolio selection",
+      "risk and return",
+      "mean-variance efficiency",
+      "probability",
+      "optimization"
+    ]
+  },
+  {
+    "code": "40.242",
+    "name": "Derivative Pricing and Risk Management",
+    "skills": [
+      "derivative securities",
+      "interest rates",
+      "forward contracts",
+      "futures contracts",
+      "option contracts",
+      "arbitrage pricing",
+      "binomial model",
+      "no-arbitrage pricing",
+      "risk-neutral pricing",
+      "brownian motion",
+      "portfolio management",
+      "trading strategies"
+    ]
+  },
+  {
+    "code": "40.250",
+    "name": "Quality Analytics and Management",
+    "skills": [
+      "quality management",
+      "six sigma",
+      "lean principles",
+      "quantitative techniques",
+      "operational excellence",
+      "quality analysis",
+      "modern quality frameworks",
+      "customer perceptions",
+      "strategic approaches"
+    ]
+  },
+  {
+    "code": "40.260",
+    "name": "Supply Chain Management",
+    "skills": [
+      "supply chain design",
+      "demand estimation",
+      "capacity planning",
+      "process analysis",
+      "inventory management",
+      "revenue management",
+      "procurement coordination",
+      "mathematical modeling",
+      "problem-solving",
+      "network design",
+      "transportation planning",
+      "production flow control"
+    ]
+  },
+  {
+    "code": "40.302",
+    "name": "Advanced Topics in Optimisation",
+    "skills": [
+      "convex optimisation",
+      "modelling techniques",
+      "duality",
+      "sensitivity analysis",
+      "optimisation techniques",
+      "integer programming",
+      "heuristics",
+      "deterministic dynamic optimisation",
+      "stochastic dynamic optimisation"
+    ]
+  },
+  {
+    "code": "40.305",
+    "name": "Advanced Topics in Stochastic Modelling",
+    "skills": [
+      "stochastic modelling",
+      "martingale theory",
+      "renewal theory",
+      "probability theory",
+      "stochastic processes",
+      "finance applications",
+      "operations management"
+    ]
+  },
+  {
+    "code": "40.316",
+    "name": "Game Theory",
+    "skills": [
+      "game theory",
+      "best-response functions",
+      "nash equilibrium",
+      "dynamic games",
+      "mechanism design",
+      "error analysis",
+      "numerical methods",
+      "numerical solutions",
+      "strategic modeling",
+      "experimentation"
+    ]
+  },
+  {
+    "code": "40.318",
+    "name": "Supply Chain Digitalisation and Design",
+    "skills": [
+      "supply chain management",
+      "logistics policies",
+      "organizational design",
+      "performance measurement",
+      "information flows",
+      "capacity-based inventory strategy",
+      "lead-time-based inventory strategy",
+      "multi-item production planning",
+      "customer requirements analysis",
+      "digital technologies alignment",
+      "value discovery",
+      "value realization"
+    ]
+  },
+  {
+    "code": "40.319",
+    "name": "Statistical and Machine Learning",
+    "skills": [
+      "statistical learning",
+      "decision theory",
+      "information theory",
+      "generative models",
+      "deep learning",
+      "dimensionality reduction",
+      "expectation-maximization",
+      "time-series prediction",
+      "control theory",
+      "machine reasoning",
+      "supervised learning",
+      "unsupervised learning"
+    ]
+  },
+  {
+    "code": "40.320",
+    "name": "Airport Systems Planning and Design",
+    "skills": [
+      "system design",
+      "performance metrics",
+      "process analysis",
+      "demand forecasting",
+      "capacity computation",
+      "terminology comprehension",
+      "interaction analysis",
+      "flexibility in design",
+      "safety and security planning",
+      "uncertainty management"
+    ]
+  },
+  {
+    "code": "40.321",
+    "name": "Airport Systems Modelling and Simulation",
+    "skills": [
+      "airport systems modelling",
+      "simulation techniques",
+      "optimization methods",
+      "capacity estimation",
+      "demand management",
+      "air traffic flow management",
+      "performance analysis",
+      "problem formulation",
+      "solution design"
+    ]
+  },
+  {
+    "code": "40.323",
+    "name": "Equity Valuation",
+    "skills": [
+      "equity valuation",
+      "investment analysis",
+      "causal analysis",
+      "financial modeling",
+      "assumption validation",
+      "data validation",
+      "performance analysis"
+    ]
+  },
+  {
+    "code": "40.324",
+    "name": "Fundamentals of Investing (for non-ESD students only)",
+    "skills": [
+      "investment analysis",
+      "managerial accounting",
+      "financial market evaluation",
+      "portfolio theory",
+      "asset pricing theory",
+      "financial strategy development",
+      "valuation techniques"
+    ]
+  },
+  {
+    "code": "50.001",
+    "name": "Information Systems & Programming",
+    "skills": [
+      "object oriented programming",
+      "data structures",
+      "object oriented design principles",
+      "software design patterns",
+      "systematic testing",
+      "debugging",
+      "user interface design",
+      "modular design"
+    ]
+  },
+  {
+    "code": "50.002",
+    "name": "Computation Structures",
+    "skills": [
+      "digital systems architecture",
+      "hardware abstraction",
+      "digital system design",
+      "concurrency analysis",
+      "instruction set design",
+      "performance measurement",
+      "logic function characterization",
+      "circuit synthesis",
+      "memory hierarchy",
+      "process synchronization",
+      "hardware testing"
+    ]
+  },
+  {
+    "code": "50.003",
+    "name": "Elements of Software Construction",
+    "skills": [
+      "software design",
+      "software testing",
+      "automated test generation",
+      "software abstractions",
+      "uml notations",
+      "concurrent programming",
+      "software coding standards",
+      "security vulnerabilities",
+      "reasoning about correctness",
+      "software security testing"
+    ]
+  },
+  {
+    "code": "50.004",
+    "name": "Algorithms",
+    "skills": [
+      "algorithmic thinking",
+      "algorithm analysis",
+      "major algorithms",
+      "data structures",
+      "dynamic programming",
+      "graph algorithms",
+      "shortest path algorithms",
+      "np-completeness",
+      "polynomial-time reductions",
+      "hash tables"
+    ]
+  },
+  {
+    "code": "50.005",
+    "name": "Computer System Engineering",
+    "skills": [
+      "systems design",
+      "complexity management",
+      "software performance measurement",
+      "network system design",
+      "modularity principles",
+      "concurrent programming",
+      "security and privacy",
+      "client-server architecture",
+      "coordination of activities"
+    ]
+  },
+  {
+    "code": "50.006",
+    "name": "User Interface Design and Implementation",
+    "skills": [
+      "usability principles",
+      "interaction design",
+      "user-centred design",
+      "usability engineering",
+      "user experience evaluation",
+      "design guidelines",
+      "heuristic evaluation",
+      "user-interaction strategy",
+      "usage scenario development",
+      "user-interface sketching",
+      "evaluation methodology",
+      "design principles application"
+    ]
+  },
+  {
+    "code": "50.007",
+    "name": "Machine Learning",
+    "skills": [
+      "machine learning",
+      "supervised learning",
+      "unsupervised learning",
+      "semi-supervised learning",
+      "cross-validation",
+      "regularisation",
+      "clustering",
+      "reinforcement learning",
+      "neural networks",
+      "bayesian networks",
+      "hidden markov models",
+      "algorithm evaluation"
+    ]
+  },
+  {
+    "code": "50.012",
+    "name": "Networks",
+    "skills": [
+      "network protocols",
+      "computer networks",
+      "packet switching",
+      "layered architectures",
+      "error control",
+      "window flow control",
+      "local area networks",
+      "network layer",
+      "congestion control",
+      "quality of service",
+      "network programming",
+      "client-server architecture"
+    ]
+  },
+  {
+    "code": "50.017",
+    "name": "Graphics and Visualisation",
+    "skills": [
+      "computer graphics algorithms",
+      "ray tracing",
+      "graphics pipeline",
+      "coordinate transformations",
+      "bezier curves",
+      "splines",
+      "computer animation",
+      "particle systems",
+      "collision detection",
+      "rasterization",
+      "shading",
+      "texture mapping",
+      "global illumination"
+    ]
+  },
+  {
+    "code": "50.020",
+    "name": "Network Security",
+    "skills": [
+      "network security",
+      "intrusion detection",
+      "firewall technologies",
+      "threat modeling",
+      "security countermeasures",
+      "layered defense",
+      "secure network design",
+      "network protocol analysis",
+      "security assessment",
+      "attack mitigation"
+    ]
+  },
+  {
+    "code": "50.021",
+    "name": "Artificial Intelligence",
+    "skills": [
+      "artificial intelligence",
+      "state-space search",
+      "constraint programming",
+      "knowledge representation",
+      "probabilistic reasoning",
+      "planning algorithms",
+      "gradient-based optimization",
+      "neural network structures",
+      "training neural networks",
+      "machine translation",
+      "sequence to sequence learning"
+    ]
+  },
+  {
+    "code": "50.033",
+    "name": "Foundations of Game Design and Development",
+    "skills": [
+      "game design concepts",
+      "rapid prototyping",
+      "playtesting",
+      "iterative design",
+      "game architecture",
+      "interface design",
+      "graphics for games",
+      "audio for games",
+      "critical analysis of games"
+    ]
+  },
+  {
+    "code": "50.035",
+    "name": "Computer Vision",
+    "skills": [
+      "computer vision",
+      "deep learning",
+      "image classification",
+      "image localization",
+      "image detection",
+      "convolutional neural networks",
+      "recurrent neural networks",
+      "long short-term memory",
+      "generative adversarial networks",
+      "image segmentation",
+      "object detection",
+      "video activity recognition"
+    ]
+  },
+  {
+    "code": "50.037",
+    "name": "Blockchain Technology",
+    "skills": [
+      "blockchain systems",
+      "smart contracts",
+      "decentralized applications",
+      "nakamoto consensus",
+      "proof-of-work",
+      "proof-of-stake",
+      "security evaluation",
+      "transaction interactions",
+      "design principles"
+    ]
+  },
+  {
+    "code": "50.038",
+    "name": "Computational Data Science",
+    "skills": [
+      "data science",
+      "machine learning",
+      "data analysis",
+      "statistical machine learning",
+      "deep learning",
+      "distributed database systems",
+      "feature representation",
+      "big data management",
+      "distributed computation",
+      "data visualization"
+    ]
+  },
+  {
+    "code": "50.039",
+    "name": "Theory and Practice of Deep Learning",
+    "skills": [
+      "deep learning",
+      "neural networks",
+      "learning from data",
+      "generalization",
+      "overfitting",
+      "backpropagation",
+      "convolutional neural networks",
+      "data augmentation",
+      "recurrent neural networks",
+      "natural language processing",
+      "adversarial machine learning",
+      "graph convolutional networks",
+      "generative models",
+      "reinforcement learning",
+      "explainable ai"
+    ]
+  },
+  {
+    "code": "50.040",
+    "name": "Natural Language Processing",
+    "skills": [
+      "natural language processing",
+      "machine learning",
+      "word representations",
+      "language modelling",
+      "sequence-to-sequence models",
+      "attention mechanisms",
+      "transformer architectures",
+      "supervised learning",
+      "unsupervised learning",
+      "algorithm design",
+      "time complexity analysis",
+      "model evaluation"
+    ]
+  },
+  {
+    "code": "50.041",
+    "name": "Distributed Systems and Computing",
+    "skills": [
+      "distributed system design",
+      "correctness in distributed systems",
+      "massively parallel system design",
+      "distributed file systems",
+      "fault recovery techniques",
+      "distributed algorithms",
+      "prototyping distributed software",
+      "algorithm correctness analysis"
+    ]
+  },
+  {
+    "code": "50.042",
+    "name": "Foundations of Cybersecurity",
+    "skills": [
+      "information security",
+      "confidentiality",
+      "integrity",
+      "availability",
+      "cybercrimes",
+      "cryptographic primitives",
+      "key distribution",
+      "security protocols",
+      "public-key infrastructures",
+      "encryption",
+      "authentication",
+      "secure hashing"
+    ]
+  },
+  {
+    "code": "50.043",
+    "name": "Database Systems",
+    "skills": [
+      "database design",
+      "relational database management systems",
+      "big data systems",
+      "sql queries",
+      "cost estimation",
+      "mapreduce",
+      "cloud computing",
+      "system comparison"
+    ]
+  },
+  {
+    "code": "50.044",
+    "name": "System Security",
+    "skills": [
+      "security objectives",
+      "system compromise",
+      "attack defense",
+      "security design principles",
+      "user authentication",
+      "physical-layer attacks",
+      "tamper resistant hardware",
+      "biometrics",
+      "computer forensics",
+      "bitcoin"
+    ]
+  },
+  {
+    "code": "50.045",
+    "name": "Information Retrieval",
+    "skills": [
+      "information retrieval",
+      "indexing techniques",
+      "query processing",
+      "neural networks",
+      "deep learning",
+      "vector space modelling",
+      "evaluation methods",
+      "clustering techniques",
+      "topic modelling",
+      "question answering",
+      "image retrieval",
+      "video retrieval"
+    ]
+  },
+  {
+    "code": "50.046",
+    "name": "Cloud Computing and Internet of Things",
+    "skills": [
+      "cloud computing",
+      "internet of things",
+      "iot protocols",
+      "sensing technologies",
+      "embedded system programming",
+      "network protocols",
+      "cloud services",
+      "architecture design",
+      "data analytics",
+      "virtualization technologies"
+    ]
+  },
+  {
+    "code": "50.047",
+    "name": "Mobile Robotics",
+    "skills": [
+      "machine learning",
+      "artificial intelligence",
+      "computer vision",
+      "control theory",
+      "algorithm design",
+      "probabilistic reasoning",
+      "decision making under uncertainty",
+      "state estimation",
+      "localization",
+      "mapping",
+      "geometry of computer vision"
+    ]
+  },
+  {
+    "code": "50.050",
+    "name": "Advanced Algorithms",
+    "skills": [
+      "discrete mathematics",
+      "set theory",
+      "logic",
+      "counting methods",
+      "graph theory",
+      "graph algorithms",
+      "number theory",
+      "coding theory",
+      "convex geometry",
+      "computational geometry",
+      "data encoding",
+      "error correction"
+    ]
+  },
+  {
+    "code": "50.051",
+    "name": "Programming Language Concepts",
+    "skills": [
+      "data representation",
+      "programming",
+      "compilation",
+      "object oriented programming",
+      "lexical analysis",
+      "syntaxic analysis",
+      "parsing",
+      "memory management",
+      "imperative programming",
+      "programming language design"
+    ]
+  },
+  {
+    "code": "50.052",
+    "name": "Extended Reality",
+    "skills": [
+      "extended reality",
+      "human perception",
+      "immersion and presence",
+      "virtual world modelling",
+      "real-time simulation",
+      "3d user interaction",
+      "design principles for xr",
+      "user interface design",
+      "input and output devices",
+      "technical feasibility analysis"
+    ]
+  },
+  {
+    "code": "50.053",
+    "name": "Software Testing and Verification",
+    "skills": [
+      "software testing",
+      "test generation",
+      "model checking",
+      "directed testing",
+      "software security testing",
+      "formal verification",
+      "stateful software testing",
+      "blackbox testing",
+      "regression testing",
+      "systematic testing"
+    ]
+  },
+  {
+    "code": "50.054",
+    "name": "Compiler Design and Program Analysis",
+    "skills": [
+      "functional programming",
+      "compiler design",
+      "syntax analysis",
+      "semantic analysis",
+      "code generation",
+      "program analysis",
+      "software verification",
+      "program optimization",
+      "software security analysis",
+      "type checking",
+      "static analysis",
+      "register allocation"
+    ]
+  },
+  {
+    "code": "50.055",
+    "name": "Special Topic: Machine Learning Operations",
+    "skills": [
+      "machine learning operations",
+      "use case identification",
+      "experiment management",
+      "model deployment",
+      "model monitoring",
+      "project management",
+      "ethical considerations",
+      "legal considerations",
+      "data protection"
+    ]
+  },
+  {
+    "code": "50.056",
+    "name": "Software Abstraction Functional Programming",
+    "skills": [
+      "functional programming",
+      "higher order functions",
+      "software abstraction",
+      "state-based computation",
+      "stream processing",
+      "metalinguistic abstraction",
+      "lazy evaluation",
+      "data abstraction"
+    ]
+  },
+  {
+    "code": "60.001",
+    "name": "Applied Deep Learning",
+    "skills": [
+      "deep learning",
+      "neural networks",
+      "transfer learning",
+      "data gathering",
+      "data augmentation",
+      "machine learning",
+      "model implementation",
+      "project execution"
+    ]
+  },
+  {
+    "code": "60.002",
+    "name": "AI applications in Design",
+    "skills": [
+      "design ontology",
+      "data science fundamentals",
+      "actionable knowledge extraction",
+      "representation formulation",
+      "ai applications in design"
+    ]
+  },
+  {
+    "code": "60.003",
+    "name": "Product Design Studio",
+    "skills": [
+      "product design",
+      "design process",
+      "user needs analysis",
+      "ideation",
+      "prototyping",
+      "experiential learning"
+    ]
+  },
+  {
+    "code": "60.004",
+    "name": "Service Design Studio",
+    "skills": [
+      "service design",
+      "user experience design",
+      "prototyping",
+      "application design",
+      "cross-platform deployment",
+      "design thinking",
+      "website development",
+      "problem solving"
+    ]
+  },
+  {
+    "code": "60.005",
+    "name": "Human Computer Interaction (HCI) and AI",
+    "skills": [
+      "human computer interaction",
+      "user requirements",
+      "interaction models",
+      "prototyping",
+      "human memory",
+      "attention evaluation",
+      "design evaluation",
+      "ai application design"
+    ]
+  },
+  {
+    "code": "60.006",
+    "name": "Spatial Design Studio",
+    "skills": [
+      "spatial computing",
+      "urban analytics",
+      "generative architecture",
+      "immersive environments",
+      "2d/3d geometric problem solving",
+      "critical thinking",
+      "design sensibilities",
+      "ai design solutions"
+    ]
+  },
+  {
+    "code": "60.008",
+    "name": "Systems Design Studio",
+    "skills": [
+      "systems design",
+      "simulation modeling",
+      "capacity planning",
+      "process optimization",
+      "design space exploration",
+      "genetic algorithms",
+      "resource management",
+      "flows analysis"
+    ]
+  }
+]
